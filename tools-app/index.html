@@ -1,0 +1,1082 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJUb29scyBBcHAgbG9nbyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjYyIiBoZWlnaHQ9IjYyIiByeD0iMTUiIGZpbGw9IiMwZDZlNWYiLz4KICA8cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNNTIuNSAzMi4wIEw1Mi41IDMzLjEgTDUyLjQgMzQuMiBMNTIuMiAzNS40IEw1Ny44IDM5LjkgTDU3LjMgNDEuNSBMNTYuNiA0My4xIEw1NS45IDQ0LjYgTDQ5LjMgNDMuMCBMNDYuNSA0Ni41IEw0NS43IDQ3LjMgTDQ0LjggNDguMCBMNDMuOSA0OC43IEw0NC42IDU1LjkgTDQzLjEgNTYuNiBMNDEuNSA1Ny4zIEwzOS45IDU3LjggTDM2LjUgNTIuMCBMMzIuMCA1Mi41IEwzMC45IDUyLjUgTDI5LjggNTIuNCBMMjguNiA1Mi4yIEwyNC4xIDU3LjggTDIyLjUgNTcuMyBMMjAuOSA1Ni42IEwxOS40IDU1LjkgTDIxLjAgNDkuMyBMMTcuNSA0Ni41IEwxNi43IDQ1LjcgTDE2LjAgNDQuOCBMMTUuMyA0My45IEw4LjEgNDQuNiBMNy40IDQzLjEgTDYuNyA0MS41IEw2LjIgMzkuOSBMMTIuMCAzNi41IEwxMS41IDMyLjAgTDExLjUgMzAuOSBMMTEuNiAyOS44IEwxMS44IDI4LjYgTDYuMiAyNC4xIEw2LjcgMjIuNSBMNy40IDIwLjkgTDguMSAxOS40IEwxNC43IDIxLjAgTDE3LjUgMTcuNSBMMTguMyAxNi43IEwxOS4yIDE2LjAgTDIwLjEgMTUuMyBMMTkuNCA4LjEgTDIwLjkgNy40IEwyMi41IDYuNyBMMjQuMSA2LjIgTDI3LjUgMTIuMCBMMzIuMCAxMS41IEwzMy4xIDExLjUgTDM0LjIgMTEuNiBMMzUuNCAxMS44IEwzOS45IDYuMiBMNDEuNSA2LjcgTDQzLjEgNy40IEw0NC42IDguMSBMNDMuMCAxNC43IEw0Ni41IDE3LjUgTDQ3LjMgMTguMyBMNDguMCAxOS4yIEw0OC43IDIwLjEgTDU1LjkgMTkuNCBMNTYuNiAyMC45IEw1Ny4zIDIyLjUgTDU3LjggMjQuMSBMNTIuMCAyNy41IFoiLz4KICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIxMSIgZmlsbD0iI2UzYWMyZCIvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBiNGY0NCIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNMjUuNSAyOC4yaDguNk0zMS4yIDI1bDMuMiAzLjItMy4yIDMuMiIvPgogICAgPHBhdGggZD0iTTM4LjUgMzUuOGgtOC42TTMyLjggMzIuNmwtMy4yIDMuMiAzLjIgMy4yIi8+CiAgPC9nPgo8L3N2Zz4K" />
+<title>Tools App — Converters &amp; Calculators</title>
+<style>
+  :root{
+    --bg:#f6f5f1;
+    --surface:#ffffff;
+    --surface-2:#efede7;
+    --ink:#1c2430;
+    --ink-soft:#4c5866;
+    --line:#ddd9cf;
+    --accent:#0d6e5f;
+    --accent-ink:#ffffff;
+    --accent-soft:#e2f0ec;
+    --gold:#a97b12;
+    --gold-soft:#f7ecd2;
+    --warn-bg:#fdf3e3;
+    --warn-ink:#7a5210;
+    --warn-line:#e8cf9e;
+    --radius:14px;
+    --shadow:0 1px 2px rgba(28,36,48,.06),0 4px 14px rgba(28,36,48,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14181d;
+      --surface:#1d232b;
+      --surface-2:#262d37;
+      --ink:#eef1f4;
+      --ink-soft:#a9b4c0;
+      --line:#333d49;
+      --accent:#2bb39a;
+      --accent-ink:#0b1512;
+      --accent-soft:#17332d;
+      --gold:#e0b34c;
+      --gold-soft:#33290f;
+      --warn-bg:#33270f;
+      --warn-ink:#f0cd85;
+      --warn-line:#6b551f;
+      --shadow:0 1px 2px rgba(0,0,0,.35),0 4px 14px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px;line-height:1.5;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:20px 16px 48px}
+  a{color:var(--accent)}
+  button{font:inherit;cursor:pointer}
+  input,select{font:inherit;color:var(--ink)}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  /* ---------- Home ---------- */
+  .brand{display:flex;align-items:center;gap:14px;margin:4px 0 18px}
+  .brand .logo{width:58px;height:58px;flex:none;border-radius:15px;box-shadow:var(--shadow)}
+  .brand .brandname{display:block;font-size:1.55rem;font-weight:800;line-height:1.1;letter-spacing:-.015em}
+  .brand .brandname .accent-word{color:var(--accent)}
+  .brand .brandtag{display:block;font-size:.87rem;color:var(--ink-soft);margin-top:2px}
+  .intro{margin:6px 0 18px}
+  .intro h1{font-size:1.65rem;line-height:1.2;margin:0 0 6px;font-weight:800;letter-spacing:-.01em}
+  .intro p{margin:0;color:var(--ink-soft);max-width:56ch}
+  .searchbar{margin:0 0 18px}
+  .searchbar input{
+    width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;
+    background:var(--surface);box-shadow:var(--shadow);
+  }
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media (min-width:640px){.grid{grid-template-columns:repeat(3,1fr);gap:14px}}
+  .card{
+    display:flex;flex-direction:column;gap:8px;text-align:left;width:100%;
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:16px 14px;box-shadow:var(--shadow);color:var(--ink);
+  }
+  .card:active{transform:scale(.985)}
+  .card .ic{
+    width:40px;height:40px;border-radius:10px;background:var(--accent-soft);
+    display:flex;align-items:center;justify-content:center;color:var(--accent);flex:none;
+  }
+  .card .ic.gold{background:var(--gold-soft);color:var(--gold)}
+  .card .ic svg{width:22px;height:22px}
+  .card h2{font-size:1rem;margin:0;font-weight:700;line-height:1.3}
+  .card p{margin:0;font-size:.83rem;color:var(--ink-soft);line-height:1.4}
+  .card .tag{font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+  .card .tag.live{color:var(--gold)}
+  .noresults{display:none;padding:22px;text-align:center;color:var(--ink-soft)}
+
+  /* ---------- Tool views ---------- */
+  .view{display:none}
+  .view.active{display:block}
+  .backbtn{
+    display:inline-flex;align-items:center;gap:6px;background:none;border:0;color:var(--accent);
+    font-weight:600;padding:6px 0;margin-bottom:6px;
+  }
+  .view h1{font-size:1.45rem;margin:0 0 14px;font-weight:800;letter-spacing:-.01em}
+  .panel{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px 16px;box-shadow:var(--shadow);margin-bottom:14px;
+  }
+  .field{margin-bottom:14px}
+  .field:last-child{margin-bottom:0}
+  label{display:block;font-size:.85rem;font-weight:600;margin-bottom:5px}
+  input[type="number"],input[type="date"],input[type="text"],select{
+    width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);
+  }
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media (max-width:520px){.row{grid-template-columns:1fr}}
+  .row.keep2{grid-template-columns:1fr auto 1fr;align-items:end}
+  @media (max-width:520px){.row.keep2{grid-template-columns:1fr auto 1fr}}
+  .swapbtn{
+    width:42px;height:42px;border-radius:50%;border:1px solid var(--line);
+    background:var(--surface-2);color:var(--accent);display:flex;align-items:center;justify-content:center;
+    margin-bottom:1px;
+  }
+  .swapbtn svg{width:18px;height:18px}
+  .calcbtn{
+    width:100%;padding:13px;border:0;border-radius:11px;background:var(--accent);
+    color:var(--accent-ink);font-weight:700;font-size:1rem;
+  }
+  .seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .seg button{
+    flex:1;padding:10px 6px;border:0;background:var(--surface-2);color:var(--ink-soft);
+    font-weight:600;font-size:.9rem;
+  }
+  .seg button.on{background:var(--accent);color:var(--accent-ink)}
+  .result{
+    display:none;background:var(--accent-soft);border:1px solid var(--line);
+    border-radius:var(--radius);padding:16px;margin-top:14px;
+  }
+  .result.show{display:block}
+  .result .big{font-size:1.5rem;font-weight:800;line-height:1.25;word-break:break-word}
+  .result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.92rem}
+  .result table td{padding:5px 0;border-top:1px solid var(--line)}
+  .result table td:last-child{text-align:right;font-weight:700}
+  .note{
+    display:none;background:var(--warn-bg);color:var(--warn-ink);border:1px solid var(--warn-line);
+    border-radius:10px;padding:11px 13px;font-size:.88rem;margin-bottom:14px;
+  }
+  .note.show{display:block}
+  .statusline{font-size:.82rem;color:var(--ink-soft);margin-top:8px;min-height:1.2em}
+  .statusline b{color:var(--ink)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+  .chip{
+    padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--bg);
+    color:var(--ink-soft);font-size:.85rem;font-weight:600;
+  }
+  .chip:active{transform:scale(.97)}
+  .copybtn{
+    margin-top:12px;padding:9px 15px;border:1px solid var(--line);border-radius:9px;
+    background:var(--surface);color:var(--accent);font-weight:700;font-size:.9rem;
+  }
+
+  /* ---------- Info sections & footer ---------- */
+  .infoblock{margin-top:30px}
+  .infoblock h2{font-size:1.2rem;margin:0 0 8px;font-weight:800}
+  .infoblock p{margin:0 0 8px;color:var(--ink-soft);max-width:62ch}
+  .infoblock p b{color:var(--ink)}
+  .install{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px 16px;box-shadow:var(--shadow);
+  }
+  .stepsgrid{display:grid;grid-template-columns:1fr;gap:14px;margin:12px 0 4px}
+  @media (min-width:640px){.stepsgrid{grid-template-columns:1fr 1fr}}
+  .steps{background:var(--surface-2);border-radius:10px;padding:13px 14px}
+  .steps h3{margin:0 0 7px;font-size:.98rem;font-weight:700;color:var(--ink)}
+  .steps ol{margin:0;padding-left:19px;color:var(--ink-soft);font-size:.92rem}
+  .steps li{margin-bottom:5px}
+  .steps li:last-child{margin-bottom:0}
+  .steps li b{color:var(--ink)}
+  footer{
+    margin-top:34px;padding-top:16px;border-top:1px solid var(--line);
+    font-size:.82rem;color:var(--ink-soft);
+  }
+  footer p{margin:0 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ================= HOME ================= -->
+  <section id="view-home" class="view active">
+    <div class="brand">
+      <img class="logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJUb29scyBBcHAgbG9nbyI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjYyIiBoZWlnaHQ9IjYyIiByeD0iMTUiIGZpbGw9IiMwZDZlNWYiLz4KICA8cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNNTIuNSAzMi4wIEw1Mi41IDMzLjEgTDUyLjQgMzQuMiBMNTIuMiAzNS40IEw1Ny44IDM5LjkgTDU3LjMgNDEuNSBMNTYuNiA0My4xIEw1NS45IDQ0LjYgTDQ5LjMgNDMuMCBMNDYuNSA0Ni41IEw0NS43IDQ3LjMgTDQ0LjggNDguMCBMNDMuOSA0OC43IEw0NC42IDU1LjkgTDQzLjEgNTYuNiBMNDEuNSA1Ny4zIEwzOS45IDU3LjggTDM2LjUgNTIuMCBMMzIuMCA1Mi41IEwzMC45IDUyLjUgTDI5LjggNTIuNCBMMjguNiA1Mi4yIEwyNC4xIDU3LjggTDIyLjUgNTcuMyBMMjAuOSA1Ni42IEwxOS40IDU1LjkgTDIxLjAgNDkuMyBMMTcuNSA0Ni41IEwxNi43IDQ1LjcgTDE2LjAgNDQuOCBMMTUuMyA0My45IEw4LjEgNDQuNiBMNy40IDQzLjEgTDYuNyA0MS41IEw2LjIgMzkuOSBMMTIuMCAzNi41IEwxMS41IDMyLjAgTDExLjUgMzAuOSBMMTEuNiAyOS44IEwxMS44IDI4LjYgTDYuMiAyNC4xIEw2LjcgMjIuNSBMNy40IDIwLjkgTDguMSAxOS40IEwxNC43IDIxLjAgTDE3LjUgMTcuNSBMMTguMyAxNi43IEwxOS4yIDE2LjAgTDIwLjEgMTUuMyBMMTkuNCA4LjEgTDIwLjkgNy40IEwyMi41IDYuNyBMMjQuMSA2LjIgTDI3LjUgMTIuMCBMMzIuMCAxMS41IEwzMy4xIDExLjUgTDM0LjIgMTEuNiBMMzUuNCAxMS44IEwzOS45IDYuMiBMNDEuNSA2LjcgTDQzLjEgNy40IEw0NC42IDguMSBMNDMuMCAxNC43IEw0Ni41IDE3LjUgTDQ3LjMgMTguMyBMNDguMCAxOS4yIEw0OC43IDIwLjEgTDU1LjkgMTkuNCBMNTYuNiAyMC45IEw1Ny4zIDIyLjUgTDU3LjggMjQuMSBMNTIuMCAyNy41IFoiLz4KICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIxMSIgZmlsbD0iI2UzYWMyZCIvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBiNGY0NCIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNMjUuNSAyOC4yaDguNk0zMS4yIDI1bDMuMiAzLjItMy4yIDMuMiIvPgogICAgPHBhdGggZD0iTTM4LjUgMzUuOGgtOC42TTMyLjggMzIuNmwtMy4yIDMuMiAzLjIgMy4yIi8+CiAgPC9nPgo8L3N2Zz4K" alt="Tools App logo" width="58" height="58" />
+      <div>
+        <span class="brandname">Tools <span class="accent-word">App</span></span>
+        <span class="brandtag">Free converters &amp; calculators — for every country</span>
+      </div>
+    </div>
+    <div class="intro">
+      <h1>Everyday tools, in one place</h1>
+      <p>Converters and calculators for daily use — currency, gold, fuel, age, loans and more. Made for people in every country: 150+ world currencies, and both metric and imperial units. No sign-up and no cost: pick a tool and get your answer — and if you like, add it to your phone's home screen like a downloaded app (steps below).</p>
+    </div>
+    <div class="searchbar">
+      <input type="search" id="toolSearch" placeholder="Search tools… (e.g. gold, loan, bmi)" aria-label="Search tools" />
+    </div>
+    <!-- Tools are modular: to add a new tool later, add one card here, one view section below, and one script block — nothing else needs to change. -->
+    <div class="grid" id="toolGrid">
+      <button class="card" data-open="currency" data-name="currency converter exchange rate dollar pkr usd">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg></span>
+        <span class="tag live">Live rates</span>
+        <h2>Currency Converter</h2>
+        <p>PKR, dollar, pound, euro, riyal, dirham and 150+ currencies at live rates.</p>
+      </button>
+      <button class="card" data-open="gold" data-name="gold converter tola gram price sona">
+        <span class="ic gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l4-8h10l4 8zM7 17l1.5-4h7L17 17"/></svg></span>
+        <span class="tag">Pakistan</span>
+        <h2>Gold Converter</h2>
+        <p>Tola, gram, 10-gram and troy ounce to rupees — and rupees back to gold weight.</p>
+      </button>
+      <button class="card" data-open="crypto" data-name="crypto converter bitcoin btc ethereum eth usdt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4v16M15 4v16M6.5 8.5c2-1.2 4-1.8 5.5-1.8 2.5 0 4 1.2 4 2.8 0 1.5-1.2 2.5-3 2.7 2 .2 3.2 1.3 3.2 2.9 0 1.8-1.7 3-4.2 3-1.6 0-3.6-.6-5.5-1.8"/></svg></span>
+        <span class="tag live">Live rates</span>
+        <h2>Crypto Converter</h2>
+        <p>Bitcoin, Ethereum and USDT to PKR, USD, EUR or GBP at live market prices.</p>
+      </button>
+      <button class="card" data-open="fuel" data-name="fuel trip calculator petrol diesel cost litres">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v15M3 21h14M15 9l3 3v6a1.5 1.5 0 0 0 3 0V9.5L18.5 7M8 8h4"/></svg></span>
+        <span class="tag">Travel</span>
+        <h2>Fuel &amp; Trip Calculator</h2>
+        <p>How many litres will the trip take, and what will the fuel cost?</p>
+      </button>
+      <button class="card" data-open="loan" data-name="loan emi calculator installment bank qarz">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span>
+        <span class="tag">Money</span>
+        <h2>Loan / EMI Calculator</h2>
+        <p>Monthly installment for any loan amount, interest rate and term.</p>
+      </button>
+      <button class="card" data-open="age" data-name="age calculator date of birth umar">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+        <span class="tag">Everyday</span>
+        <h2>Age Calculator</h2>
+        <p>Exact age in years, months and days from a date of birth.</p>
+      </button>
+      <button class="card" data-open="unit" data-name="unit converter length weight area volume temperature marla kanal">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17L17 3l4 4L7 21H3zM13 7l4 4M8 12l1.5 1.5M11 9l1.5 1.5"/></svg></span>
+        <span class="tag">Everyday</span>
+        <h2>Unit Converter</h2>
+        <p>Length, weight, area (incl. marla &amp; kanal), volume and temperature.</p>
+      </button>
+      <button class="card" data-open="bmi" data-name="bmi calculator body mass index weight health">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 1 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
+        <span class="tag">Health</span>
+        <h2>BMI Calculator</h2>
+        <p>Body mass index from your weight and height, with the category.</p>
+      </button>
+      <button class="card" data-open="percent" data-name="percentage calculator percent discount">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span>
+        <span class="tag">Everyday</span>
+        <h2>Percentage Calculator</h2>
+        <p>Percent of a number, share of a total, and percentage change.</p>
+      </button>
+    </div>
+    <p class="noresults" id="noResults">No tool matches that search. Try “gold”, “loan” or “age”.</p>
+
+    <div class="infoblock">
+      <h2>About this app</h2>
+      <p><b>Tools App is a free set of everyday converters and calculators</b> — currency, gold, crypto, fuel, loans, age, units, BMI and percentages — built to work for people in any country. The currency converter covers 150+ world currencies at live rates, gold works in tola, grams and troy ounces, and the unit converter covers both metric and imperial measures, so wherever you live, your own money and measures are here.</p>
+      <p>It is <b>completely free</b>: no sign-up, no login, and nothing you type is saved or sent anywhere — every calculation happens in your own browser. New tools can be added over time, so the app keeps growing.</p>
+    </div>
+
+    <div class="infoblock install">
+      <h2>Install this app on your phone</h2>
+      <p>Tools App is a web app, so there is no store file to download — instead you add it to your home screen. It then gets its own icon and opens full-screen, just like a downloaded app. It takes under a minute:</p>
+      <div class="stepsgrid">
+        <div class="steps">
+          <h3>On Android (Chrome)</h3>
+          <ol>
+            <li>Open this page in <b>Chrome</b>.</li>
+            <li>Tap the <b>three-dot menu</b> at the top right.</li>
+            <li>Tap <b>“Add to Home screen”</b> (on some phones it says “Install app”).</li>
+            <li>Tap <b>Add</b> — the Tools App icon now sits on your home screen.</li>
+          </ol>
+        </div>
+        <div class="steps">
+          <h3>On iPhone (Safari)</h3>
+          <ol>
+            <li>Open this page in <b>Safari</b>.</li>
+            <li>Tap the <b>Share</b> button — the square with an arrow pointing up.</li>
+            <li>Scroll down and tap <b>“Add to Home Screen”</b>.</li>
+            <li>Tap <b>Add</b> — the Tools App icon now sits on your home screen.</li>
+          </ol>
+        </div>
+      </div>
+      <p>After that, one tap on the icon opens the tools directly — no searching for the link again.</p>
+    </div>
+
+    <div class="infoblock">
+      <h2>Contact</h2>
+      <p>Found a wrong rate, or want a new tool added? Message us through the <b>Contact Us</b> page of any of our sites — <a href="https://newstrendtodaypk.blogspot.com/p/contact-us.html" target="_blank" rel="noopener">News Trend Today</a>, <a href="https://aisidehustleblog.blogspot.com/p/contact-us.html" target="_blank" rel="noopener">AI Side Hustle</a> or <a href="https://todayratesinpakistan.blogspot.com/p/contact-us.html" target="_blank" rel="noopener">Today Rates</a> — and mention “Tools App” in your message. Suggestions for new tools are welcome; the most requested ones get added first.</p>
+    </div>
+
+    <footer>
+      <p><b>Our blogs:</b> <a href="https://newstrendtodaypk.blogspot.com/" target="_blank" rel="noopener">News Trend Today</a> · <a href="https://aisidehustleblog.blogspot.com/" target="_blank" rel="noopener">AI Side Hustle</a> · <a href="https://todayratesinpakistan.blogspot.com/" target="_blank" rel="noopener">Today Rates</a></p>
+      <p><b>About the rates:</b> Currency, gold and crypto figures are indicative market rates for guidance only — the rate at a bank, jeweller or exchange can differ. Always confirm the final rate before buying or selling.</p>
+      <p>© 2026 Tools App. All rights reserved.</p>
+    </footer>
+  </section>
+
+  <!-- ================= CURRENCY ================= -->
+  <section id="view-currency" class="view">
+    <button class="backbtn" data-back>← All tools</button>
+    <h1>Currency Converter</h1>
+    <div class="note" id="curNote">Live rates could not be loaded right now. Enter the rate yourself below — for example, if 1 USD = 283 PKR, type 283 — and the converter will use it.</div>
+    <div class="panel">
+      <div class="chips" id="curChips">
+        <button type="button" class="chip" data-from="USD" data-to="PKR">USD → PKR</button>
+        <button type="button" class="chip" data-from="PKR" data-to="USD">PKR → USD</button>
+        <button type="button" class="chip" data-from="AED" data-to="PKR">AED → PKR</button>
+        <button type="button" class="chip" data-from="SAR" data-to="PKR">SAR → PKR</button>
+        <button type="button" class="chip" data-from="GBP" data-to="PKR">GBP → PKR</button>
+        <button type="button" class="chip" data-from="EUR" data-to="PKR">EUR → PKR</button>
+      </div>
+      <div class="field">
+        <label for="curAmount">Amount</label>
+        <input type="number" id="curAmount" inputmode="decimal" min="0" value="100" />
+      </div>
+      <div class="row keep2">
+        <div class="field">
+          <label for="curFrom">From</label>
+          <select id="curFrom"></select>
+        </div>
+        <button class="swapbtn" id="curSwap" aria-label="Swap currencies"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg></button>
+        <div class="field">
+          <label for="curTo">To</label>
+          <select id="curTo"></select>
+        </div>
+      </div>
+      <div class="field" id="curManualWrap" style="display:none">
+        <label for="curManual">Your rate (1 <span class="curFromCode">USD</span> = ? <span class="curToCode">PKR</span>)</label>
+        <input type="number" id="curManual" inputmode="decimal" min="0" step="any" placeholder="e.g. 283" />
+      </div>
+      <p class="statusline" id="curStatus">Loading live rates…</p>
+      <button class="calcbtn" id="curCalc">Convert</button>
+      <div class="result" id="curResult">
+        <div class="big" id="curBig"></div>
+        <button type="button" class="copybtn" data-copy="curBig">Copy result</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GOLD ================= -->
+  <section id="view-gold" class="view">
+    <button class="backbtn" data-back>← All tools</button>
+    <h1>Gold Converter</h1>
+    <div class="panel">
+      <div class="chips" id="goldChips">
+        <button type="button" class="chip" data-amount="1" data-unit="tola">1 Tola</button>
+        <button type="button" class="chip" data-amount="5" data-unit="tola">5 Tola</button>
+        <button type="button" class="chip" data-amount="10" data-unit="gram">10 Grams</button>
+        <button type="button" class="chip" data-amount="1" data-unit="ozt">1 Troy oz</button>
+      </div>
+      <div class="field">
+        <label>Direction</label>
+        <div class="seg" id="goldSeg">
+          <button type="button" class="on" data-dir="w2p">Weight → Rupees</button>
+          <button type="button" data-dir="p2w">Rupees → Weight</button>
+        </div>
+      </div>
+      <div class="field">
+        <label for="goldPrice">Gold price per tola (PKR)</label>
+        <input type="number" id="goldPrice" inputmode="decimal" min="0" value="425500" />
+      </div>
+      <div id="goldW2P">
+        <div class="row">
+          <div class="field">
+            <label for="goldAmount">Gold weight</label>
+            <input type="number" id="goldAmount" inputmode="decimal" min="0" step="any" value="1" />
+          </div>
+          <div class="field">
+            <label for="goldUnit">Unit</label>
+            <select id="goldUnit">
+              <option value="tola">Tola</option>
+              <option value="gram">Gram</option>
+              <option value="g10">10 grams</option>
+              <option value="ozt">Troy ounce (oz t)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div id="goldP2W" style="display:none">
+        <div class="field">
+          <label for="goldRupees">Amount in rupees (PKR)</label>
+          <input type="number" id="goldRupees" inputmode="decimal" min="0" step="any" value="100000" />
+        </div>
+      </div>
+      <button class="calcbtn" id="goldCalc">Calculate</button>
+      <div class="result" id="goldResult">
+        <div class="big" id="goldBig"></div>
+        <button type="button" class="copybtn" data-copy="goldBig">Copy result</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CRYPTO ================= -->
+  <section id="view-crypto" class="view">
+    <button class="backbtn" data-back>← All tools</button>
+    <h1>Crypto Converter</h1>
+    <div class="note" id="cryNote">Live crypto prices could not be loaded right now. Enter the coin’s current price yourself below and the converter will use it.</div>
+    <div class="panel">
+      <div class="chips" id="cryChips">
+        <button type="button" class="chip" data-coin="bitcoin" data-to="pkr">BTC → PKR</button>
+        <button type="button" class="chip" data-coin="ethereum" data-to="pkr">ETH → PKR</button>
+        <button type="button" class="chip" data-coin="tether" data-to="pkr">USDT → PKR</button>
+        <button type="button" class="chip" data-coin="bitcoin" data-to="usd">BTC → USD</button>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="cryAmount">Amount</label>
+          <input type="number" id="cryAmount" inputmode="decimal" min="0" step="any" value="1" />
+        </div>
+        <div class="field">
+          <label for="cryCoin">Coin</label>
+          <select id="cryCoin">
+            <option value="bitcoin">Bitcoin (BTC)</option>
+            <option value="ethereum">Ethereum (ETH)</option>
+            <option value="tether">Tether (USDT)</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="cryTo">Convert to</label>
+        <select id="cryTo">
+          <option value="pkr">PKR — Pakistani Rupee</option>
+          <option value="usd">USD — US Dollar</option>
+          <option value="eur">EUR — Euro</option>
+          <option value="gbp">GBP — British Pound</option>
+        </select>
+      </div>
+      <div class="field" id="cryManualWrap" style="display:none">
+        <label for="cryManual">Coin price in <span id="cryManualCur">PKR</span> (your rate)</label>
+        <input type="number" id="cryManual" inputmode="decimal" min="0" step="any" placeholder="e.g. 30000000" />
+      </div>
+      <p class="statusline" id="cryStatus">Loading live prices…</p>
+      <button class="calcbtn" id="cryCalc">Convert</button>
+      <div class="result" id="cryResult">
+        <div class="big" id="cryBig"></div>
+        <button type="button" class="copybtn" data-copy="cryBig">Copy result</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FUEL ================= -->
+  <section id="view-fuel" class="view">
+    <button class="backbtn" data-back>← All tools</button>
+    <h1>Fuel &amp; Trip Calculator</h1>
+    <div class="panel">
+      <div class="row">
+        <div class="field">
+          <label for="fuelDist">Trip distance (km)</label>
+          <input type="number" id="fuelDist" inputmode="decimal" min="0" step="any" value="300" />
+        </div>
+        <div class="field">
+          <label for="fuelMileage">Vehicle mileage (km per litre)</label>
+          <input type="number" id="fuelMileage" inputmode="decimal" min="0" step="any" value="15" />
+        </div>
+      </div>
+      <div class="field">
+        <label>Fuel type</label>
+        <div class="seg" id="fuelSeg">
+          <button type="button" class="on" data-price="377.91">Petrol</button>
+          <button type="button" data-price="400.67">Diesel</button>
+        </div>
+      </div>
+      <div class="field">
+        <label for="fuelPrice">Fuel price per litre (PKR)</label>
+        <input type="number" id="fuelPrice" inputmode="decimal" min="0" step="any" value="377.91" />
+      </div>
+      <div class="field">
+        <label style="display:flex;align-items:center;gap:8px;font-weight:500">
+          <input type="checkbox" id="fuelRound" style="width:auto" /> Round trip (double the distance)
+        </label>
+      </div>
+      <button class="calcbtn" id="fuelCalc">Calculate</button>
+      <div class="result" id="fuelResult">
+        <div class="big" id="fuelBig"></div>
+        <table>
+          <tr><td>Fuel needed</td><td id="fuelLitres"></td></tr>
+          <tr><td>Total fuel cost</td><td id="fuelCost"></td></tr>
+          <tr><td>Cost per km</td><td id="fuelPerKm"></td></tr>
+        </table>
+        <button type="button" class="copybtn" data-copy="fuelBig">Copy result</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LOAN ================= -->
+  <section id="view-loan" class="view">
+    <button class="backbtn" data-back>← All tools</button>
+    <h1>Loan / EMI Calculator</h1>
+    <div class="panel">
+      <div class="field">
+        <label for="loanAmount">Loan amount (PKR)</label>
+        <input type="number" id="loanAmount" inputmode="decimal" min="0" step="any" value="500000" />
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="loanRate">Interest rate (% per year)</label>
+          <input type="number" id="loanRate" inputmode="decimal" min="0" step="any" value="18" />
+        </div>
+        <div class="field">
+          <label for="loanMonths">Term (months)</label>
+          <input type="number" id="loanMonths" inputmode="numeric" min="1" step="1" value="36" />
+        </div>
+      </div>
+      <button class="calcbtn" id="loanCalc">Calculate</button>
+      <div class="result" id="loanResult">
+        <div class="big" id="loanBig"></div>
+        <table>
+          <tr><td>Monthly installment (EMI)</td><td id="loanEmi"></td></tr>
+          <tr><td>Total you will pay</td><td id="loanTotal"></td></tr>
+          <tr><td>Total interest</td><td id="loanInterest"></td></tr>
+        </table>
+        <button type="button" class="copybtn" data-copy="loanBig">Copy result</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AGE ================= -->
+  <section id="view-age" class="view">
+    <button class="backbtn" data-back>← All tools</button>
+    <h1>Age Calculator</h1>
+    <div class="panel">
+      <div class="row">
+        <div class="field">
+          <label for="ageDob">Date of birth</label>
+          <input type="date" id="ageDob" />
+        </div>
+        <div class="field">
+          <label for="ageAt">Age at date</label>
+          <input type="date" id="ageAt" />
+        </div>
+      </div>
+      <button class="calcbtn" id="ageCalc">Calculate age</button>
+      <div class="result" id="ageResult">
+        <div class="big" id="ageBig"></div>
+        <table>
+          <tr><td>Total days lived</td><td id="ageDays"></td></tr>
+          <tr><td>Total months</td><td id="ageMonths"></td></tr>
+          <tr><td>Next birthday</td><td id="ageNext"></td></tr>
+        </table>
+        <button type="button" class="copybtn" data-copy="ageBig">Copy result</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= UNIT ================= -->
+  <section id="view-unit" class="view">
+    <button class="backbtn" data-back>← All tools</button>
+    <h1>Unit Converter</h1>
+    <div class="panel">
+      <div class="chips" id="unitChips">
+        <button type="button" class="chip" data-cat="area" data-from="marla" data-to="sqft">Marla → Sq ft</button>
+        <button type="button" class="chip" data-cat="length" data-from="km" data-to="mile">Km → Mile</button>
+        <button type="button" class="chip" data-cat="weight" data-from="kg" data-to="lb">Kg → Pounds</button>
+        <button type="button" class="chip" data-cat="temp" data-from="c" data-to="f">°C → °F</button>
+      </div>
+      <div class="field">
+        <label for="unitCat">Category</label>
+        <select id="unitCat">
+          <option value="length">Length</option>
+          <option value="weight">Weight</option>
+          <option value="area">Area</option>
+          <option value="volume">Volume</option>
+          <option value="temp">Temperature</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="unitAmount">Value</label>
+        <input type="number" id="unitAmount" inputmode="decimal" step="any" value="1" />
+      </div>
+      <div class="row keep2">
+        <div class="field">
+          <label for="unitFrom">From</label>
+          <select id="unitFrom"></select>
+        </div>
+        <button class="swapbtn" id="unitSwap" aria-label="Swap units"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg></button>
+        <div class="field">
+          <label for="unitTo">To</label>
+          <select id="unitTo"></select>
+        </div>
+      </div>
+      <button class="calcbtn" id="unitCalc">Convert</button>
+      <div class="result" id="unitResult">
+        <div class="big" id="unitBig"></div>
+        <button type="button" class="copybtn" data-copy="unitBig">Copy result</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BMI ================= -->
+  <section id="view-bmi" class="view">
+    <button class="backbtn" data-back>← All tools</button>
+    <h1>BMI Calculator</h1>
+    <div class="panel">
+      <div class="row">
+        <div class="field">
+          <label for="bmiWeight">Weight (kg)</label>
+          <input type="number" id="bmiWeight" inputmode="decimal" min="0" step="any" value="70" />
+        </div>
+        <div class="field">
+          <label for="bmiHeight">Height (cm)</label>
+          <input type="number" id="bmiHeight" inputmode="decimal" min="0" step="any" value="170" />
+        </div>
+      </div>
+      <button class="calcbtn" id="bmiCalc">Calculate BMI</button>
+      <div class="result" id="bmiResult">
+        <div class="big" id="bmiBig"></div>
+        <button type="button" class="copybtn" data-copy="bmiBig">Copy result</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PERCENTAGE ================= -->
+  <section id="view-percent" class="view">
+    <button class="backbtn" data-back>← All tools</button>
+    <h1>Percentage Calculator</h1>
+    <div class="panel">
+      <div class="field">
+        <label>Question</label>
+        <div class="seg" id="pctSeg">
+          <button type="button" class="on" data-mode="of">% of a number</button>
+          <button type="button" data-mode="share">Share of total</button>
+          <button type="button" data-mode="change">% change</button>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="pctA" id="pctALabel">Percentage (%)</label>
+          <input type="number" id="pctA" inputmode="decimal" step="any" value="20" />
+        </div>
+        <div class="field">
+          <label for="pctB" id="pctBLabel">Of number</label>
+          <input type="number" id="pctB" inputmode="decimal" step="any" value="1500" />
+        </div>
+      </div>
+      <button class="calcbtn" id="pctCalc">Calculate</button>
+      <div class="result" id="pctResult">
+        <div class="big" id="pctBig"></div>
+        <button type="button" class="copybtn" data-copy="pctBig">Copy result</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  function fmt(n, dec){
+    if (!isFinite(n)) return "—";
+    if (dec === undefined) dec = (Math.abs(n) >= 1000 || Number.isInteger(n)) ? 0 : 2;
+    return n.toLocaleString("en-US", {minimumFractionDigits: dec, maximumFractionDigits: dec});
+  }
+  function fmtSmart(n){
+    if (!isFinite(n)) return "—";
+    if (n !== 0 && Math.abs(n) < 0.01) return n.toPrecision(4);
+    return n.toLocaleString("en-US", {maximumFractionDigits: 4});
+  }
+  function num(id){ var v = parseFloat($(id).value); return isNaN(v) ? 0 : v; }
+
+  /* ---------- Navigation ---------- */
+  function show(view){
+    var views = document.querySelectorAll(".view");
+    for (var i = 0; i < views.length; i++) views[i].classList.remove("active");
+    $("view-" + view).classList.add("active");
+    window.scrollTo(0, 0);
+  }
+  var cards = document.querySelectorAll("[data-open]");
+  for (var i = 0; i < cards.length; i++){
+    cards[i].addEventListener("click", function(){ show(this.getAttribute("data-open")); });
+  }
+  var backs = document.querySelectorAll("[data-back]");
+  for (var j = 0; j < backs.length; j++){
+    backs[j].addEventListener("click", function(){ show("home"); });
+  }
+
+  /* ---------- Search ---------- */
+  $("toolSearch").addEventListener("input", function(){
+    var q = this.value.trim().toLowerCase(), any = false;
+    for (var i = 0; i < cards.length; i++){
+      var match = !q || cards[i].getAttribute("data-name").indexOf(q) !== -1;
+      cards[i].style.display = match ? "" : "none";
+      if (match) any = true;
+    }
+    $("noResults").style.display = any ? "none" : "block";
+  });
+
+  /* ---------- Segmented controls ---------- */
+  function seg(id, cb){
+    var el = $(id);
+    el.addEventListener("click", function(e){
+      if (e.target.tagName !== "BUTTON") return;
+      var btns = el.querySelectorAll("button");
+      for (var i = 0; i < btns.length; i++) btns[i].classList.remove("on");
+      e.target.classList.add("on");
+      cb(e.target);
+    });
+  }
+
+  /* ================= CURRENCY ================= */
+  var CUR_NAMES = {
+    PKR:"Pakistani Rupee", USD:"US Dollar", EUR:"Euro", GBP:"British Pound",
+    AED:"UAE Dirham", SAR:"Saudi Riyal", KWD:"Kuwaiti Dinar", QAR:"Qatari Riyal",
+    OMR:"Omani Rial", BHD:"Bahraini Dinar", JPY:"Japanese Yen", CNY:"Chinese Yuan",
+    INR:"Indian Rupee", BDT:"Bangladeshi Taka", LKR:"Sri Lankan Rupee",
+    AUD:"Australian Dollar", CAD:"Canadian Dollar", CHF:"Swiss Franc",
+    SGD:"Singapore Dollar", HKD:"Hong Kong Dollar", NZD:"New Zealand Dollar",
+    MYR:"Malaysian Ringgit", TRY:"Turkish Lira", ZAR:"South African Rand",
+    THB:"Thai Baht", KRW:"South Korean Won", IDR:"Indonesian Rupiah",
+    PHP:"Philippine Peso", AFN:"Afghan Afghani", NPR:"Nepalese Rupee",
+    EGP:"Egyptian Pound", NGN:"Nigerian Naira", KES:"Kenyan Shilling",
+    GHS:"Ghanaian Cedi", MAD:"Moroccan Dirham", DZD:"Algerian Dinar",
+    IQD:"Iraqi Dinar", JOD:"Jordanian Dinar", UZS:"Uzbekistani Som",
+    KZT:"Kazakhstani Tenge", AZN:"Azerbaijani Manat", UAH:"Ukrainian Hryvnia",
+    PLN:"Polish Zloty", CZK:"Czech Koruna", HUF:"Hungarian Forint",
+    SEK:"Swedish Krona", NOK:"Norwegian Krone", DKK:"Danish Krone",
+    VND:"Vietnamese Dong", TWD:"Taiwan Dollar", BRL:"Brazilian Real",
+    MXN:"Mexican Peso", ARS:"Argentine Peso", COP:"Colombian Peso",
+    ETB:"Ethiopian Birr", XOF:"West African CFA Franc"
+  };
+  var curRates = null; // rates relative to USD
+  function fillCurrencySelects(codes){
+    var from = $("curFrom"), to = $("curTo");
+    from.innerHTML = ""; to.innerHTML = "";
+    codes.forEach(function(c){
+      var label = c + (CUR_NAMES[c] ? " — " + CUR_NAMES[c] : "");
+      from.appendChild(new Option(label, c));
+      to.appendChild(new Option(label, c));
+    });
+    from.value = codes.indexOf("USD") >= 0 ? "USD" : codes[0];
+    to.value = codes.indexOf("PKR") >= 0 ? "PKR" : codes[1] || codes[0];
+    syncCurManualLabels();
+  }
+  function syncCurManualLabels(){
+    var f = document.querySelectorAll(".curFromCode"), t = document.querySelectorAll(".curToCode");
+    for (var i = 0; i < f.length; i++) f[i].textContent = $("curFrom").value;
+    for (var k = 0; k < t.length; k++) t[k].textContent = $("curTo").value;
+  }
+  function curLiveRate(){
+    if (!curRates) return null;
+    var f = $("curFrom").value, t = $("curTo").value;
+    if (!curRates[f] || !curRates[t]) return null;
+    return curRates[t] / curRates[f];
+  }
+  function loadCurrency(){
+    fillCurrencySelects(Object.keys(CUR_NAMES));
+    fetch("https://open.er-api.com/v6/latest/USD")
+      .then(function(r){ if (!r.ok) throw new Error("bad"); return r.json(); })
+      .then(function(d){
+        if (!d || !d.rates) throw new Error("bad");
+        curRates = d.rates;
+        var extra = Object.keys(d.rates).filter(function(c){ return !CUR_NAMES[c]; }).sort();
+        fillCurrencySelects(Object.keys(CUR_NAMES).concat(extra));
+        var when = d.time_last_update_utc ? new Date(d.time_last_update_utc) : null;
+        $("curStatus").innerHTML = "Live rates loaded" + (when ? " · updated " + when.toLocaleDateString("en-GB", {day:"numeric", month:"short", year:"numeric"}) : "") + ". Rate shown after you convert.";
+        calcCurrency();
+      })
+      .catch(function(){
+        curRates = null;
+        $("curNote").classList.add("show");
+        $("curManualWrap").style.display = "";
+        $("curStatus").textContent = "No live rates — using your manual rate below.";
+      });
+  }
+  function calcCurrency(){
+    var amt = num("curAmount"), f = $("curFrom").value, t = $("curTo").value;
+    var rate = curLiveRate(), manual = false;
+    if (rate === null){
+      rate = parseFloat($("curManual").value);
+      manual = true;
+      if (isNaN(rate) || rate <= 0){
+        $("curBig").textContent = "Enter a rate above";
+        $("curResult").classList.add("show");
+        return;
+      }
+    }
+    var out = amt * rate;
+    $("curBig").textContent = fmt(amt) + " " + f + " = " + fmtSmart(out) + " " + t;
+    $("curResult").classList.add("show");
+  }
+  $("curCalc").addEventListener("click", calcCurrency);
+  $("curSwap").addEventListener("click", function(){
+    var f = $("curFrom").value; $("curFrom").value = $("curTo").value; $("curTo").value = f;
+    syncCurManualLabels(); calcCurrency();
+  });
+  $("curFrom").addEventListener("change", syncCurManualLabels);
+  $("curTo").addEventListener("change", syncCurManualLabels);
+  loadCurrency();
+
+  /* ================= GOLD ================= */
+  var TOLA_G = 11.6638, goldDir = "w2p";
+  seg("goldSeg", function(btn){
+    goldDir = btn.getAttribute("data-dir");
+    $("goldW2P").style.display = goldDir === "w2p" ? "" : "none";
+    $("goldP2W").style.display = goldDir === "p2w" ? "" : "none";
+  });
+  $("goldCalc").addEventListener("click", function(){
+    var price = num("goldPrice");
+    if (price <= 0){ $("goldBig").textContent = "Enter a gold price per tola"; $("goldResult").classList.add("show"); return; }
+    var perGram = price / TOLA_G;
+    if (goldDir === "w2p"){
+      var amt = num("goldAmount"), unit = $("goldUnit").value;
+      var grams = unit === "tola" ? amt * TOLA_G : unit === "g10" ? amt * 10 : unit === "ozt" ? amt * 31.1034768 : amt;
+      var value = grams * perGram;
+      var unitLabel = unit === "tola" ? "tola" : unit === "g10" ? "× 10 grams" : unit === "ozt" ? "troy ounce(s)" : "gram(s)";
+      $("goldBig").textContent = fmt(amt) + " " + unitLabel + " = Rs " + fmt(value);
+    } else {
+      var rupees = num("goldRupees");
+      var g = rupees / perGram, tola = g / TOLA_G;
+      $("goldBig").textContent = "Rs " + fmt(rupees) + " buys " + fmtSmart(tola) + " tola";
+    }
+    $("goldResult").classList.add("show");
+  });
+
+  /* ================= CRYPTO ================= */
+  var cryPrices = null; // {bitcoin:{pkr,usd},...}
+  var CRY_SYM = { bitcoin:"BTC", ethereum:"ETH", tether:"USDT" };
+  function loadCrypto(){
+    fetch("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,tether&vs_currencies=pkr,usd,eur,gbp")
+      .then(function(r){ if (!r.ok) throw new Error("bad"); return r.json(); })
+      .then(function(d){
+        if (!d || !d.bitcoin) throw new Error("bad");
+        cryPrices = d;
+        $("cryStatus").textContent = "Live prices loaded from CoinGecko. Convert to see the rate used.";
+        calcCrypto();
+      })
+      .catch(function(){
+        cryPrices = null;
+        $("cryNote").classList.add("show");
+        $("cryManualWrap").style.display = "";
+        $("cryStatus").textContent = "No live prices — using your manual price below.";
+      });
+  }
+  function calcCrypto(){
+    var amt = num("cryAmount"), coin = $("cryCoin").value, cur = $("cryTo").value;
+    var sym = CRY_SYM[coin], price = null, manual = false;
+    if (cryPrices && cryPrices[coin] && cryPrices[coin][cur]) price = cryPrices[coin][cur];
+    if (price === null){
+      price = parseFloat($("cryManual").value); manual = true;
+      if (isNaN(price) || price <= 0){
+        $("cryBig").textContent = "Enter the coin price above";
+        $("cryResult").classList.add("show");
+        return;
+      }
+    }
+    var out = amt * price, curLabel = cur.toUpperCase();
+    $("cryBig").textContent = fmtSmart(amt) + " " + sym + " = " + fmtSmart(out) + " " + curLabel;
+    $("cryResult").classList.add("show");
+  }
+  $("cryCalc").addEventListener("click", calcCrypto);
+  $("cryTo").addEventListener("change", function(){
+    $("cryManualCur").textContent = this.value.toUpperCase();
+  });
+  loadCrypto();
+
+  /* ================= FUEL ================= */
+  seg("fuelSeg", function(btn){ $("fuelPrice").value = btn.getAttribute("data-price"); });
+  $("fuelCalc").addEventListener("click", function(){
+    var dist = num("fuelDist"), mileage = num("fuelMileage"), price = num("fuelPrice");
+    if ($("fuelRound").checked) dist = dist * 2;
+    if (mileage <= 0){ $("fuelBig").textContent = "Enter your vehicle mileage"; $("fuelResult").classList.add("show"); return; }
+    var litres = dist / mileage, cost = litres * price;
+    $("fuelBig").textContent = "Rs " + fmt(cost) + " for " + fmt(dist) + " km";
+    $("fuelLitres").textContent = fmt(litres, 2) + " litres";
+    $("fuelCost").textContent = "Rs " + fmt(cost);
+    $("fuelPerKm").textContent = dist > 0 ? "Rs " + fmt(cost / dist, 2) : "—";
+    $("fuelResult").classList.add("show");
+  });
+
+  /* ================= LOAN ================= */
+  $("loanCalc").addEventListener("click", function(){
+    var P = num("loanAmount"), annual = num("loanRate"), n = Math.round(num("loanMonths"));
+    if (P <= 0 || n <= 0){ $("loanBig").textContent = "Enter an amount and term"; $("loanResult").classList.add("show"); return; }
+    var r = annual / 1200, emi;
+    if (r === 0) emi = P / n;
+    else { var f = Math.pow(1 + r, n); emi = P * r * f / (f - 1); }
+    var total = emi * n;
+    $("loanBig").textContent = "Rs " + fmt(emi) + " per month";
+    $("loanEmi").textContent = "Rs " + fmt(emi);
+    $("loanTotal").textContent = "Rs " + fmt(total);
+    $("loanInterest").textContent = "Rs " + fmt(total - P);
+    $("loanResult").classList.add("show");
+  });
+
+  /* ================= AGE ================= */
+  (function(){
+    var today = new Date();
+    $("ageAt").value = today.toISOString().slice(0, 10);
+  })();
+  $("ageCalc").addEventListener("click", function(){
+    var dobVal = $("ageDob").value, atVal = $("ageAt").value;
+    if (!dobVal){ $("ageBig").textContent = "Pick a date of birth first"; $("ageResult").classList.add("show"); return; }
+    var dob = new Date(dobVal + "T00:00:00"), at = atVal ? new Date(atVal + "T00:00:00") : new Date();
+    if (dob > at){ $("ageBig").textContent = "Date of birth is after the “age at” date"; $("ageResult").classList.add("show"); return; }
+    var y = at.getFullYear() - dob.getFullYear();
+    var m = at.getMonth() - dob.getMonth();
+    var d = at.getDate() - dob.getDate();
+    if (d < 0){ m--; var prev = new Date(at.getFullYear(), at.getMonth(), 0); d += prev.getDate(); }
+    if (m < 0){ y--; m += 12; }
+    var totalDays = Math.floor((at - dob) / 86400000);
+    var totalMonths = y * 12 + m;
+    var next = new Date(at.getFullYear(), dob.getMonth(), dob.getDate());
+    if (next <= at) next.setFullYear(at.getFullYear() + 1);
+    var daysToNext = Math.ceil((next - at) / 86400000);
+    $("ageBig").textContent = y + " years, " + m + " months, " + d + " days";
+    $("ageDays").textContent = fmt(totalDays) + " days";
+    $("ageMonths").textContent = fmt(totalMonths) + " months and " + d + " days";
+    $("ageNext").textContent = next.toLocaleDateString("en-GB", {day:"numeric", month:"long", year:"numeric"}) + " (in " + fmt(daysToNext) + " days)";
+    $("ageResult").classList.add("show");
+  });
+
+  /* ================= UNIT ================= */
+  var UNITS = {
+    length: { base:"metre", items:{
+      mm:{label:"Millimetre (mm)", f:0.001}, cm:{label:"Centimetre (cm)", f:0.01},
+      m:{label:"Metre (m)", f:1}, km:{label:"Kilometre (km)", f:1000},
+      inch:{label:"Inch (in)", f:0.0254}, ft:{label:"Foot (ft)", f:0.3048},
+      yd:{label:"Yard (yd)", f:0.9144}, mile:{label:"Mile", f:1609.344},
+      nmi:{label:"Nautical mile", f:1852} } },
+    weight: { base:"gram", items:{
+      mg:{label:"Milligram (mg)", f:0.001}, g:{label:"Gram (g)", f:1},
+      kg:{label:"Kilogram (kg)", f:1000}, tonne:{label:"Tonne (t)", f:1000000},
+      oz:{label:"Ounce (oz)", f:28.349523125}, lb:{label:"Pound (lb)", f:453.59237},
+      stone:{label:"Stone (st)", f:6350.29318} } },
+    area: { base:"square metre", items:{
+      sqft:{label:"Square foot (sq ft)", f:0.09290304}, sqyd:{label:"Square yard (sq yd)", f:0.83612736},
+      sqm:{label:"Square metre (sq m)", f:1}, marla:{label:"Marla", f:25.29285264},
+      kanal:{label:"Kanal", f:505.8570528}, acre:{label:"Acre", f:4046.8564224},
+      hectare:{label:"Hectare", f:10000} } },
+    volume: { base:"litre", items:{
+      ml:{label:"Millilitre (ml)", f:0.001}, l:{label:"Litre (L)", f:1},
+      m3:{label:"Cubic metre (m³)", f:1000}, galus:{label:"Gallon (US)", f:3.785411784},
+      galuk:{label:"Gallon (UK)", f:4.54609}, cup:{label:"Cup (US)", f:0.2365882365} } },
+    temp: { base:"celsius", items:{
+      c:{label:"Celsius (°C)"}, f:{label:"Fahrenheit (°F)"}, k:{label:"Kelvin (K)"} } }
+  };
+  function fillUnits(){
+    var cat = $("unitCat").value, items = UNITS[cat].items;
+    var from = $("unitFrom"), to = $("unitTo");
+    from.innerHTML = ""; to.innerHTML = "";
+    Object.keys(items).forEach(function(k){
+      from.appendChild(new Option(items[k].label, k));
+      to.appendChild(new Option(items[k].label, k));
+    });
+    var keys = Object.keys(items);
+    from.value = keys[0]; to.value = keys[1] || keys[0];
+    if (cat === "area"){ from.value = "marla"; to.value = "sqft"; }
+    if (cat === "length"){ from.value = "km"; to.value = "mile"; }
+    if (cat === "temp"){ from.value = "c"; to.value = "f"; }
+  }
+  function toCelsius(v, u){ return u === "c" ? v : u === "f" ? (v - 32) * 5 / 9 : v - 273.15; }
+  function fromCelsius(v, u){ return u === "c" ? v : u === "f" ? v * 9 / 5 + 32 : v + 273.15; }
+  $("unitCat").addEventListener("change", fillUnits);
+  $("unitSwap").addEventListener("click", function(){
+    var f = $("unitFrom").value; $("unitFrom").value = $("unitTo").value; $("unitTo").value = f;
+  });
+  $("unitCalc").addEventListener("click", function(){
+    var cat = $("unitCat").value, amt = num("unitAmount");
+    var fu = $("unitFrom").value, tu = $("unitTo").value, out;
+    if (cat === "temp"){
+      out = fromCelsius(toCelsius(amt, fu), tu);
+    } else {
+      var items = UNITS[cat].items;
+      out = amt * items[fu].f / items[tu].f;
+    }
+    $("unitBig").textContent = fmtSmart(amt) + " " + UNITS[cat].items[fu].label + " = " + fmtSmart(out) + " " + UNITS[cat].items[tu].label;
+    $("unitResult").classList.add("show");
+  });
+  fillUnits();
+
+  /* ================= BMI ================= */
+  $("bmiCalc").addEventListener("click", function(){
+    var w = num("bmiWeight"), h = num("bmiHeight");
+    if (w <= 0 || h <= 0){ $("bmiBig").textContent = "Enter weight and height"; $("bmiResult").classList.add("show"); return; }
+    var m = h / 100, bmi = w / (m * m);
+    var cat = bmi < 18.5 ? "Underweight" : bmi < 25 ? "Normal" : bmi < 30 ? "Overweight" : "Obese";
+    $("bmiBig").textContent = "BMI " + fmt(bmi, 1) + " — " + cat;
+    $("bmiResult").classList.add("show");
+  });
+
+  /* ================= PERCENTAGE ================= */
+  var pctMode = "of";
+  var PCT_LABELS = {
+    of: ["Percentage (%)", "Of number"],
+    share: ["Part (number)", "Total (number)"],
+    change: ["Old value", "New value"]
+  };
+  seg("pctSeg", function(btn){
+    pctMode = btn.getAttribute("data-mode");
+    $("pctALabel").textContent = PCT_LABELS[pctMode][0];
+    $("pctBLabel").textContent = PCT_LABELS[pctMode][1];
+  });
+  $("pctCalc").addEventListener("click", function(){
+    var a = num("pctA"), b = num("pctB");
+    if (pctMode === "of"){
+      var out = a / 100 * b;
+      $("pctBig").textContent = fmtSmart(a) + "% of " + fmtSmart(b) + " = " + fmtSmart(out);
+    } else if (pctMode === "share"){
+      if (b === 0){ $("pctBig").textContent = "Total cannot be zero"; $("pctResult").classList.add("show"); return; }
+      var pct = a / b * 100;
+      $("pctBig").textContent = fmtSmart(a) + " is " + fmt(pct, 2) + "% of " + fmtSmart(b);
+    } else {
+      if (a === 0){ $("pctBig").textContent = "Old value cannot be zero"; $("pctResult").classList.add("show"); return; }
+      var chg = (b - a) / Math.abs(a) * 100;
+      $("pctBig").textContent = (chg >= 0 ? "Increase" : "Decrease") + " of " + fmt(Math.abs(chg), 2) + "%";
+    }
+    $("pctResult").classList.add("show");
+  });
+  /* ---------- Copy result buttons ---------- */
+  var copyBtns = document.querySelectorAll(".copybtn");
+  for (var ci = 0; ci < copyBtns.length; ci++){
+    copyBtns[ci].addEventListener("click", function(){
+      var btn = this, target = $(btn.getAttribute("data-copy"));
+      var text = target ? target.textContent : "";
+      function done(){
+        btn.textContent = "Copied \u2713";
+        setTimeout(function(){ btn.textContent = "Copy result"; }, 1600);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done, done);
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (e) {}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  }
+
+  /* ---------- Quick-select chips ---------- */
+  function chipWire(id, fn){
+    var wrap = $(id);
+    if (!wrap) return;
+    var chips = wrap.querySelectorAll(".chip");
+    for (var i = 0; i < chips.length; i++){
+      chips[i].addEventListener("click", function(){ fn(this); });
+    }
+  }
+  chipWire("curChips", function(chip){
+    $("curFrom").value = chip.getAttribute("data-from");
+    $("curTo").value = chip.getAttribute("data-to");
+    syncCurManualLabels();
+    calcCurrency();
+  });
+  chipWire("goldChips", function(chip){
+    goldDir = "w2p";
+    var btns = $("goldSeg").querySelectorAll("button");
+    for (var i = 0; i < btns.length; i++) btns[i].classList.toggle("on", btns[i].getAttribute("data-dir") === "w2p");
+    $("goldW2P").style.display = "";
+    $("goldP2W").style.display = "none";
+    $("goldAmount").value = chip.getAttribute("data-amount");
+    $("goldUnit").value = chip.getAttribute("data-unit");
+    $("goldCalc").click();
+  });
+  chipWire("cryChips", function(chip){
+    $("cryCoin").value = chip.getAttribute("data-coin");
+    $("cryTo").value = chip.getAttribute("data-to");
+    $("cryManualCur").textContent = chip.getAttribute("data-to").toUpperCase();
+    calcCrypto();
+  });
+  chipWire("unitChips", function(chip){
+    $("unitCat").value = chip.getAttribute("data-cat");
+    fillUnits();
+    $("unitFrom").value = chip.getAttribute("data-from");
+    $("unitTo").value = chip.getAttribute("data-to");
+    $("unitCalc").click();
+  });
+
+})();
+</script>
+</body>
+</html>
