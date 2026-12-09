@@ -1,0 +1,2314 @@
+[
+ {
+  "id": "11-1-ex1.1-q1",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.1",
+  "question_no": "Q1",
+  "question_text": "Find the multiplicative inverse of each of the following complex numbers: (i) (-4, 7) (ii) (sqrt(2), -sqrt(5)) (iii) (1, 0)",
+  "solution_steps": [
+   {
+    "en": "The multiplicative inverse of (a, b) is (a/(a^2 + b^2), -b/(a^2 + b^2)).",
+    "ur": "مرکب عدد (a, b) کا ضربی معکوس (a/(a^2 + b^2), -b/(a^2 + b^2)) ہے۔",
+    "math": "(a, b)^-1 = (a/(a^2 + b^2), -b/(a^2 + b^2))"
+   },
+   {
+    "en": "(i) (-4, 7)^-1 = (-4/65, -7/65). (ii) (sqrt(2), -sqrt(5))^-1 = (sqrt(2)/7, sqrt(5)/7). (iii) (1, 0)^-1 = (1, 0).",
+    "ur": "(i) (-4, 7)^-1 = (-4/65, -7/65)۔ (ii) (sqrt(2), -sqrt(5))^-1 = (sqrt(2)/7, sqrt(5)/7)۔ (iii) (1, 0)^-1 = (1, 0)۔",
+    "math": "(i) (-4/65, -7/65); (ii) (sqrt(2)/7, sqrt(5)/7); (iii) (1, 0)"
+   }
+  ],
+  "final_answer": "(i) (-4/65, -7/65) (ii) (sqrt(2)/7, sqrt(5)/7) (iii) (1, 0)",
+  "final_answer_en": "The multiplicative inverses are (i) (-4/65, -7/65), (ii) (sqrt(2)/7, sqrt(5)/7) and (iii) (1, 0).",
+  "final_answer_ur": "ضربی معکوس یہ ہیں: (i) (-4/65, -7/65)، (ii) (sqrt(2)/7, sqrt(5)/7) اور (iii) (1, 0)۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 5,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.1-q2",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.1",
+  "question_no": "Q2",
+  "question_text": "Separate into real and imaginary parts (write as a simple complex number): (i) (2 - 7i)/(4 + 5i) (ii) (-2 + 3i)^2/(1 + i) (iii) i/(1 + i) (iv) (4 + 3i)^2/(4 - 3i)",
+  "solution_steps": [
+   {
+    "en": "Multiply the numerator and denominator by the conjugate of the denominator and simplify.",
+    "ur": "شمار کنندہ اور مخرج کو مخرج کے مزدوج سے ضرب دیں اور سادہ کریں۔",
+    "math": "Multiply by conjugate of denominator"
+   },
+   {
+    "en": "(i) (2 - 7i)(4 - 5i)/41 = (-27 - 38i)/41, so Re = -27/41 and Im = -38/41. (ii) (-2 + 3i)^2 = -5 - 12i, and (-5 - 12i)/(1 + i) = (-17 - 7i)/2, so Re = -17/2 and Im = -7/2.",
+    "ur": "(i) حقیقی حصہ -27/41 اور خیالی حصہ -38/41۔ (ii) حقیقی حصہ -17/2 اور خیالی حصہ -7/2۔",
+    "math": "(i) (-27 - 38i)/41; (ii) (-17 - 7i)/2"
+   },
+   {
+    "en": "(iii) i/(1 + i) = i(1 - i)/2 = (1 + i)/2, so Re = 1/2 and Im = 1/2. (iv) (4 + 3i)^2 = 7 + 24i, and (7 + 24i)/(4 - 3i) = (-44 + 117i)/25, so Re = -44/25 and Im = 117/25.",
+    "ur": "(iii) حقیقی حصہ 1/2 اور خیالی حصہ 1/2۔ (iv) حقیقی حصہ -44/25 اور خیالی حصہ 117/25۔",
+    "math": "(iii) (1 + i)/2; (iv) (-44 + 117i)/25"
+   }
+  ],
+  "final_answer": "(i) -27/41 - (38/41)i (ii) -17/2 - (7/2)i (iii) 1/2 + (1/2)i (iv) -44/25 + (117/25)i",
+  "final_answer_en": "The numbers in a + ib form are (i) -27/41 - (38/41)i, (ii) -17/2 - (7/2)i, (iii) 1/2 + (1/2)i and (iv) -44/25 + (117/25)i.",
+  "final_answer_ur": "a + ib کی شکل میں اعداد یہ ہیں: (i) -27/41 - (38/41)i، (ii) -17/2 - (7/2)i، (iii) 1/2 + (1/2)i اور (iv) -44/25 + (117/25)i۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 5,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.1-q3",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.1",
+  "question_no": "Q3",
+  "question_text": "Prove that z-bar = z iff z is real.",
+  "solution_steps": [
+   {
+    "en": "Let z = a + ib with a, b real. Then z-bar = a - ib. Now z-bar = z iff a - ib = a + ib, which holds iff -b = b, i.e. b = 0.",
+    "ur": "z = a + ib فرض کریں۔ پھر z-bar = a - ib۔ z-bar = z اس وقت اور صرف اس وقت جب b = 0 ہو۔",
+    "math": "z-bar = z iff b = 0"
+   },
+   {
+    "en": "b = 0 means z = a is real. Hence z-bar = z iff z is real.",
+    "ur": "b = 0 کا مطلب ہے کہ z حقیقی ہے۔ اس لیے z-bar = z اس وقت اور صرف اس وقت جب z حقیقی ہو۔",
+    "math": "z real iff b = 0"
+   }
+  ],
+  "final_answer": "z-bar = z iff z is real (proved)",
+  "final_answer_en": "It is proved that z-bar = z if and only if z is real.",
+  "final_answer_ur": "ثابت ہوا کہ z-bar = z اس وقت اور صرف اس وقت جب z حقیقی ہو۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 5,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.1-q4",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.1",
+  "question_no": "Q4",
+  "question_text": "For z in C, show that: (i) (z + z-bar)/2 = Re(z) (ii) (z - z-bar)/(2i) = Im(z) (iii) |z|^2 = z . z-bar",
+  "solution_steps": [
+   {
+    "en": "Let z = a + ib, so z-bar = a - ib and |z|^2 = a^2 + b^2.",
+    "ur": "z = a + ib فرض کریں، اس لیے z-bar = a - ib اور |z|^2 = a^2 + b^2۔",
+    "math": "z = a + ib; z-bar = a - ib"
+   },
+   {
+    "en": "(i) (z + z-bar)/2 = ((a + ib) + (a - ib))/2 = 2a/2 = a = Re(z). (ii) (z - z-bar)/(2i) = ((a + ib) - (a - ib))/(2i) = 2ib/(2i) = b = Im(z). (iii) z . z-bar = (a + ib)(a - ib) = a^2 + b^2 = |z|^2.",
+    "ur": "(i) (z + z-bar)/2 = Re(z)۔ (ii) (z - z-bar)/(2i) = Im(z)۔ (iii) z . z-bar = |z|^2۔",
+    "math": "(i) (z + z-bar)/2 = a; (ii) (z - z-bar)/(2i) = b; (iii) z . z-bar = a^2 + b^2"
+   }
+  ],
+  "final_answer": "(i) (z + z-bar)/2 = Re(z) (ii) (z - z-bar)/(2i) = Im(z) (iii) |z|^2 = z . z-bar (proved)",
+  "final_answer_en": "All three identities are proved: (z + z-bar)/2 = Re(z), (z - z-bar)/(2i) = Im(z) and |z|^2 = z . z-bar.",
+  "final_answer_ur": "تینوں شناختیں ثابت ہوئیں: (z + z-bar)/2 = Re(z)، (z - z-bar)/(2i) = Im(z) اور |z|^2 = z . z-bar۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 5,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.1-q5",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.1",
+  "question_no": "Q5",
+  "question_text": "If z1 = 2 + i, z2 = 3 - 2i, z3 = 1 + 3i, then express (z-bar 1 . z-bar 3)/z2 in the form of a + ib.",
+  "solution_steps": [
+   {
+    "en": "z-bar 1 = 2 - i and z-bar 3 = 1 - 3i. Their product is (2 - i)(1 - 3i) = 2 - 6i - i + 3i^2 = -1 - 7i.",
+    "ur": "z-bar 1 = 2 - i اور z-bar 3 = 1 - 3i۔ ان کا حاصل ضرب -1 - 7i ہے۔",
+    "math": "(2 - i)(1 - 3i) = -1 - 7i"
+   },
+   {
+    "en": "Divide by z2 = 3 - 2i: (-1 - 7i)/(3 - 2i) = (-1 - 7i)(3 + 2i)/13 = (11 - 23i)/13 = 11/13 - (23/13)i.",
+    "ur": "z2 = 3 - 2i سے تقسیم کریں: (11 - 23i)/13 = 11/13 - (23/13)i۔",
+    "math": "(11 - 23i)/13 = 11/13 - (23/13)i"
+   }
+  ],
+  "final_answer": "11/13 - (23/13)i",
+  "final_answer_en": "The expression in a + ib form is 11/13 - (23/13)i.",
+  "final_answer_ur": "a + ib کی شکل میں اظہار 11/13 - (23/13)i ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 5,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.1-q6",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.1",
+  "question_no": "Q6",
+  "question_text": "If z1 = 2 + 7i and z2 = -5 + 3i, then evaluate the following: (i) |2z1 - 4z2| (ii) |3z1 + 2 z-bar 1| (iii) |-7z2 + 2 z-bar 2| (iv) |(z1 + z2)^3|",
+  "solution_steps": [
+   {
+    "en": "(i) 2z1 - 4z2 = (4 + 14i) - (-20 + 12i) = 24 + 2i, so |2z1 - 4z2| = sqrt(576 + 4) = sqrt(580) = 2 sqrt(145). (ii) 3z1 + 2 z-bar 1 = (6 + 21i) + (4 - 14i) = 10 + 7i, so |3z1 + 2 z-bar 1| = sqrt(100 + 49) = sqrt(149).",
+    "ur": "(i) |2z1 - 4z2| = 2 sqrt(145)۔ (ii) |3z1 + 2 z-bar 1| = sqrt(149)۔",
+    "math": "(i) 2 sqrt(145); (ii) sqrt(149)"
+   },
+   {
+    "en": "(iii) -7z2 + 2 z-bar 2 = (35 - 21i) + (-10 - 6i) = 25 - 27i, so |-7z2 + 2 z-bar 2| = sqrt(625 + 729) = sqrt(1354). (iv) z1 + z2 = -3 + 10i, so |z1 + z2| = sqrt(109) and |(z1 + z2)^3| = 109 sqrt(109).",
+    "ur": "(iii) |-7z2 + 2 z-bar 2| = sqrt(1354)۔ (iv) |(z1 + z2)^3| = 109 sqrt(109)۔",
+    "math": "(iii) sqrt(1354); (iv) 109 sqrt(109)"
+   }
+  ],
+  "final_answer": "(i) 2 sqrt(145) (ii) sqrt(149) (iii) sqrt(1354) (iv) 109 sqrt(109)",
+  "final_answer_en": "The values are (i) 2 sqrt(145), (ii) sqrt(149), (iii) sqrt(1354) and (iv) 109 sqrt(109).",
+  "final_answer_ur": "قیمتیں یہ ہیں: (i) 2 sqrt(145)، (ii) sqrt(149)، (iii) sqrt(1354) اور (iv) 109 sqrt(109)۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 5,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.1-q7",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.1",
+  "question_no": "Q7",
+  "question_text": "Show that: i^(n+1) + i^(n+2) + i^(n+3) + i^(n+4) = 0, for all n in N.",
+  "solution_steps": [
+   {
+    "en": "Factor out i^(n+1): i^(n+1) + i^(n+2) + i^(n+3) + i^(n+4) = i^(n+1)(1 + i + i^2 + i^3).",
+    "ur": "i^(n+1) کو مشترک لیں: i^(n+1)(1 + i + i^2 + i^3)۔",
+    "math": "i^(n+1)(1 + i + i^2 + i^3)"
+   },
+   {
+    "en": "Since i^2 = -1 and i^3 = -i, we have 1 + i + i^2 + i^3 = 1 + i - 1 - i = 0, so the whole sum is 0 for all n in N.",
+    "ur": "چونکہ i^2 = -1 اور i^3 = -i، اس لیے 1 + i + i^2 + i^3 = 0، اس لیے پورا مجموعہ 0 ہے۔",
+    "math": "1 + i + i^2 + i^3 = 0"
+   }
+  ],
+  "final_answer": "i^(n+1) + i^(n+2) + i^(n+3) + i^(n+4) = 0 for all n in N (proved)",
+  "final_answer_en": "It is proved that i^(n+1) + i^(n+2) + i^(n+3) + i^(n+4) = 0 for all n in N.",
+  "final_answer_ur": "ثابت ہوا کہ i^(n+1) + i^(n+2) + i^(n+3) + i^(n+4) = 0 تمام n کے لیے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 5,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.1-q8",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.1",
+  "question_no": "Q8",
+  "question_text": "Find the least positive value of n, if ((1 + i)/(1 - i))^(2n) = 1",
+  "solution_steps": [
+   {
+    "en": "(1 + i)/(1 - i) = (1 + i)^2/2 = 2i/2 = i, so ((1 + i)/(1 - i))^(2n) = i^(2n) = (i^2)^n = (-1)^n.",
+    "ur": "(1 + i)/(1 - i) = i، اس لیے ((1 + i)/(1 - i))^(2n) = (-1)^n۔",
+    "math": "((1 + i)/(1 - i))^(2n) = (-1)^n"
+   },
+   {
+    "en": "(-1)^n = 1 requires n to be even, so the least positive value of n is 2.",
+    "ur": "(-1)^n = 1 کے لیے n جفت ہونا چاہیے، اس لیے n کی کم از کم مثبت قیمت 2 ہے۔",
+    "math": "n = 2"
+   }
+  ],
+  "final_answer": "n = 2",
+  "final_answer_en": "The least positive value of n is 2.",
+  "final_answer_ur": "n کی کم از کم مثبت قیمت 2 ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 5,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.1-q9",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.1",
+  "question_no": "Q9",
+  "question_text": "Show that, the value of i^n for n in N and n > 4 is i^r, where r is the remainder when n is divided by 4.",
+  "solution_steps": [
+   {
+    "en": "By the division algorithm, n = 4q + r with 0 <= r < 4. Then i^n = i^(4q + r) = (i^4)^q . i^r.",
+    "ur": "تقسیم کے الگورتھم سے n = 4q + r، جہاں 0 <= r < 4۔ پھر i^n = (i^4)^q . i^r۔",
+    "math": "i^n = (i^4)^q . i^r"
+   },
+   {
+    "en": "Since i^4 = 1, we get i^n = i^r, where r is the remainder when n is divided by 4.",
+    "ur": "چونکہ i^4 = 1، اس لیے i^n = i^r، جہاں r باقی ہے جب n کو 4 سے تقسیم کیا جائے۔",
+    "math": "i^n = i^r"
+   }
+  ],
+  "final_answer": "i^n = i^r, where r is the remainder when n is divided by 4 (proved)",
+  "final_answer_en": "It is proved that i^n = i^r, where r is the remainder when n is divided by 4.",
+  "final_answer_ur": "ثابت ہوا کہ i^n = i^r، جہاں r باقی ہے جب n کو 4 سے تقسیم کیا جائے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 5,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.2-q1",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.2",
+  "question_no": "Q1",
+  "question_text": "Find the real values of x and y in each of the following: (i) x + iy + 2 - 3i = i(5 - i)(3 + 4i) (ii) (x + iy)(1 - i) = (2 - 3i)(-5 + 5i)(-i 3/5) (iii) x/(2 + i) + y/(3 - i) = 4 + 5i",
+  "solution_steps": [
+   {
+    "en": "(i) Simplify the right side: i(5 - i)(3 + 4i) = i(19 + 17i) = -17 + 19i. Comparing with x + 2 + (y - 3)i gives x + 2 = -17 and y - 3 = 19.",
+    "ur": "(i) دائیں طرف کو سادہ کریں: i(5 - i)(3 + 4i) = -17 + 19i۔ موازنہ کرنے سے x + 2 = -17 اور y - 3 = 19۔",
+    "math": "(i) i(5 - i)(3 + 4i) = -17 + 19i; x + 2 = -17, y - 3 = 19"
+   },
+   {
+    "en": "(ii) The right side is (2 - 3i)(-5 + 5i)(-3i/5) = (5 + 25i)(-3i/5) = 15 - 3i. The left side is (x + y) + (y - x)i, so x + y = 15 and y - x = -3.",
+    "ur": "(ii) دائیں طرف 15 - 3i ہے اور بائیں طرف (x + y) + (y - x)i ہے، اس لیے x + y = 15 اور y - x = -3۔",
+    "math": "(ii) (2 - 3i)(-5 + 5i)(-3i/5) = 15 - 3i; x + y = 15, y - x = -3"
+   },
+   {
+    "en": "(iii) x/(2 + i) + y/(3 - i) = x(2 - i)/5 + y(3 + i)/10. Real parts: 2x/5 + 3y/10 = 4; imaginary parts: -x/5 + y/10 = 5. Solving gives x = -11 and y = 28.",
+    "ur": "(iii) حقیقی حصوں سے 2x/5 + 3y/10 = 4 اور خیالی حصوں سے -x/5 + y/10 = 5۔ حل کرنے سے x = -11 اور y = 28۔",
+    "math": "(iii) 2x/5 + 3y/10 = 4, -x/5 + y/10 = 5; x = -11, y = 28"
+   }
+  ],
+  "final_answer": "(i) x = -19, y = 22 (ii) x = 9, y = 6 (iii) x = -11, y = 28",
+  "final_answer_en": "The real values are (i) x = -19, y = 22; (ii) x = 9, y = 6; and (iii) x = -11, y = 28.",
+  "final_answer_ur": "حقیقی اقدار یہ ہیں: (i) x = -19, y = 22؛ (ii) x = 9, y = 6؛ اور (iii) x = -11, y = 28۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 7,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.2-q2",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.2",
+  "question_no": "Q2",
+  "question_text": "If z1 = -13 + 24i and z2 = x + yi, find the real values of x and y such that z1 - z2 = -27 + 15i",
+  "solution_steps": [
+   {
+    "en": "z1 - z2 = (-13 - x) + (24 - y)i = -27 + 15i. Comparing real and imaginary parts: -13 - x = -27 and 24 - y = 15.",
+    "ur": "z1 - z2 = (-13 - x) + (24 - y)i = -27 + 15i۔ حقیقی اور خیالی حصوں کا موازنہ کریں: -13 - x = -27 اور 24 - y = 15۔",
+    "math": "(-13 - x) + (24 - y)i = -27 + 15i; -13 - x = -27, 24 - y = 15"
+   }
+  ],
+  "final_answer": "x = 14, y = 9",
+  "final_answer_en": "The real values are x = 14 and y = 9.",
+  "final_answer_ur": "حقیقی اقدار x = 14 اور y = 9 ہیں۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 8,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.2-q3",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.2",
+  "question_no": "Q3",
+  "question_text": "Find the real values of x and y if: (i) (x + iy)^2 = 25 + 60i (ii) (x + iy)^2 = 64 + 48i (iii) (x + iy)^2 = (2i - 3)/(3 + i)",
+  "solution_steps": [
+   {
+    "en": "(i) Expanding gives x^2 - y^2 = 25 and 2xy = 60, so xy = 30. Then x^4 - 25x^2 - 900 = 0 gives x^2 = 45, so x = +-3 sqrt(5) and y = +-2 sqrt(5) with the same sign.",
+    "ur": "(i) پھیلانے سے x^2 - y^2 = 25 اور 2xy = 60، یعنی xy = 30۔ پھر x = ±3√5 اور y = ±2√5 (ایک ہی علامت)۔",
+    "math": "(i) x^2 - y^2 = 25, 2xy = 60; x^2 = 45; x = +-3 sqrt(5), y = +-2 sqrt(5)"
+   },
+   {
+    "en": "(ii) Similarly x^2 - y^2 = 64 and xy = 24, so x^4 - 64x^2 - 576 = 0 gives x^2 = 72, so x = +-6 sqrt(2) and y = +-2 sqrt(2) with the same sign.",
+    "ur": "(ii) اسی طرح x^2 - y^2 = 64 اور xy = 24، اس لیے x = ±6√2 اور y = ±2√2 (ایک ہی علامت)۔",
+    "math": "(ii) x^2 - y^2 = 64, 2xy = 48; x^2 = 72; x = +-6 sqrt(2), y = +-2 sqrt(2)"
+   },
+   {
+    "en": "(iii) (2i - 3)/(3 + i) = (-7 + 9i)/10, so x^2 - y^2 = -7/10 and 2xy = 9/10. With |z| = sqrt(1.3), x^2 = (sqrt(1.3) - 0.7)/2 = (sqrt(130) - 7)/20 and y^2 = (sqrt(130) + 7)/20, with x and y of the same sign.",
+    "ur": "(iii) (2i - 3)/(3 + i) = (-7 + 9i)/10، اس لیے x^2 - y^2 = -7/10 اور 2xy = 9/10۔ x اور y کی علامت ایک ہی ہے۔",
+    "math": "(iii) x^2 - y^2 = -7/10, 2xy = 9/10; x^2 = (sqrt(130) - 7)/20, y^2 = (sqrt(130) + 7)/20"
+   }
+  ],
+  "final_answer": "(i) x = +-3 sqrt(5), y = +-2 sqrt(5) (same sign) (ii) x = +-6 sqrt(2), y = +-2 sqrt(2) (same sign) (iii) x = +-sqrt((sqrt(130) - 7)/20), y = +-sqrt((sqrt(130) + 7)/20) (same sign)",
+  "final_answer_en": "The values are (i) x = +-3 sqrt(5), y = +-2 sqrt(5); (ii) x = +-6 sqrt(2), y = +-2 sqrt(2); and (iii) x = +-sqrt((sqrt(130) - 7)/20), y = +-sqrt((sqrt(130) + 7)/20), with x and y of the same sign in each case.",
+  "final_answer_ur": "اقدار یہ ہیں: (i) x = ±3√5, y = ±2√5؛ (ii) x = ±6√2, y = ±2√2؛ اور (iii) x = ±√((√130 - 7)/20), y = ±√((√130 + 7)/20)، ہر صورت میں x اور y کی علامت ایک ہی ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 8,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  },
+  "note": "The book's Answers key (p. 291) gives Q3(iii) as x = 0.46, y = 0.95 (truncated to two decimals); the exact values recorded here are x = +-0.469..., y = +-0.959...."
+ },
+ {
+  "id": "11-1-ex1.2-q4",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.2",
+  "question_no": "Q4",
+  "question_text": "If z1 = 2 + 3i and z2 = 1 - alpha, find the real value of alpha such that Im(z1 z2) = 7.",
+  "solution_steps": [
+   {
+    "en": "z1 z2 = (2 + 3i)(1 - alpha) = (2 - 2 alpha) + (3 - 3 alpha)i. Its imaginary part is 3 - 3 alpha = 7, so alpha = -4/3.",
+    "ur": "z1 z2 = (2 - 2α) + (3 - 3α)i۔ اس کا خیالی حصہ 3 - 3α = 7 ہے، اس لیے α = -4/3۔",
+    "math": "Im(z1 z2) = 3 - 3 alpha = 7; alpha = -4/3"
+   }
+  ],
+  "final_answer": "alpha = -4/3",
+  "final_answer_en": "The real value is alpha = -4/3.",
+  "final_answer_ur": "حقیقی قدر α = -4/3 ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 8,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.2-q5",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.2",
+  "question_no": "Q5",
+  "question_text": "If z1 = x + yi and z2 = a + bi, find x, y, a and b such that z1 + z2 = 10 + 4i and z1 - z2 = 6 + 2i.",
+  "solution_steps": [
+   {
+    "en": "Adding and subtracting: z1 + z2 gives x + a = 10 and y + b = 4; z1 - z2 gives x - a = 6 and y - b = 2. Solving the two pairs gives x = 8, a = 2 and y = 3, b = 1.",
+    "ur": "جمع اور تفریق سے: x + a = 10، y + b = 4، x - a = 6 اور y - b = 2۔ حل کرنے سے x = 8، a = 2 اور y = 3، b = 1۔",
+    "math": "x + a = 10, y + b = 4, x - a = 6, y - b = 2; x = 8, a = 2, y = 3, b = 1"
+   }
+  ],
+  "final_answer": "x = 8, y = 3, a = 2, b = 1",
+  "final_answer_en": "The values are x = 8, y = 3, a = 2 and b = 1.",
+  "final_answer_ur": "اقدار x = 8، y = 3، a = 2 اور b = 1 ہیں۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 8,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.2-q6",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.2",
+  "question_no": "Q6",
+  "question_text": "Show that for all z1, z2 in C, overline(z1 z2) = overline(z1) overline(z2)",
+  "solution_steps": [
+   {
+    "en": "Let z1 = a + ib and z2 = c + id. Then z1 z2 = (ac - bd) + i(ad + bc), so overline(z1 z2) = (ac - bd) - i(ad + bc).",
+    "ur": "فرض کریں z1 = a + ib اور z2 = c + id۔ پھر z1 z2 = (ac - bd) + i(ad + bc)، اس لیے اس کا مزدوج (ac - bd) - i(ad + bc) ہے۔",
+    "math": "overline(z1 z2) = (ac - bd) - i(ad + bc)"
+   },
+   {
+    "en": "Also overline(z1) overline(z2) = (a - ib)(c - id) = (ac - bd) - i(ad + bc), which equals overline(z1 z2). Hence proved.",
+    "ur": "نیز overline(z1) overline(z2) = (a - ib)(c - id) = (ac - bd) - i(ad + bc)، جو overline(z1 z2) کے برابر ہے۔ ثابت ہوا۔",
+    "math": "overline(z1) overline(z2) = (a - ib)(c - id) = (ac - bd) - i(ad + bc) = overline(z1 z2)"
+   }
+  ],
+  "final_answer": "overline(z1 z2) = overline(z1) overline(z2)",
+  "final_answer_en": "The conjugate of a product equals the product of the conjugates.",
+  "final_answer_ur": "حاصل ضرب کا مزدوج مزدوجوں کے حاصل ضرب کے برابر ہوتا ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 8,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.2-q7",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.2",
+  "question_no": "Q7",
+  "question_text": "Find the square root of the following complex numbers: (i) -7 - 24i (ii) 8 - 6i (iii) -15 - 36i (iv) 119 + 120i",
+  "solution_steps": [
+   {
+    "en": "Use sqrt(x + iy) = +-(sqrt((|z| + x)/2) + (iy/|y|) sqrt((|z| - x)/2)). (i) |z| = 25, y < 0: +-(3 - 4i). (ii) |z| = 10, y < 0: +-(3 - i).",
+    "ur": "(i) |z| = 25، y < 0: ±(3 - 4i)۔ (ii) |z| = 10، y < 0: ±(3 - i)۔",
+    "math": "(i) sqrt(-7 - 24i) = +-(3 - 4i); (ii) sqrt(8 - 6i) = +-(3 - i)"
+   },
+   {
+    "en": "(iii) |z| = 39, y < 0: sqrt((39 - 15)/2) = 2 sqrt(3) and sqrt((39 + 15)/2) = 3 sqrt(3), so +-(2 sqrt(3) - 3 sqrt(3) i). (iv) |z| = 169, y > 0: +-(12 + 5i).",
+    "ur": "(iii) |z| = 39، y < 0: ±(2√3 - 3√3 i)۔ (iv) |z| = 169، y > 0: ±(12 + 5i)۔",
+    "math": "(iii) sqrt(-15 - 36i) = +-(2 sqrt(3) - 3 sqrt(3) i); (iv) sqrt(119 + 120i) = +-(12 + 5i)"
+   }
+  ],
+  "final_answer": "(i) +-(3 - 4i) (ii) +-(3 - i) (iii) +-(2 sqrt(3) - 3 sqrt(3) i) (iv) +-(12 + 5i)",
+  "final_answer_en": "The square roots are (i) +-(3 - 4i), (ii) +-(3 - i), (iii) +-(2 sqrt(3) - 3 sqrt(3) i) and (iv) +-(12 + 5i).",
+  "final_answer_ur": "جزر یہ ہیں: (i) ±(3 - 4i)، (ii) ±(3 - i)، (iii) ±(2√3 - 3√3 i) اور (iv) ±(12 + 5i)۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 8,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.2-q8",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.2",
+  "question_no": "Q8",
+  "question_text": "Find the square root of 13 - 20 sqrt(3) i and represent it on an Argand diagram.",
+  "solution_steps": [
+   {
+    "en": "Here x = 13, y = -20 sqrt(3) and |z| = sqrt(169 + 1200) = 37. The square root is +-(sqrt((37 + 13)/2) - i sqrt((37 - 13)/2)) = +-(5 - 2 sqrt(3) i).",
+    "ur": "یہاں x = 13، y = -20√3 اور |z| = 37۔ جزر ±(5 - 2√3 i) ہے۔",
+    "math": "sqrt(13 - 20 sqrt(3) i) = +-(5 - 2 sqrt(3) i)"
+   },
+   {
+    "en": "On the Argand diagram the two roots are the points (5, -2 sqrt(3)) and (-5, 2 sqrt(3)), plotted on the complex plane.",
+    "ur": "آرگنڈ خاکے پر دونوں جزر (5, -2√3) اور (-5, 2√3) کے نقاط ہیں۔",
+    "math": "Points (5, -2 sqrt(3)) and (-5, 2 sqrt(3)) on the Argand diagram"
+   }
+  ],
+  "final_answer": "+-(5 - 2 sqrt(3) i), represented by the points (5, -2 sqrt(3)) and (-5, 2 sqrt(3)) on the Argand diagram",
+  "final_answer_en": "The square roots are +-(5 - 2 sqrt(3) i), represented by the points (5, -2 sqrt(3)) and (-5, 2 sqrt(3)) on the Argand diagram.",
+  "final_answer_ur": "جزر ±(5 - 2√3 i) ہیں، جو آرگنڈ خاکے پر (5, -2√3) اور (-5, 2√3) کے نقاط سے ظاہر ہوتے ہیں۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 8,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.2-q9",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.2",
+  "question_no": "Q9",
+  "question_text": "Find the real values of x and y if (-7 + i)(x + iy) + (-1 - 5i) = i(11 - i)",
+  "solution_steps": [
+   {
+    "en": "Left side: (-7 + i)(x + iy) = (-7x - y) + (x - 7y)i, so with (-1 - 5i) it is (-7x - y - 1) + (x - 7y - 5)i. Right side: i(11 - i) = 1 + 11i.",
+    "ur": "بائیں طرف (-7x - y - 1) + (x - 7y - 5)i ہے اور دائیں طرف 1 + 11i ہے۔",
+    "math": "(-7x - y - 1) + (x - 7y - 5)i = 1 + 11i"
+   },
+   {
+    "en": "Comparing parts: -7x - y = 2 and x - 7y = 16. Solving gives x = 1/25 and y = -57/25.",
+    "ur": "حصوں کا موازنہ کرنے سے: -7x - y = 2 اور x - 7y = 16۔ حل کرنے سے x = 1/25 اور y = -57/25۔",
+    "math": "-7x - y = 2, x - 7y = 16; x = 1/25, y = -57/25"
+   }
+  ],
+  "final_answer": "x = 1/25, y = -57/25",
+  "final_answer_en": "The real values are x = 1/25 and y = -57/25.",
+  "final_answer_ur": "حقیقی اقدار x = 1/25 اور y = -57/25 ہیں۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 8,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.2-q10",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.2",
+  "question_no": "Q10",
+  "question_text": "Find the real values of x and y if (5 - 2i)(x + iy) + 3 = i(11 - i) - 4i",
+  "solution_steps": [
+   {
+    "en": "Left side: (5 - 2i)(x + iy) + 3 = (5x + 2y + 3) + (-2x + 5y)i. Right side: i(11 - i) - 4i = 1 + 7i.",
+    "ur": "بائیں طرف (5x + 2y + 3) + (-2x + 5y)i ہے اور دائیں طرف 1 + 7i ہے۔",
+    "math": "(5x + 2y + 3) + (-2x + 5y)i = 1 + 7i"
+   },
+   {
+    "en": "Comparing parts: 5x + 2y = -2 and -2x + 5y = 7. Solving gives x = -24/29 and y = 31/29.",
+    "ur": "حصوں کا موازنہ کرنے سے: 5x + 2y = -2 اور -2x + 5y = 7۔ حل کرنے سے x = -24/29 اور y = 31/29۔",
+    "math": "5x + 2y = -2, -2x + 5y = 7; x = -24/29, y = 31/29"
+   }
+  ],
+  "final_answer": "x = -24/29, y = 31/29",
+  "final_answer_en": "The real values are x = -24/29 and y = 31/29.",
+  "final_answer_ur": "حقیقی اقدار x = -24/29 اور y = 31/29 ہیں۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 8,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.2-q11",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.2",
+  "question_no": "Q11",
+  "question_text": "Find the real values of u and v if (u - 2)/(2 + i) + (v - 3)/(2 - i) = 4i",
+  "solution_steps": [
+   {
+    "en": "Rationalising: (u - 2)(2 - i)/5 + (v - 3)(2 + i)/5 = 4i. Real part: [2(u - 2) + 2(v - 3)]/5 = 0, so u + v = 5. Imaginary part: [-(u - 2) + (v - 3)]/5 = 4, so v - u = 21.",
+    "ur": "مخرج کو ناطق کرنے سے حقیقی حصہ 0 اور خیالی حصہ 4 ملتا ہے: u + v = 5 اور v - u = 21۔",
+    "math": "2(u - 2) + 2(v - 3) = 0; -(u - 2) + (v - 3) = 20; u + v = 5, v - u = 21"
+   },
+   {
+    "en": "Solving u + v = 5 and v - u = 21 gives u = -8 and v = 13.",
+    "ur": "حل کرنے سے u = -8 اور v = 13۔",
+    "math": "u = -8, v = 13"
+   }
+  ],
+  "final_answer": "u = -8, v = 13",
+  "final_answer_en": "The real values are u = -8 and v = 13.",
+  "final_answer_ur": "حقیقی اقدار u = -8 اور v = 13 ہیں۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 8,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.2-q12",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.2",
+  "question_no": "Q12",
+  "question_text": "If z1 = 4 + 5i and z2 = alpha - 2i, find the real values of alpha such that Re(z1 z2) = 20.",
+  "solution_steps": [
+   {
+    "en": "z1 z2 = (4 + 5i)(alpha - 2i) = (4 alpha + 10) + (5 alpha - 8)i. Its real part is 4 alpha + 10 = 20, so alpha = 5/2.",
+    "ur": "z1 z2 = (4α + 10) + (5α - 8)i۔ اس کا حقیقی حصہ 4α + 10 = 20 ہے، اس لیے α = 5/2۔",
+    "math": "Re(z1 z2) = 4 alpha + 10 = 20; alpha = 5/2"
+   }
+  ],
+  "final_answer": "alpha = 5/2",
+  "final_answer_en": "The real value is alpha = 5/2.",
+  "final_answer_ur": "حقیقی قدر α = 5/2 ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 8,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.3-q1",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.3",
+  "question_no": "Q1",
+  "question_text": "Factorize the following: (i) a^2 + 4b^2 (ii) 9a^2 + 16b^2 (iii) 3x^2 + 3y^2 (iv) 144x^2 + 225y^2 (v) z^2 - 2iz - 1 (vi) z^2 + 6z + 13 (vii) z^2 + 4z + 5 (viii) 2z^2 - 22z + 65",
+  "solution_steps": [
+   {
+    "en": "(i) a^2 + 4b^2 = a^2 - (2bi)^2 = (a - 2bi)(a + 2bi). (ii) 9a^2 + 16b^2 = (3a - 4bi)(3a + 4bi). (iii) 3x^2 + 3y^2 = 3(x - iy)(x + iy). (iv) 144x^2 + 225y^2 = (12x - 15yi)(12x + 15yi).",
+    "ur": "(i) a^2 + 4b^2 = (a - 2bi)(a + 2bi)۔ (ii) 9a^2 + 16b^2 = (3a - 4bi)(3a + 4bi)۔ (iii) 3x^2 + 3y^2 = 3(x - iy)(x + iy)۔ (iv) 144x^2 + 225y^2 = (12x - 15yi)(12x + 15yi)۔",
+    "math": "(i) (a - 2bi)(a + 2bi); (ii) (3a - 4bi)(3a + 4bi); (iii) 3(x - iy)(x + iy); (iv) (12x - 15yi)(12x + 15yi)"
+   },
+   {
+    "en": "(v) z^2 - 2iz - 1 = (z - i)^2. (vi) z^2 + 6z + 13 = (z + 3)^2 + 4 = (z + 3 - 2i)(z + 3 + 2i). (vii) z^2 + 4z + 5 = (z + 2 - i)(z + 2 + i). (viii) 2z^2 - 22z + 65 = 2(z - 11/2 - 3i/2)(z - 11/2 + 3i/2).",
+    "ur": "(v) z^2 - 2iz - 1 = (z - i)^2۔ (vi) z^2 + 6z + 13 = (z + 3 - 2i)(z + 3 + 2i)۔ (vii) z^2 + 4z + 5 = (z + 2 - i)(z + 2 + i)۔ (viii) 2z^2 - 22z + 65 = 2(z - 11/2 - 3i/2)(z - 11/2 + 3i/2)۔",
+    "math": "(v) (z - i)^2; (vi) (z + 3 - 2i)(z + 3 + 2i); (vii) (z + 2 - i)(z + 2 + i); (viii) 2(z - 11/2 - 3i/2)(z - 11/2 + 3i/2)"
+   }
+  ],
+  "final_answer": "(i) (a - 2bi)(a + 2bi) (ii) (3a - 4bi)(3a + 4bi) (iii) 3(x - iy)(x + iy) (iv) (12x - 15yi)(12x + 15yi) (v) (z - i)^2 (vi) (z + 3 - 2i)(z + 3 + 2i) (vii) (z + 2 - i)(z + 2 + i) (viii) 2(z - 11/2 - 3i/2)(z - 11/2 + 3i/2)",
+  "final_answer_en": "The factorizations are (i) (a - 2bi)(a + 2bi), (ii) (3a - 4bi)(3a + 4bi), (iii) 3(x - iy)(x + iy), (iv) (12x - 15yi)(12x + 15yi), (v) (z - i)^2, (vi) (z + 3 - 2i)(z + 3 + 2i), (vii) (z + 2 - i)(z + 2 + i) and (viii) 2(z - 11/2 - 3i/2)(z - 11/2 + 3i/2).",
+  "final_answer_ur": "تجزیے یہ ہیں: (i) (a - 2bi)(a + 2bi)، (ii) (3a - 4bi)(3a + 4bi)، (iii) 3(x - iy)(x + iy)، (iv) (12x - 15yi)(12x + 15yi)، (v) (z - i)^2، (vi) (z + 3 - 2i)(z + 3 + 2i)، (vii) (z + 2 - i)(z + 2 + i) اور (viii) 2(z - 11/2 - 3i/2)(z - 11/2 + 3i/2)۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 11,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.3-q2",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.3",
+  "question_no": "Q2",
+  "question_text": "Factorize the following polynomials into its linear factors: (i) z^3 + 8 (ii) z^3 + 27 (iii) z^3 - 2z^2 + 16z - 32 (iv) z^4 + 21z^2 - 100 (v) z^4 - 16 (vi) z^4 + 3z^2 - 4 (vii) z^4 + 5z^2 + 6 (viii) z^4 - 32z^2 - 3969",
+  "solution_steps": [
+   {
+    "en": "(i) z^3 + 8 = (z + 2)(z^2 - 2z + 4) = (z + 2)(z - 1 - sqrt(3) i)(z - 1 + sqrt(3) i). (ii) z^3 + 27 = (z + 3)(z^2 - 3z + 9) = (z + 3)(z - (3 + 3 sqrt(3) i)/2)(z - (3 - 3 sqrt(3) i)/2).",
+    "ur": "(i) z^3 + 8 = (z + 2)(z - 1 - √3 i)(z - 1 + √3 i)۔ (ii) z^3 + 27 = (z + 3)(z - (3 + 3√3 i)/2)(z - (3 - 3√3 i)/2)۔",
+    "math": "(i) (z + 2)(z - 1 - sqrt(3) i)(z - 1 + sqrt(3) i); (ii) (z + 3)(z - (3 + 3 sqrt(3) i)/2)(z - (3 - 3 sqrt(3) i)/2)"
+   },
+   {
+    "en": "(iii) z^3 - 2z^2 + 16z - 32 = (z - 2)(z^2 + 16) = (z - 2)(z - 4i)(z + 4i). (iv) z^4 + 21z^2 - 100 = (z^2 - 4)(z^2 + 25) = (z - 2)(z + 2)(z - 5i)(z + 5i).",
+    "ur": "(iii) z^3 - 2z^2 + 16z - 32 = (z - 2)(z - 4i)(z + 4i)۔ (iv) z^4 + 21z^2 - 100 = (z - 2)(z + 2)(z - 5i)(z + 5i)۔",
+    "math": "(iii) (z - 2)(z - 4i)(z + 4i); (iv) (z - 2)(z + 2)(z - 5i)(z + 5i)"
+   },
+   {
+    "en": "(v) z^4 - 16 = (z - 2)(z + 2)(z - 2i)(z + 2i). (vi) z^4 + 3z^2 - 4 = (z^2 - 1)(z^2 + 4) = (z - 1)(z + 1)(z - 2i)(z + 2i). (vii) z^4 + 5z^2 + 6 = (z^2 + 2)(z^2 + 3) = (z - sqrt(2) i)(z + sqrt(2) i)(z - sqrt(3) i)(z + sqrt(3) i). (viii) z^4 - 32z^2 - 3969 = (z^2 - 81)(z^2 + 49) = (z - 9)(z + 9)(z - 7i)(z + 7i).",
+    "ur": "(v) z^4 - 16 = (z - 2)(z + 2)(z - 2i)(z + 2i)۔ (vi) z^4 + 3z^2 - 4 = (z - 1)(z + 1)(z - 2i)(z + 2i)۔ (vii) z^4 + 5z^2 + 6 = (z - √2 i)(z + √2 i)(z - √3 i)(z + √3 i)۔ (viii) z^4 - 32z^2 - 3969 = (z - 9)(z + 9)(z - 7i)(z + 7i)۔",
+    "math": "(v) (z - 2)(z + 2)(z - 2i)(z + 2i); (vi) (z - 1)(z + 1)(z - 2i)(z + 2i); (vii) (z - sqrt(2) i)(z + sqrt(2) i)(z - sqrt(3) i)(z + sqrt(3) i); (viii) (z - 9)(z + 9)(z - 7i)(z + 7i)"
+   }
+  ],
+  "final_answer": "(i) (z + 2)(z - 1 - sqrt(3) i)(z - 1 + sqrt(3) i) (ii) (z + 3)(z - (3 + 3 sqrt(3) i)/2)(z - (3 - 3 sqrt(3) i)/2) (iii) (z - 2)(z - 4i)(z + 4i) (iv) (z - 2)(z + 2)(z - 5i)(z + 5i) (v) (z - 2)(z + 2)(z - 2i)(z + 2i) (vi) (z - 1)(z + 1)(z - 2i)(z + 2i) (vii) (z - sqrt(2) i)(z + sqrt(2) i)(z - sqrt(3) i)(z + sqrt(3) i) (viii) (z - 9)(z + 9)(z - 7i)(z + 7i)",
+  "final_answer_en": "The linear factorizations are (i) (z + 2)(z - 1 - sqrt(3) i)(z - 1 + sqrt(3) i), (ii) (z + 3)(z - (3 + 3 sqrt(3) i)/2)(z - (3 - 3 sqrt(3) i)/2), (iii) (z - 2)(z - 4i)(z + 4i), (iv) (z - 2)(z + 2)(z - 5i)(z + 5i), (v) (z - 2)(z + 2)(z - 2i)(z + 2i), (vi) (z - 1)(z + 1)(z - 2i)(z + 2i), (vii) (z - sqrt(2) i)(z + sqrt(2) i)(z - sqrt(3) i)(z + sqrt(3) i) and (viii) (z - 9)(z + 9)(z - 7i)(z + 7i).",
+  "final_answer_ur": "خطی تجزیے یہ ہیں: (i) (z + 2)(z - 1 - √3 i)(z - 1 + √3 i)، (ii) (z + 3)(z - (3 + 3√3 i)/2)(z - (3 - 3√3 i)/2)، (iii) (z - 2)(z - 4i)(z + 4i)، (iv) (z - 2)(z + 2)(z - 5i)(z + 5i)، (v) (z - 2)(z + 2)(z - 2i)(z + 2i)، (vi) (z - 1)(z + 1)(z - 2i)(z + 2i)، (vii) (z - √2 i)(z + √2 i)(z - √3 i)(z + √3 i) اور (viii) (z - 9)(z + 9)(z - 7i)(z + 7i)۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 11,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.3-q3",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.3",
+  "question_no": "Q3",
+  "question_text": "Find the roots of z^4 + 7z^2 - 144 = 0 and hence express it as a product of linear factors.",
+  "solution_steps": [
+   {
+    "en": "Let w = z^2: w^2 + 7w - 144 = 0 gives (w - 9)(w + 16) = 0, so z^2 = 9 or z^2 = -16. Hence the roots are z = 3, -3, 4i, -4i.",
+    "ur": "w = z^2 رکھیں: (w - 9)(w + 16) = 0، اس لیے z^2 = 9 یا z^2 = -16۔ جزر z = 3, -3, 4i, -4i ہیں۔",
+    "math": "z^2 = 9 or z^2 = -16; z = 3, -3, 4i, -4i"
+   },
+   {
+    "en": "Hence z^4 + 7z^2 - 144 = (z - 3)(z + 3)(z - 4i)(z + 4i).",
+    "ur": "اس لیے z^4 + 7z^2 - 144 = (z - 3)(z + 3)(z - 4i)(z + 4i)۔",
+    "math": "z^4 + 7z^2 - 144 = (z - 3)(z + 3)(z - 4i)(z + 4i)"
+   }
+  ],
+  "final_answer": "Roots: 3, -3, 4i, -4i; z^4 + 7z^2 - 144 = (z - 3)(z + 3)(z - 4i)(z + 4i)",
+  "final_answer_en": "The roots are 3, -3, 4i and -4i, and z^4 + 7z^2 - 144 = (z - 3)(z + 3)(z - 4i)(z + 4i).",
+  "final_answer_ur": "جزر 3، -3، 4i اور -4i ہیں، اور z^4 + 7z^2 - 144 = (z - 3)(z + 3)(z - 4i)(z + 4i)۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 11,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.3-q4",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.3",
+  "question_no": "Q4",
+  "question_text": "Solve the following complex quadratic equations by completing square method: (i) 2z^2 - 3z + 4 = 0 (ii) z^2 - 6z + 30 = 0 (iii) 3z^2 - 18z + 50 = 0 (iv) z^2 + 4z + 13 = 0 (v) 2z^2 + 6z + 9 = 0 (vi) 3z^2 - 5z + 7 = 0",
+  "solution_steps": [
+   {
+    "en": "(i) 2z^2 - 3z + 4 = 0 gives (z - 3/4)^2 = -23/16, so z = 3/4 +- sqrt(23) i/4. (ii) z^2 - 6z + 30 = 0 gives (z - 3)^2 = -21, so z = 3 +- sqrt(21) i.",
+    "ur": "(i) z = 3/4 ± √23 i/4۔ (ii) z = 3 ± √21 i۔",
+    "math": "(i) z = 3/4 +- sqrt(23) i/4; (ii) z = 3 +- sqrt(21) i"
+   },
+   {
+    "en": "(iii) 3z^2 - 18z + 50 = 0 gives (z - 3)^2 = -23/3, so z = 3 +- sqrt(69) i/3. (iv) z^2 + 4z + 13 = 0 gives (z + 2)^2 = -9, so z = -2 +- 3i.",
+    "ur": "(iii) z = 3 ± √69 i/3۔ (iv) z = -2 ± 3i۔",
+    "math": "(iii) z = 3 +- sqrt(69) i/3; (iv) z = -2 +- 3i"
+   },
+   {
+    "en": "(v) 2z^2 + 6z + 9 = 0 gives (z + 3/2)^2 = -9/4, so z = -3/2 +- 3i/2. (vi) 3z^2 - 5z + 7 = 0 gives (z - 5/6)^2 = -59/36, so z = 5/6 +- sqrt(59) i/6.",
+    "ur": "(v) z = -3/2 ± 3i/2۔ (vi) z = 5/6 ± √59 i/6۔",
+    "math": "(v) z = -3/2 +- 3i/2; (vi) z = 5/6 +- sqrt(59) i/6"
+   }
+  ],
+  "final_answer": "(i) z = 3/4 +- sqrt(23) i/4 (ii) z = 3 +- sqrt(21) i (iii) z = 3 +- sqrt(69) i/3 (iv) z = -2 +- 3i (v) z = -3/2 +- 3i/2 (vi) z = 5/6 +- sqrt(59) i/6",
+  "final_answer_en": "The solutions are (i) z = 3/4 +- sqrt(23) i/4, (ii) z = 3 +- sqrt(21) i, (iii) z = 3 +- sqrt(69) i/3, (iv) z = -2 +- 3i, (v) z = -3/2 +- 3i/2 and (vi) z = 5/6 +- sqrt(59) i/6.",
+  "final_answer_ur": "حل یہ ہیں: (i) z = 3/4 ± √23 i/4، (ii) z = 3 ± √21 i، (iii) z = 3 ± √69 i/3، (iv) z = -2 ± 3i، (v) z = -3/2 ± 3i/2 اور (vi) z = 5/6 ± √59 i/6۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 11,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.3-q5",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.3",
+  "question_no": "Q5",
+  "question_text": "Solve the following equations: (i) 2z^4 - 32 = 0 (ii) 3z^5 - 243z = 0 (iii) 5z^5 - 5z = 0 (iv) z^3 - 5z^2 + z - 5 = 0 (v) 4z^4 - 25z^2 - 21 = 0 (vi) z^3 + z^2 + z + 1 = 0",
+  "solution_steps": [
+   {
+    "en": "(i) z^4 = 16, so z = 2, -2, 2i, -2i. (ii) 3z(z^4 - 81) = 0, so z = 0, 3, -3, 3i, -3i. (iii) 5z(z^4 - 1) = 0, so z = 0, 1, -1, i, -i.",
+    "ur": "(i) z = 2, -2, 2i, -2i۔ (ii) z = 0, 3, -3, 3i, -3i۔ (iii) z = 0, 1, -1, i, -i۔",
+    "math": "(i) z^4 = 16; z = 2, -2, 2i, -2i; (ii) z = 0, 3, -3, 3i, -3i; (iii) z = 0, 1, -1, i, -i"
+   },
+   {
+    "en": "(iv) z^2(z - 5) + (z - 5) = (z - 5)(z^2 + 1) = 0, so z = 5, i, -i. (v) 4z^4 - 25z^2 - 21 = (z^2 - 7)(4z^2 + 3) = 0, so z = +-sqrt(7), +-sqrt(3) i/2. (vi) z^2(z + 1) + (z + 1) = (z + 1)(z^2 + 1) = 0, so z = -1, i, -i.",
+    "ur": "(iv) z = 5, i, -i۔ (v) z = ±√7, ±√3 i/2۔ (vi) z = -1, i, -i۔",
+    "math": "(iv) (z - 5)(z^2 + 1) = 0; z = 5, i, -i; (v) (z^2 - 7)(4z^2 + 3) = 0; z = +-sqrt(7), +-sqrt(3) i/2; (vi) (z + 1)(z^2 + 1) = 0; z = -1, i, -i"
+   }
+  ],
+  "final_answer": "(i) z = 2, -2, 2i, -2i (ii) z = 0, 3, -3, 3i, -3i (iii) z = 0, 1, -1, i, -i (iv) z = 5, i, -i (v) z = +-sqrt(7), +-sqrt(3) i/2 (vi) z = -1, i, -i",
+  "final_answer_en": "The solutions are (i) z = 2, -2, 2i, -2i; (ii) z = 0, 3, -3, 3i, -3i; (iii) z = 0, 1, -1, i, -i; (iv) z = 5, i, -i; (v) z = +-sqrt(7), +-sqrt(3) i/2; and (vi) z = -1, i, -i.",
+  "final_answer_ur": "حل یہ ہیں: (i) z = 2, -2, 2i, -2i؛ (ii) z = 0, 3, -3, 3i, -3i؛ (iii) z = 0, 1, -1, i, -i؛ (iv) z = 5, i, -i؛ (v) z = ±√7, ±√3 i/2؛ اور (vi) z = -1, i, -i۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 11,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.3-q6",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.3",
+  "question_no": "Q6",
+  "question_text": "Find a polynomial P(z) of degree 3 with zeros 3, -2i, 2i and satisfying P(1) = 20.",
+  "solution_steps": [
+   {
+    "en": "With zeros 3, -2i and 2i, P(z) = a(z - 3)(z + 2i)(z - 2i) = a(z - 3)(z^2 + 4). Then P(1) = a(-2)(5) = -10a = 20, so a = -2.",
+    "ur": "صفر 3، -2i اور 2i کے ساتھ P(z) = a(z - 3)(z^2 + 4)۔ P(1) = -10a = 20، اس لیے a = -2۔",
+    "math": "P(z) = a(z - 3)(z^2 + 4); P(1) = -10a = 20; a = -2"
+   },
+   {
+    "en": "Hence P(z) = -2(z - 3)(z^2 + 4) = -2z^3 + 6z^2 - 8z + 24.",
+    "ur": "اس لیے P(z) = -2z^3 + 6z^2 - 8z + 24۔",
+    "math": "P(z) = -2(z - 3)(z^2 + 4) = -2z^3 + 6z^2 - 8z + 24"
+   }
+  ],
+  "final_answer": "P(z) = -2z^3 + 6z^2 - 8z + 24",
+  "final_answer_en": "The polynomial is P(z) = -2z^3 + 6z^2 - 8z + 24.",
+  "final_answer_ur": "کثیر رقمی P(z) = -2z^3 + 6z^2 - 8z + 24 ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 11,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.3-q7",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.3",
+  "question_no": "Q7",
+  "question_text": "Find a polynomial P(z) of degree 4 with zeros 2i, -2i, 1, -1, and satisfying P(2) = 240.",
+  "solution_steps": [
+   {
+    "en": "With the given zeros, P(z) = a(z - 2i)(z + 2i)(z - 1)(z + 1) = a(z^2 + 4)(z^2 - 1). Then P(2) = a(8)(3) = 24a = 240, so a = 10.",
+    "ur": "دیے گئے صفر کے ساتھ P(z) = a(z^2 + 4)(z^2 - 1)۔ P(2) = 24a = 240، اس لیے a = 10۔",
+    "math": "P(z) = a(z^2 + 4)(z^2 - 1); P(2) = 24a = 240; a = 10"
+   },
+   {
+    "en": "Hence P(z) = 10(z^2 + 4)(z^2 - 1) = 10z^4 + 30z^2 - 40.",
+    "ur": "اس لیے P(z) = 10z^4 + 30z^2 - 40۔",
+    "math": "P(z) = 10(z^2 + 4)(z^2 - 1) = 10z^4 + 30z^2 - 40"
+   }
+  ],
+  "final_answer": "P(z) = 10z^4 + 30z^2 - 40",
+  "final_answer_en": "The polynomial is P(z) = 10z^4 + 30z^2 - 40.",
+  "final_answer_ur": "کثیر رقمی P(z) = 10z^4 + 30z^2 - 40 ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 11,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.3-q8",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.3",
+  "question_no": "Q8",
+  "question_text": "Find a polynomial P(z) of degree 4 with zeros 4, -4, 1 + i, 1 - i and satisfying P(2) = 72.",
+  "solution_steps": [
+   {
+    "en": "With the given zeros, P(z) = a(z - 4)(z + 4)(z - 1 - i)(z - 1 + i) = a(z^2 - 16)(z^2 - 2z + 2). Then P(2) = a(-12)(2) = -24a = 72, so a = -3.",
+    "ur": "دیے گئے صفر کے ساتھ P(z) = a(z^2 - 16)(z^2 - 2z + 2)۔ P(2) = -24a = 72، اس لیے a = -3۔",
+    "math": "P(z) = a(z^2 - 16)(z^2 - 2z + 2); P(2) = -24a = 72; a = -3"
+   },
+   {
+    "en": "Hence P(z) = -3(z^2 - 16)(z^2 - 2z + 2) = -3z^4 + 6z^3 + 42z^2 - 96z + 96.",
+    "ur": "اس لیے P(z) = -3z^4 + 6z^3 + 42z^2 - 96z + 96۔",
+    "math": "P(z) = -3(z^2 - 16)(z^2 - 2z + 2) = -3z^4 + 6z^3 + 42z^2 - 96z + 96"
+   }
+  ],
+  "final_answer": "P(z) = -3z^4 + 6z^3 + 42z^2 - 96z + 96",
+  "final_answer_en": "The polynomial is P(z) = -3z^4 + 6z^3 + 42z^2 - 96z + 96.",
+  "final_answer_ur": "کثیر رقمی P(z) = -3z^4 + 6z^3 + 42z^2 - 96z + 96 ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 11,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.4-q1",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.4",
+  "question_no": "Q1",
+  "question_text": "Find the three cube roots of: (i) 8 (ii) -8 (iii) -27 (iv) 64 (v) -125",
+  "solution_steps": [
+   {
+    "en": "The three cube roots of a are a, a omega and a omega^2, where omega = (-1 + sqrt(3) i)/2. (i) Cube roots of 8: 2, 2 omega = -1 + sqrt(3) i and 2 omega^2 = -1 - sqrt(3) i. (ii) Cube roots of -8: -2, -2 omega = 1 - sqrt(3) i and -2 omega^2 = 1 + sqrt(3) i.",
+    "ur": "(i) 8 کے تین مکعب جزر: 2، -1 + √3 i اور -1 - √3 i۔ (ii) -8 کے: -2، 1 - √3 i اور 1 + √3 i۔",
+    "math": "(i) 2, 2 omega, 2 omega^2 = 2, -1 + sqrt(3) i, -1 - sqrt(3) i; (ii) -2, 1 - sqrt(3) i, 1 + sqrt(3) i"
+   },
+   {
+    "en": "(iii) Cube roots of -27: -3, (3 - 3 sqrt(3) i)/2 and (3 + 3 sqrt(3) i)/2. (iv) Cube roots of 64: 4, -2 + 2 sqrt(3) i and -2 - 2 sqrt(3) i. (v) Cube roots of -125: -5, (5 - 5 sqrt(3) i)/2 and (5 + 5 sqrt(3) i)/2.",
+    "ur": "(iii) -27 کے: -3، (3 - 3√3 i)/2 اور (3 + 3√3 i)/2۔ (iv) 64 کے: 4، -2 + 2√3 i اور -2 - 2√3 i۔ (v) -125 کے: -5، (5 - 5√3 i)/2 اور (5 + 5√3 i)/2۔",
+    "math": "(iii) -3, (3 - 3 sqrt(3) i)/2, (3 + 3 sqrt(3) i)/2; (iv) 4, -2 + 2 sqrt(3) i, -2 - 2 sqrt(3) i; (v) -5, (5 - 5 sqrt(3) i)/2, (5 + 5 sqrt(3) i)/2"
+   }
+  ],
+  "final_answer": "(i) 2, -1 + sqrt(3) i, -1 - sqrt(3) i (ii) -2, 1 - sqrt(3) i, 1 + sqrt(3) i (iii) -3, (3 - 3 sqrt(3) i)/2, (3 + 3 sqrt(3) i)/2 (iv) 4, -2 + 2 sqrt(3) i, -2 - 2 sqrt(3) i (v) -5, (5 - 5 sqrt(3) i)/2, (5 + 5 sqrt(3) i)/2",
+  "final_answer_en": "The three cube roots are (i) 2, -1 + sqrt(3) i, -1 - sqrt(3) i; (ii) -2, 1 - sqrt(3) i, 1 + sqrt(3) i; (iii) -3, (3 - 3 sqrt(3) i)/2, (3 + 3 sqrt(3) i)/2; (iv) 4, -2 + 2 sqrt(3) i, -2 - 2 sqrt(3) i; and (v) -5, (5 - 5 sqrt(3) i)/2, (5 + 5 sqrt(3) i)/2.",
+  "final_answer_ur": "تین مکعب جزر یہ ہیں: (i) 2، -1 + √3 i، -1 - √3 i؛ (ii) -2، 1 - √3 i، 1 + √3 i؛ (iii) -3، (3 - 3√3 i)/2، (3 + 3√3 i)/2؛ (iv) 4، -2 + 2√3 i، -2 - 2√3 i؛ اور (v) -5، (5 - 5√3 i)/2، (5 + 5√3 i)/2۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 13,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.4-q2",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.4",
+  "question_no": "Q2",
+  "question_text": "Find the four fourth roots of 16, 81, 625. Also show that their sum is zero in each case.",
+  "solution_steps": [
+   {
+    "en": "The four fourth roots of a^4 are a, -a, ai and -ai. For 16: 2, -2, 2i, -2i, and 2 + (-2) + 2i + (-2i) = 0. For 81: 3, -3, 3i, -3i, and 3 + (-3) + 3i + (-3i) = 0.",
+    "ur": "16 کے چوتھے جزر: 2، -2، 2i، -2i، جن کا مجموعہ 0 ہے۔ 81 کے: 3، -3، 3i، -3i، مجموعہ 0۔",
+    "math": "16: 2, -2, 2i, -2i; sum = 0; 81: 3, -3, 3i, -3i; sum = 0"
+   },
+   {
+    "en": "For 625: 5, -5, 5i, -5i, and 5 + (-5) + 5i + (-5i) = 0. Hence the sum of the four fourth roots is zero in each case.",
+    "ur": "625 کے چوتھے جزر: 5، -5، 5i، -5i، جن کا مجموعہ 0 ہے۔",
+    "math": "625: 5, -5, 5i, -5i; sum = 0"
+   }
+  ],
+  "final_answer": "16: 2, -2, 2i, -2i (sum 0); 81: 3, -3, 3i, -3i (sum 0); 625: 5, -5, 5i, -5i (sum 0)",
+  "final_answer_en": "The four fourth roots are 2, -2, 2i, -2i for 16; 3, -3, 3i, -3i for 81; and 5, -5, 5i, -5i for 625, and their sum is zero in each case.",
+  "final_answer_ur": "چوتھے جزر: 16 کے 2، -2، 2i، -2i؛ 81 کے 3، -3، 3i، -3i؛ اور 625 کے 5، -5، 5i، -5i ہیں، اور ہر صورت میں ان کا مجموعہ صفر ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 13,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.4-q3",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.4",
+  "question_no": "Q3",
+  "question_text": "If 1, omega, omega^2 are the cube roots of unity, show that 1 + omega^n + omega^{2n} = 3 where n is a multiple of 3 respectively.",
+  "solution_steps": [
+   {
+    "en": "Let n = 3m for some integer m. Then omega^n = (omega^3)^m = 1^m = 1 and omega^{2n} = (omega^3)^{2m} = 1. Hence 1 + omega^n + omega^{2n} = 1 + 1 + 1 = 3.",
+    "ur": "n = 3m رکھیں۔ پھر ω^n = 1 اور ω^{2n} = 1، اس لیے 1 + ω^n + ω^{2n} = 3۔",
+    "math": "n = 3m: omega^n = 1, omega^{2n} = 1; 1 + omega^n + omega^{2n} = 3"
+   }
+  ],
+  "final_answer": "1 + omega^n + omega^{2n} = 3 when n is a multiple of 3",
+  "final_answer_en": "When n is a multiple of 3, 1 + omega^n + omega^{2n} = 3.",
+  "final_answer_ur": "جب n، 3 کا اضعاف ہو تو 1 + ω^n + ω^{2n} = 3 ہوتا ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 13,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  },
+  "note": "As printed, the question states only the multiple-of-3 case (value 3); for n not a multiple of 3 the same sum equals 0."
+ },
+ {
+  "id": "11-1-ex1.4-q4",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.4",
+  "question_no": "Q4",
+  "question_text": "Evaluate: (i) ((-1 + sqrt(-3))/2)^7 + ((-1 - sqrt(-3))/2)^7 (ii) (-1 + sqrt(-3))^5 + (-1 - sqrt(-3))^5",
+  "solution_steps": [
+   {
+    "en": "(i) (-1 + sqrt(-3))/2 = omega and (-1 - sqrt(-3))/2 = omega^2. So the sum is omega^7 + omega^{14} = omega + omega^2 = -1.",
+    "ur": "(i) (-1 + √-3)/2 = ω اور (-1 - √-3)/2 = ω^2۔ اس لیے مجموعہ ω^7 + ω^{14} = ω + ω^2 = -1۔",
+    "math": "(i) omega^7 + omega^{14} = omega + omega^2 = -1"
+   },
+   {
+    "en": "(ii) -1 + sqrt(-3) = 2 omega and -1 - sqrt(-3) = 2 omega^2. So the sum is (2 omega)^5 + (2 omega^2)^5 = 32(omega^5 + omega^{10}) = 32(omega^2 + omega) = 32(-1) = -32.",
+    "ur": "(ii) -1 + √-3 = 2ω اور -1 - √-3 = 2ω^2۔ اس لیے مجموعہ 32(ω^2 + ω) = -32۔",
+    "math": "(ii) (2 omega)^5 + (2 omega^2)^5 = 32(omega^2 + omega) = -32"
+   }
+  ],
+  "final_answer": "(i) -1 (ii) -32",
+  "final_answer_en": "The values are (i) -1 and (ii) -32.",
+  "final_answer_ur": "اقدار (i) -1 اور (ii) -32 ہیں۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 13,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.4-q5",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.4",
+  "question_no": "Q5",
+  "question_text": "Show that (1 - omega + omega^2)(1 - omega^2 + omega^4)(1 - omega^4 + omega^8)(1 - omega^8 + omega^{16}) ... to 2n factors = 2^{2n}",
+  "solution_steps": [
+   {
+    "en": "Since 1 + omega + omega^2 = 0, we have 1 - omega + omega^2 = -2 omega and 1 - omega^2 + omega^4 = 1 - omega^2 + omega = -2 omega^2. The factors alternate between -2 omega and -2 omega^2.",
+    "ur": "چونکہ 1 + ω + ω^2 = 0، اس لیے 1 - ω + ω^2 = -2ω اور 1 - ω^2 + ω^4 = -2ω^2۔ عوامل باری باری -2ω اور -2ω^2 ہیں۔",
+    "math": "1 - omega + omega^2 = -2 omega; 1 - omega^2 + omega^4 = -2 omega^2"
+   },
+   {
+    "en": "Among 2n factors there are n factors -2 omega and n factors -2 omega^2. Their product is (-2 omega)^n (-2 omega^2)^n = 2^{2n} (omega^3)^n = 2^{2n}, since omega^3 = 1.",
+    "ur": "2n عوامل میں n عوامل -2ω اور n عوامل -2ω^2 ہیں۔ ان کا حاصل ضرب 2^{2n} ہے۔",
+    "math": "(-2 omega)^n (-2 omega^2)^n = 2^{2n} (omega^3)^n = 2^{2n}"
+   }
+  ],
+  "final_answer": "(1 - omega + omega^2)(1 - omega^2 + omega^4)... to 2n factors = 2^{2n}",
+  "final_answer_en": "The product of the 2n factors equals 2^{2n}.",
+  "final_answer_ur": "2n عوامل کا حاصل ضرب 2^{2n} کے برابر ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 13,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.4-q6",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.4",
+  "question_no": "Q6",
+  "question_text": "Prove that ((i + sqrt(3))/2)^8 + ((i - sqrt(3))/2)^8 = -1.",
+  "solution_steps": [
+   {
+    "en": "(i + sqrt(3))/2 = (sqrt(3) + i)/2 = cos 30 deg + i sin 30 deg, so its 8th power is cos 240 deg + i sin 240 deg = -1/2 - sqrt(3) i/2.",
+    "ur": "(i + √3)/2 کی 8ویں طاقت -1/2 - √3 i/2 ہے۔",
+    "math": "((sqrt(3) + i)/2)^8 = cos 240 deg + i sin 240 deg = -1/2 - sqrt(3) i/2"
+   },
+   {
+    "en": "Similarly ((i - sqrt(3))/2)^8 = (-1/2 + sqrt(3) i/2). Adding: (-1/2 - sqrt(3) i/2) + (-1/2 + sqrt(3) i/2) = -1. Hence proved.",
+    "ur": "اسی طرح دوسری طاقت -1/2 + √3 i/2 ہے۔ جمع کرنے سے -1 ملتا ہے۔ ثابت ہوا۔",
+    "math": "((i - sqrt(3))/2)^8 = -1/2 + sqrt(3) i/2; sum = -1"
+   }
+  ],
+  "final_answer": "((i + sqrt(3))/2)^8 + ((i - sqrt(3))/2)^8 = -1",
+  "final_answer_en": "The sum equals -1.",
+  "final_answer_ur": "مجموعہ -1 کے برابر ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 13,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.4-q7",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.4",
+  "question_no": "Q7",
+  "question_text": "Evaluate sum_{k=0}^{5} omega^{2k}, where omega is an imaginary cube root of unity.",
+  "solution_steps": [
+   {
+    "en": "The sum is 1 + omega^2 + omega^4 + omega^6 + omega^8 + omega^{10}. Using omega^3 = 1: omega^4 = omega, omega^6 = 1, omega^8 = omega^2 and omega^{10} = omega.",
+    "ur": "مجموعہ 1 + ω^2 + ω^4 + ω^6 + ω^8 + ω^{10} ہے۔ ω^3 = 1 استعمال کرنے سے یہ 2(1 + ω + ω^2) بن جاتا ہے۔",
+    "math": "sum = 1 + omega^2 + omega + 1 + omega^2 + omega = 2(1 + omega + omega^2)"
+   },
+   {
+    "en": "Since 1 + omega + omega^2 = 0, the sum is 2(0) = 0.",
+    "ur": "چونکہ 1 + ω + ω^2 = 0، اس لیے مجموعہ 0 ہے۔",
+    "math": "2(1 + omega + omega^2) = 0"
+   }
+  ],
+  "final_answer": "0",
+  "final_answer_en": "The sum equals 0.",
+  "final_answer_ur": "مجموعہ 0 کے برابر ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 13,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.4-q8",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.4",
+  "question_no": "Q8",
+  "question_text": "If omega is an imaginary cube roots of unity, prove that (a + b omega^2 + c omega)/(a omega^2 + b omega + c) = omega",
+  "solution_steps": [
+   {
+    "en": "Multiply the denominator by omega: omega(a omega^2 + b omega + c) = a omega^3 + b omega^2 + c omega = a + b omega^2 + c omega, since omega^3 = 1.",
+    "ur": "مخرج کو ω سے ضرب دیں: ω(aω^2 + bω + c) = a + bω^2 + cω، کیونکہ ω^3 = 1۔",
+    "math": "omega(a omega^2 + b omega + c) = a omega^3 + b omega^2 + c omega = a + b omega^2 + c omega"
+   },
+   {
+    "en": "Hence the numerator equals omega times the denominator, so the fraction equals omega. Hence proved.",
+    "ur": "اس لیے شمار کنندہ مخرج کا ω گنا ہے، تو کسر ω کے برابر ہے۔ ثابت ہوا۔",
+    "math": "(a + b omega^2 + c omega) = omega(a omega^2 + b omega + c); ratio = omega"
+   }
+  ],
+  "final_answer": "(a + b omega^2 + c omega)/(a omega^2 + b omega + c) = omega",
+  "final_answer_en": "The fraction equals omega.",
+  "final_answer_ur": "کسر ω کے برابر ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 13,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.4-q9",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.4",
+  "question_no": "Q9",
+  "question_text": "If omega is a cube root of unity, prove that (a omega^{12} + b omega^{17} + c omega^{19})/(a omega^{14} + b omega^{22} + c omega^{30}) = omega",
+  "solution_steps": [
+   {
+    "en": "Reduce the powers modulo 3 using omega^3 = 1: omega^{12} = 1, omega^{17} = omega^2, omega^{19} = omega, so the numerator is a + b omega^2 + c omega. In the denominator omega^{14} = omega^2, omega^{22} = omega and omega^{30} = 1, so it is a omega^2 + b omega + c.",
+    "ur": "طاقتوں کو 3 کے باقی سے کم کریں: شمار کنندہ a + bω^2 + cω اور مخرج aω^2 + bω + c ہے۔",
+    "math": "numerator = a + b omega^2 + c omega; denominator = a omega^2 + b omega + c"
+   },
+   {
+    "en": "By Q8, (a + b omega^2 + c omega)/(a omega^2 + b omega + c) = omega. Hence proved.",
+    "ur": "سوال 8 کے مطابق یہ کسر ω کے برابر ہے۔ ثابت ہوا۔",
+    "math": "ratio = omega by Q8"
+   }
+  ],
+  "final_answer": "(a omega^{12} + b omega^{17} + c omega^{19})/(a omega^{14} + b omega^{22} + c omega^{30}) = omega",
+  "final_answer_en": "The fraction equals omega.",
+  "final_answer_ur": "کسر ω کے برابر ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 13,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q1",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q1",
+  "question_text": "Plot the following points: (i) (2, 75 deg) (ii) (-3, 120 deg) (iii) (2, pi/6) (iv) (5, 5pi/6) (v) (-5/2, pi/3) (vi) (-3, -2pi/3) (vii) (-9/2, -19pi/12) (viii) (-5/2, 5pi/12)",
+  "solution_steps": [
+   {
+    "en": "For a polar point (r, theta) the Cartesian coordinates are x = r cos theta and y = r sin theta. (i) (2 cos 75 deg, 2 sin 75 deg) = ((sqrt(6) - sqrt(2))/2, (sqrt(6) + sqrt(2))/2) approx (0.52, 1.93). (ii) (-3 cos 120 deg, -3 sin 120 deg) = (3/2, -3 sqrt(3)/2) approx (1.5, -2.60).",
+    "ur": "(i) نقطہ ((√6 - √2)/2, (√6 + √2)/2) ≈ (0.52, 1.93) ہے۔ (ii) نقطہ (3/2, -3√3/2) ≈ (1.5, -2.60) ہے۔",
+    "math": "(i) (2 cos 75 deg, 2 sin 75 deg) = ((sqrt(6) - sqrt(2))/2, (sqrt(6) + sqrt(2))/2); (ii) (3/2, -3 sqrt(3)/2)"
+   },
+   {
+    "en": "(iii) (sqrt(3), 1). (iv) (-5 sqrt(3)/2, 5/2). (v) (-5/4, -5 sqrt(3)/4). (vi) (3/2, 3 sqrt(3)/2). (vii) (-9(sqrt(6) - sqrt(2))/8, -9(sqrt(6) + sqrt(2))/8) approx (-1.16, -4.35). (viii) (-5(sqrt(6) - sqrt(2))/8, -5(sqrt(6) + sqrt(2))/8) approx (-0.65, -2.41). Plot each point at these Cartesian coordinates.",
+    "ur": "(iii) (√3, 1)۔ (iv) (-5√3/2, 5/2)۔ (v) (-5/4, -5√3/4)۔ (vi) (3/2, 3√3/2)۔ (vii) ≈ (-1.16, -4.35)۔ (viii) ≈ (-0.65, -2.41)۔",
+    "math": "(iii) (sqrt(3), 1); (iv) (-5 sqrt(3)/2, 5/2); (v) (-5/4, -5 sqrt(3)/4); (vi) (3/2, 3 sqrt(3)/2); (vii) (-9(sqrt(6) - sqrt(2))/8, -9(sqrt(6) + sqrt(2))/8); (viii) (-5(sqrt(6) - sqrt(2))/8, -5(sqrt(6) + sqrt(2))/8)"
+   }
+  ],
+  "final_answer": "(i) ((sqrt(6) - sqrt(2))/2, (sqrt(6) + sqrt(2))/2) (ii) (3/2, -3 sqrt(3)/2) (iii) (sqrt(3), 1) (iv) (-5 sqrt(3)/2, 5/2) (v) (-5/4, -5 sqrt(3)/4) (vi) (3/2, 3 sqrt(3)/2) (vii) (-9(sqrt(6) - sqrt(2))/8, -9(sqrt(6) + sqrt(2))/8) (viii) (-5(sqrt(6) - sqrt(2))/8, -5(sqrt(6) + sqrt(2))/8)",
+  "final_answer_en": "The points in Cartesian coordinates are (i) ((sqrt(6) - sqrt(2))/2, (sqrt(6) + sqrt(2))/2), (ii) (3/2, -3 sqrt(3)/2), (iii) (sqrt(3), 1), (iv) (-5 sqrt(3)/2, 5/2), (v) (-5/4, -5 sqrt(3)/4), (vi) (3/2, 3 sqrt(3)/2), (vii) (-9(sqrt(6) - sqrt(2))/8, -9(sqrt(6) + sqrt(2))/8) and (viii) (-5(sqrt(6) - sqrt(2))/8, -5(sqrt(6) + sqrt(2))/8).",
+  "final_answer_ur": "کارتیسی مختصات میں نقاط یہ ہیں: (i) ((√6 - √2)/2, (√6 + √2)/2)، (ii) (3/2, -3√3/2)، (iii) (√3, 1)، (iv) (-5√3/2, 5/2)، (v) (-5/4, -5√3/4)، (vi) (3/2, 3√3/2)، (vii) (-9(√6 - √2)/8, -9(√6 + √2)/8) اور (viii) (-5(√6 - √2)/8, -5(√6 + √2)/8)۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 20,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q2",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q2",
+  "question_text": "Express the following complex numbers in polar form: (i) 4 + 3i (ii) 1 + i (iii) 1/2 + (sqrt(3)/2)i (iv) -5/2 - (5 sqrt(3)/2)i (v) (1 - i)/(1 + i) (vi) (sqrt(3) + i)/(1 + sqrt(3) i) (vii) (3 + 4i)/(4 + 3i)",
+  "solution_steps": [
+   {
+    "en": "(i) r = 5 and theta = tan^{-1}(3/4), so 5(cos theta + i sin theta) with theta = tan^{-1}(3/4) approx 36.87 deg. (ii) r = sqrt(2), theta = 45 deg: sqrt(2)(cos 45 deg + i sin 45 deg). (iii) r = 1, theta = 60 deg: cos 60 deg + i sin 60 deg.",
+    "ur": "(i) 5(cos θ + i sin θ)، θ = tan^{-1}(3/4) ≈ 36.87°۔ (ii) √2(cos 45° + i sin 45°)۔ (iii) cos 60° + i sin 60°۔",
+    "math": "(i) 5(cos tan^{-1}(3/4) + i sin tan^{-1}(3/4)); (ii) sqrt(2)(cos 45 deg + i sin 45 deg); (iii) cos 60 deg + i sin 60 deg"
+   },
+   {
+    "en": "(iv) r = 5, theta = -120 deg: 5(cos(-120 deg) + i sin(-120 deg)). (v) (1 - i)/(1 + i) = -i = cos(-90 deg) + i sin(-90 deg). (vi) (sqrt(3) + i)/(1 + sqrt(3) i) = (sqrt(3) - i)/2 = cos(-30 deg) + i sin(-30 deg). (vii) (3 + 4i)/(4 + 3i) = (24 + 7i)/25 = cos theta + i sin theta with theta = tan^{-1}(7/24) approx 16.26 deg.",
+    "ur": "(iv) 5(cos(-120°) + i sin(-120°))۔ (v) cos(-90°) + i sin(-90°)۔ (vi) cos(-30°) + i sin(-30°)۔ (vii) cos θ + i sin θ، θ = tan^{-1}(7/24) ≈ 16.26°۔",
+    "math": "(iv) 5(cos(-120 deg) + i sin(-120 deg)); (v) cos(-90 deg) + i sin(-90 deg); (vi) cos(-30 deg) + i sin(-30 deg); (vii) cos tan^{-1}(7/24) + i sin tan^{-1}(7/24)"
+   }
+  ],
+  "final_answer": "(i) 5(cos tan^{-1}(3/4) + i sin tan^{-1}(3/4)) (ii) sqrt(2)(cos 45 deg + i sin 45 deg) (iii) cos 60 deg + i sin 60 deg (iv) 5(cos(-120 deg) + i sin(-120 deg)) (v) cos(-90 deg) + i sin(-90 deg) (vi) cos(-30 deg) + i sin(-30 deg) (vii) cos tan^{-1}(7/24) + i sin tan^{-1}(7/24)",
+  "final_answer_en": "The polar forms are (i) 5(cos tan^{-1}(3/4) + i sin tan^{-1}(3/4)), (ii) sqrt(2)(cos 45 deg + i sin 45 deg), (iii) cos 60 deg + i sin 60 deg, (iv) 5(cos(-120 deg) + i sin(-120 deg)), (v) cos(-90 deg) + i sin(-90 deg), (vi) cos(-30 deg) + i sin(-30 deg) and (vii) cos tan^{-1}(7/24) + i sin tan^{-1}(7/24).",
+  "final_answer_ur": "قطبی شکلیں یہ ہیں: (i) 5(cos tan^{-1}(3/4) + i sin tan^{-1}(3/4))، (ii) √2(cos 45° + i sin 45°)، (iii) cos 60° + i sin 60°، (iv) 5(cos(-120°) + i sin(-120°))، (v) cos(-90°) + i sin(-90°) (vi) cos(-30°) + i sin(-30°) اور (vii) cos tan^{-1}(7/24) + i sin tan^{-1}(7/24)۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 20,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q3",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q3",
+  "question_text": "Convert each of the complex number z in the rectangular form x + iy: (i) 4(cos 5pi/3 + i sin 5pi/3) (ii) (3/2)(cos 7pi/6 + i sin 7pi/6) (iii) |z| = 7, arg(z) = 23pi/12 (iv) |z| = 11, arg(z) = -11pi/12 (v) |z| = 10/3, arg(z) = -17pi/12 (vi) 2 cos(-33) + i 2 sin(-33)",
+  "solution_steps": [
+   {
+    "en": "(i) 4(1/2 - sqrt(3) i/2) = 2 - 2 sqrt(3) i. (ii) (3/2)(-sqrt(3)/2 - i/2) = -3 sqrt(3)/4 - 3i/4. (iii) 7(cos 23pi/12 + i sin 23pi/12) = 7(sqrt(6) + sqrt(2))/4 - 7(sqrt(6) - sqrt(2))/4 i.",
+    "ur": "(i) 2 - 2√3 i۔ (ii) -3√3/4 - 3i/4۔ (iii) 7(√6 + √2)/4 - 7(√6 - √2)/4 i۔",
+    "math": "(i) 2 - 2 sqrt(3) i; (ii) -3 sqrt(3)/4 - 3i/4; (iii) 7(sqrt(6) + sqrt(2))/4 - 7(sqrt(6) - sqrt(2))/4 i"
+   },
+   {
+    "en": "(iv) 11(cos(-11pi/12) + i sin(-11pi/12)) = -11(sqrt(6) + sqrt(2))/4 - 11(sqrt(6) - sqrt(2))/4 i. (v) (10/3)(cos(-17pi/12) + i sin(-17pi/12)) = -5(sqrt(6) - sqrt(2))/6 + 5(sqrt(6) + sqrt(2))/6 i. (vi) Taking the angle as -33 degrees: 2 cos(-33 deg) + i 2 sin(-33 deg) approx 1.68 - 1.09i.",
+    "ur": "(iv) -11(√6 + √2)/4 - 11(√6 - √2)/4 i۔ (v) -5(√6 - √2)/6 + 5(√6 + √2)/6 i۔ (vi) زاویہ -33 ڈگری لینے سے ≈ 1.68 - 1.09i۔",
+    "math": "(iv) -11(sqrt(6) + sqrt(2))/4 - 11(sqrt(6) - sqrt(2))/4 i; (v) -5(sqrt(6) - sqrt(2))/6 + 5(sqrt(6) + sqrt(2))/6 i; (vi) 2 cos(-33 deg) + i 2 sin(-33 deg) approx 1.68 - 1.09i"
+   }
+  ],
+  "final_answer": "(i) 2 - 2 sqrt(3) i (ii) -3 sqrt(3)/4 - 3i/4 (iii) 7(sqrt(6) + sqrt(2))/4 - 7(sqrt(6) - sqrt(2))/4 i (iv) -11(sqrt(6) + sqrt(2))/4 - 11(sqrt(6) - sqrt(2))/4 i (v) -5(sqrt(6) - sqrt(2))/6 + 5(sqrt(6) + sqrt(2))/6 i (vi) approx 1.68 - 1.09i",
+  "final_answer_en": "The rectangular forms are (i) 2 - 2 sqrt(3) i, (ii) -3 sqrt(3)/4 - 3i/4, (iii) 7(sqrt(6) + sqrt(2))/4 - 7(sqrt(6) - sqrt(2))/4 i, (iv) -11(sqrt(6) + sqrt(2))/4 - 11(sqrt(6) - sqrt(2))/4 i, (v) -5(sqrt(6) - sqrt(2))/6 + 5(sqrt(6) + sqrt(2))/6 i and (vi) approx 1.68 - 1.09i.",
+  "final_answer_ur": "مستطیلی شکلیں یہ ہیں: (i) 2 - 2√3 i، (ii) -3√3/4 - 3i/4، (iii) 7(√6 + √2)/4 - 7(√6 - √2)/4 i، (iv) -11(√6 + √2)/4 - 11(√6 - √2)/4 i، (v) -5(√6 - √2)/6 + 5(√6 + √2)/6 i اور (vi) ≈ 1.68 - 1.09i۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 20,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  },
+  "note": "Q3(vi) prints the angle as -33 with no degree symbol; it is solved as -33 degrees, consistent with the book's degree convention in this exercise."
+ },
+ {
+  "id": "11-1-ex1.5-q4",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q4",
+  "question_text": "If z1 = 9(cos 5pi/4 + i sin 5pi/4) and z2 = 5(cos pi/3 + i sin pi/3) then find (i) z1 + z2 (ii) z1 - z2 (iii) z1 . z2 (iv) z1/z2",
+  "solution_steps": [
+   {
+    "en": "z1 = -9 sqrt(2)/2 - 9 sqrt(2)/2 i and z2 = 5/2 + 5 sqrt(3)/2 i. (i) z1 + z2 = (5 - 9 sqrt(2))/2 + (5 sqrt(3) - 9 sqrt(2))/2 i. (ii) z1 - z2 = (-5 - 9 sqrt(2))/2 + (-5 sqrt(3) - 9 sqrt(2))/2 i.",
+    "ur": "(i) z1 + z2 = (5 - 9√2)/2 + (5√3 - 9√2)/2 i۔ (ii) z1 - z2 = (-5 - 9√2)/2 + (-5√3 - 9√2)/2 i۔",
+    "math": "(i) z1 + z2 = (5 - 9 sqrt(2))/2 + (5 sqrt(3) - 9 sqrt(2))/2 i; (ii) z1 - z2 = (-5 - 9 sqrt(2))/2 + (-5 sqrt(3) - 9 sqrt(2))/2 i"
+   },
+   {
+    "en": "(iii) z1 . z2 = 45(cos 19pi/12 + i sin 19pi/12) = 45(sqrt(6) - sqrt(2))/4 - 45(sqrt(6) + sqrt(2))/4 i. (iv) z1/z2 = (9/5)(cos 11pi/12 + i sin 11pi/12) = -(9/5)(sqrt(6) + sqrt(2))/4 + (9/5)(sqrt(6) - sqrt(2))/4 i.",
+    "ur": "(iii) z1 . z2 = 45(√6 - √2)/4 - 45(√6 + √2)/4 i۔ (iv) z1/z2 = -(9/5)(√6 + √2)/4 + (9/5)(√6 - √2)/4 i۔",
+    "math": "(iii) z1 . z2 = 45(sqrt(6) - sqrt(2))/4 - 45(sqrt(6) + sqrt(2))/4 i; (iv) z1/z2 = -(9/5)(sqrt(6) + sqrt(2))/4 + (9/5)(sqrt(6) - sqrt(2))/4 i"
+   }
+  ],
+  "final_answer": "(i) (5 - 9 sqrt(2))/2 + (5 sqrt(3) - 9 sqrt(2))/2 i (ii) (-5 - 9 sqrt(2))/2 + (-5 sqrt(3) - 9 sqrt(2))/2 i (iii) 45(sqrt(6) - sqrt(2))/4 - 45(sqrt(6) + sqrt(2))/4 i (iv) -(9/5)(sqrt(6) + sqrt(2))/4 + (9/5)(sqrt(6) - sqrt(2))/4 i",
+  "final_answer_en": "The results are (i) (5 - 9 sqrt(2))/2 + (5 sqrt(3) - 9 sqrt(2))/2 i, (ii) (-5 - 9 sqrt(2))/2 + (-5 sqrt(3) - 9 sqrt(2))/2 i, (iii) 45(sqrt(6) - sqrt(2))/4 - 45(sqrt(6) + sqrt(2))/4 i and (iv) -(9/5)(sqrt(6) + sqrt(2))/4 + (9/5)(sqrt(6) - sqrt(2))/4 i.",
+  "final_answer_ur": "نتائج یہ ہیں: (i) (5 - 9√2)/2 + (5√3 - 9√2)/2 i، (ii) (-5 - 9√2)/2 + (-5√3 - 9√2)/2 i، (iii) 45(√6 - √2)/4 - 45(√6 + √2)/4 i اور (iv) -(9/5)(√6 + √2)/4 + (9/5)(√6 - √2)/4 i۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 20,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q5",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q5",
+  "question_text": "If z1 = 7(cos 23pi/12 + i sin 23pi/12) and z2 = 11(cos 11pi/12 + i sin 11pi/12) then find the following and express the result into x + iy form (i) z1 + z2 (ii) z1 - z2 (iii) z1 . z2 (iv) z1/z2",
+  "solution_steps": [
+   {
+    "en": "z1 = 7(sqrt(6) + sqrt(2))/4 - 7(sqrt(6) - sqrt(2))/4 i and z2 = -11(sqrt(6) + sqrt(2))/4 + 11(sqrt(6) - sqrt(2))/4 i. (i) z1 + z2 = -(sqrt(6) + sqrt(2)) + (sqrt(6) - sqrt(2)) i. (ii) z1 - z2 = 9(sqrt(6) + sqrt(2))/2 - 9(sqrt(6) - sqrt(2))/2 i.",
+    "ur": "(i) z1 + z2 = -(√6 + √2) + (√6 - √2) i۔ (ii) z1 - z2 = 9(√6 + √2)/2 - 9(√6 - √2)/2 i۔",
+    "math": "(i) z1 + z2 = -(sqrt(6) + sqrt(2)) + (sqrt(6) - sqrt(2)) i; (ii) z1 - z2 = 9(sqrt(6) + sqrt(2))/2 - 9(sqrt(6) - sqrt(2))/2 i"
+   },
+   {
+    "en": "(iii) z1 . z2 = 77(cos 17pi/6 + i sin 17pi/6) = -77 sqrt(3)/2 + 77/2 i. (iv) z1/z2 = (7/11)(cos pi + i sin pi) = -7/11.",
+    "ur": "(iii) z1 . z2 = -77√3/2 + 77/2 i۔ (iv) z1/z2 = -7/11۔",
+    "math": "(iii) z1 . z2 = -77 sqrt(3)/2 + 77/2 i; (iv) z1/z2 = -7/11"
+   }
+  ],
+  "final_answer": "(i) -(sqrt(6) + sqrt(2)) + (sqrt(6) - sqrt(2)) i (ii) 9(sqrt(6) + sqrt(2))/2 - 9(sqrt(6) - sqrt(2))/2 i (iii) -77 sqrt(3)/2 + 77/2 i (iv) -7/11",
+  "final_answer_en": "The results are (i) -(sqrt(6) + sqrt(2)) + (sqrt(6) - sqrt(2)) i, (ii) 9(sqrt(6) + sqrt(2))/2 - 9(sqrt(6) - sqrt(2))/2 i, (iii) -77 sqrt(3)/2 + 77/2 i and (iv) -7/11.",
+  "final_answer_ur": "نتائج یہ ہیں: (i) -(√6 + √2) + (√6 - √2) i، (ii) 9(√6 + √2)/2 - 9(√6 - √2)/2 i، (iii) -77√3/2 + 77/2 i اور (iv) -7/11۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 20,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q6",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q6",
+  "question_text": "If z1 and z2 are two complex numbers, show that (i) Arg(z1 z2) = Arg z1 + Arg z2 (ii) Arg(z1/z2) = Arg z1 - Arg z2",
+  "solution_steps": [
+   {
+    "en": "Write z1 = r1(cos theta1 + i sin theta1) and z2 = r2(cos theta2 + i sin theta2), where theta1 = Arg z1 and theta2 = Arg z2. Then z1 z2 = r1 r2[cos(theta1 + theta2) + i sin(theta1 + theta2)], so Arg(z1 z2) = theta1 + theta2 = Arg z1 + Arg z2.",
+    "ur": "z1 اور z2 کو قطبی شکل میں لکھیں: z1 z2 = r1 r2[cos(θ1 + θ2) + i sin(θ1 + θ2)]، اس لیے Arg(z1 z2) = Arg z1 + Arg z2۔",
+    "math": "z1 z2 = r1 r2[cos(theta1 + theta2) + i sin(theta1 + theta2)]; Arg(z1 z2) = Arg z1 + Arg z2"
+   },
+   {
+    "en": "Similarly z1/z2 = (r1/r2)[cos(theta1 - theta2) + i sin(theta1 - theta2)], so Arg(z1/z2) = theta1 - theta2 = Arg z1 - Arg z2. Hence proved.",
+    "ur": "اسی طرح z1/z2 = (r1/r2)[cos(θ1 - θ2) + i sin(θ1 - θ2)]، اس لیے Arg(z1/z2) = Arg z1 - Arg z2۔ ثابت ہوا۔",
+    "math": "z1/z2 = (r1/r2)[cos(theta1 - theta2) + i sin(theta1 - theta2)]; Arg(z1/z2) = Arg z1 - Arg z2"
+   }
+  ],
+  "final_answer": "Arg(z1 z2) = Arg z1 + Arg z2 and Arg(z1/z2) = Arg z1 - Arg z2",
+  "final_answer_en": "The argument of a product is the sum of the arguments, and the argument of a quotient is the difference of the arguments.",
+  "final_answer_ur": "حاصل ضرب کا دلیل دلیلوں کا مجموعہ ہے، اور خارج قسمت کا دلیل دلیلوں کا فرق ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  },
+  "note": "As stated in the book, the equalities are for arguments in general; for principal arguments Arg they hold up to multiples of 2pi."
+ },
+ {
+  "id": "11-1-ex1.5-q7",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q7",
+  "question_text": "Divide z1 = 6(cos 150 deg + i sin 150 deg) by z2 = 3(cos 30 deg + i sin 30 deg) and express in x + iy form.",
+  "solution_steps": [
+   {
+    "en": "z1/z2 = (6/3)[cos(150 deg - 30 deg) + i sin(150 deg - 30 deg)] = 2(cos 120 deg + i sin 120 deg) = 2(-1/2 + sqrt(3)/2 i) = -1 + sqrt(3) i.",
+    "ur": "z1/z2 = 2(cos 120° + i sin 120°) = -1 + √3 i۔",
+    "math": "z1/z2 = 2(cos 120 deg + i sin 120 deg) = -1 + sqrt(3) i"
+   }
+  ],
+  "final_answer": "z1/z2 = -1 + sqrt(3) i",
+  "final_answer_en": "The quotient is -1 + sqrt(3) i.",
+  "final_answer_ur": "خارج قسمت -1 + √3 i ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q8",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q8",
+  "question_text": "Multiply z1 = 2(cos 60 deg + i sin 60 deg) and z2 = 5(cos 90 deg + i sin 90 deg) and express in x + iy form.",
+  "solution_steps": [
+   {
+    "en": "z1 z2 = 10[cos(60 deg + 90 deg) + i sin(60 deg + 90 deg)] = 10(cos 150 deg + i sin 150 deg) = 10(-sqrt(3)/2 + i/2) = -5 sqrt(3) + 5i.",
+    "ur": "z1 z2 = 10(cos 150° + i sin 150°) = -5√3 + 5i۔",
+    "math": "z1 z2 = 10(cos 150 deg + i sin 150 deg) = -5 sqrt(3) + 5i"
+   }
+  ],
+  "final_answer": "z1 z2 = -5 sqrt(3) + 5i",
+  "final_answer_en": "The product is -5 sqrt(3) + 5i.",
+  "final_answer_ur": "حاصل ضرب -5√3 + 5i ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q9",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q9",
+  "question_text": "Find the modulus and argument of z = -2 - 2i.",
+  "solution_steps": [
+   {
+    "en": "|z| = sqrt((-2)^2 + (-2)^2) = 2 sqrt(2). The point lies in the third quadrant, so Arg z = -(3pi/4) (equivalently 225 deg).",
+    "ur": "|z| = 2√2۔ نقطہ تیسرے ربع میں ہے، اس لیے Arg z = -3π/4 ہے۔",
+    "math": "|z| = sqrt(4 + 4) = 2 sqrt(2); Arg z = -3pi/4"
+   }
+  ],
+  "final_answer": "|z| = 2 sqrt(2), Arg z = -3pi/4",
+  "final_answer_en": "The modulus is 2 sqrt(2) and the (principal) argument is -3pi/4.",
+  "final_answer_ur": "معیار 2√2 اور دلیل -3π/4 ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q10",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q10",
+  "question_text": "Write the equation arg(z-bar - 2 + i) = 2pi/3 in cartesian form, if z = x + iy.",
+  "solution_steps": [
+   {
+    "en": "z-bar - 2 + i = (x - 2) + i(1 - y). Its argument is 2pi/3, so tan(2pi/3) = (1 - y)/(x - 2) = -sqrt(3), with x - 2 < 0 and 1 - y > 0.",
+    "ur": "z-bar - 2 + i = (x - 2) + i(1 - y)۔ اس کا دلیل 2π/3 ہے، اس لیے (1 - y)/(x - 2) = -√3۔",
+    "math": "tan(2pi/3) = (1 - y)/(x - 2) = -sqrt(3); x - 2 < 0, 1 - y > 0"
+   },
+   {
+    "en": "Hence 1 - y = -sqrt(3)(x - 2), i.e. y = sqrt(3) x - 2 sqrt(3) + 1, with x < 2 (the ray of this line with y > 1).",
+    "ur": "اس لیے y = √3 x - 2√3 + 1، جہاں x < 2 ہے۔",
+    "math": "y = sqrt(3) x - 2 sqrt(3) + 1, x < 2"
+   }
+  ],
+  "final_answer": "y = sqrt(3) x - 2 sqrt(3) + 1 (x < 2)",
+  "final_answer_en": "In Cartesian form the equation is y = sqrt(3) x - 2 sqrt(3) + 1, with x < 2.",
+  "final_answer_ur": "کارتیسی شکل میں مساوات y = √3 x - 2√3 + 1 ہے، جہاں x < 2 ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q11",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q11",
+  "question_text": "If z = x + iy and arg((z-bar - 1 + 2i)/(z-bar + 1 - 2i)) = 9pi/4, show that x^2 + y^2 - 4x + 2y - 5 = 0.",
+  "solution_steps": [
+   {
+    "en": "z-bar - 1 + 2i = (x - 1) + i(2 - y) and z-bar + 1 - 2i = (x + 1) - i(2 + y). Their ratio has real part (x^2 + y^2 - 5)/D and imaginary part (4x - 2y)/D, where D = (x + 1)^2 + (y + 2)^2.",
+    "ur": "کسر کا حقیقی حصہ (x^2 + y^2 - 5)/D اور خیالی حصہ (4x - 2y)/D ہے۔",
+    "math": "Re = (x^2 + y^2 - 5)/D; Im = (4x - 2y)/D"
+   },
+   {
+    "en": "Since 9pi/4 = 2pi + pi/4, tan of the argument is tan(pi/4) = 1, so (4x - 2y)/(x^2 + y^2 - 5) = 1, i.e. x^2 + y^2 - 4x + 2y - 5 = 0. Hence proved.",
+    "ur": "دلیل 9π/4 کا ٹینجنٹ 1 ہے، اس لیے 4x - 2y = x^2 + y^2 - 5، یعنی x^2 + y^2 - 4x + 2y - 5 = 0۔ ثابت ہوا۔",
+    "math": "(4x - 2y)/(x^2 + y^2 - 5) = tan(pi/4) = 1; x^2 + y^2 - 4x + 2y - 5 = 0"
+   }
+  ],
+  "final_answer": "x^2 + y^2 - 4x + 2y - 5 = 0",
+  "final_answer_en": "The locus is x^2 + y^2 - 4x + 2y - 5 = 0.",
+  "final_answer_ur": "مقام x^2 + y^2 - 4x + 2y - 5 = 0 ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q12",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q12",
+  "question_text": "If z = x + iy and arg(z - 2 - 3i) - arg(z + 2 + 3i) = 2pi, show that 2y = 3x.",
+  "solution_steps": [
+   {
+    "en": "The difference of the arguments is 2pi, so (z - 2 - 3i)/(z + 2 + 3i) is a positive real number; hence its imaginary part is zero.",
+    "ur": "دلیلوں کا فرق 2π ہے، اس لیے (z - 2 - 3i)/(z + 2 + 3i) ایک مثبت حقیقی عدد ہے؛ اس کا خیالی حصہ صفر ہے۔",
+    "math": "Im((z - 2 - 3i)/(z + 2 + 3i)) = 0"
+   },
+   {
+    "en": "With z = x + iy, the imaginary part of the ratio is 2(2y - 3x)/((x + 2)^2 + (y + 3)^2). Setting it to zero gives 2y - 3x = 0, i.e. 2y = 3x. Hence proved.",
+    "ur": "خیالی حصہ 2(2y - 3x)/((x + 2)^2 + (y + 3)^2) ہے۔ اسے صفر رکھنے سے 2y = 3x ملتا ہے۔ ثابت ہوا۔",
+    "math": "Im = 2(2y - 3x)/((x + 2)^2 + (y + 3)^2) = 0; 2y = 3x"
+   }
+  ],
+  "final_answer": "2y = 3x",
+  "final_answer_en": "The locus is the line 2y = 3x.",
+  "final_answer_ur": "مقام خط 2y = 3x ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q13",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q13",
+  "question_text": "Solve the equation |z - 2i| = |z-bar + 2| for z = x + iy.",
+  "solution_steps": [
+   {
+    "en": "|z - 2i| = sqrt(x^2 + (y - 2)^2) and |z-bar + 2| = sqrt((x + 2)^2 + y^2). Squaring and equating: x^2 + (y - 2)^2 = (x + 2)^2 + y^2.",
+    "ur": "دونوں طرف مربع کرنے سے: x^2 + (y - 2)^2 = (x + 2)^2 + y^2۔",
+    "math": "x^2 + (y - 2)^2 = (x + 2)^2 + y^2"
+   },
+   {
+    "en": "Expanding gives -4y + 4 = 4x + 4, so y = -x. The solution set is the line y = -x in the complex plane.",
+    "ur": "پھیلانے سے y = -x ملتا ہے۔ حل خط y = -x ہے۔",
+    "math": "-4y = 4x; y = -x"
+   }
+  ],
+  "final_answer": "y = -x",
+  "final_answer_en": "The solution is the line y = -x.",
+  "final_answer_ur": "حل خط y = -x ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q14",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q14",
+  "question_text": "For z = x + iy, solve the equation |5z + 4 + i| = |5z-bar - 3 + 2i|.",
+  "solution_steps": [
+   {
+    "en": "|5z + 4 + i| = sqrt((5x + 4)^2 + (5y + 1)^2) and |5z-bar - 3 + 2i| = sqrt((5x - 3)^2 + (2 - 5y)^2). Squaring and equating gives (5x + 4)^2 + (5y + 1)^2 = (5x - 3)^2 + (2 - 5y)^2.",
+    "ur": "دونوں طرف مربع کرنے سے: (5x + 4)^2 + (5y + 1)^2 = (5x - 3)^2 + (2 - 5y)^2۔",
+    "math": "(5x + 4)^2 + (5y + 1)^2 = (5x - 3)^2 + (2 - 5y)^2"
+   },
+   {
+    "en": "Expanding: 40x + 10y + 17 = -30x - 20y + 13, so 70x + 30y + 4 = 0, i.e. 35x + 15y + 2 = 0. The solution set is this line.",
+    "ur": "پھیلانے سے 35x + 15y + 2 = 0 ملتا ہے۔",
+    "math": "70x + 30y + 4 = 0; 35x + 15y + 2 = 0"
+   }
+  ],
+  "final_answer": "35x + 15y + 2 = 0",
+  "final_answer_en": "The solution is the line 35x + 15y + 2 = 0.",
+  "final_answer_ur": "حل خط 35x + 15y + 2 = 0 ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q15",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q15",
+  "question_text": "Determine the set of points z = x + iy that satisfy the equation |3z-bar - 2 + i| = |3z + i|.",
+  "solution_steps": [
+   {
+    "en": "|3z-bar - 2 + i| = sqrt((3x - 2)^2 + (1 - 3y)^2) and |3z + i| = sqrt((3x)^2 + (3y + 1)^2). Squaring and equating gives (3x - 2)^2 + (1 - 3y)^2 = 9x^2 + (3y + 1)^2.",
+    "ur": "دونوں طرف مربع کرنے سے: (3x - 2)^2 + (1 - 3y)^2 = 9x^2 + (3y + 1)^2۔",
+    "math": "(3x - 2)^2 + (1 - 3y)^2 = 9x^2 + (3y + 1)^2"
+   },
+   {
+    "en": "Expanding gives -12x - 6y + 5 = 6y + 1, so 3x + 3y - 1 = 0, i.e. x + y = 1/3. The solution set is this line.",
+    "ur": "پھیلانے سے x + y = 1/3 ملتا ہے۔",
+    "math": "3x + 3y - 1 = 0; x + y = 1/3"
+   }
+  ],
+  "final_answer": "x + y = 1/3",
+  "final_answer_en": "The solution set is the line x + y = 1/3.",
+  "final_answer_ur": "حل کا مجموعہ خط x + y = 1/3 ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q16",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q16",
+  "question_text": "If z = x + iy and w = (1 - iz)/(z - i), show that |w| = 1 implies z is real.",
+  "solution_steps": [
+   {
+    "en": "|w| = 1 means |1 - iz| = |z - i|. Now 1 - iz = (1 + y) - ix, so |1 - iz|^2 = (1 + y)^2 + x^2, and |z - i|^2 = x^2 + (y - 1)^2.",
+    "ur": "|w| = 1 کا مطلب |1 - iz| = |z - i| ہے۔ |1 - iz|^2 = (1 + y)^2 + x^2 اور |z - i|^2 = x^2 + (y - 1)^2۔",
+    "math": "|1 - iz|^2 = (1 + y)^2 + x^2; |z - i|^2 = x^2 + (y - 1)^2"
+   },
+   {
+    "en": "Equating: (1 + y)^2 = (y - 1)^2 gives 1 + 2y + y^2 = y^2 - 2y + 1, so 4y = 0, i.e. y = 0. Hence z = x is real. Hence proved.",
+    "ur": "برابر رکھنے سے 4y = 0، یعنی y = 0۔ اس لیے z = x حقیقی ہے۔ ثابت ہوا۔",
+    "math": "(1 + y)^2 = (y - 1)^2; y = 0; z = x real"
+   }
+  ],
+  "final_answer": "z is real (y = 0)",
+  "final_answer_en": "If |w| = 1 then z is real.",
+  "final_answer_ur": "اگر |w| = 1 ہو تو z حقیقی ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q17",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q17",
+  "question_text": "If z1 and z2 are different complex numbers with |z2| = 1, find |(z2 - z1)/(1 - z-bar1 z2)|.",
+  "solution_steps": [
+   {
+    "en": "|z2 - z1|^2 = (z2 - z1)(z-bar2 - z-bar1) = |z2|^2 - z2 z-bar1 - z1 z-bar2 + |z1|^2 = 1 - z2 z-bar1 - z1 z-bar2 + |z1|^2, since |z2| = 1.",
+    "ur": "|z2 - z1|^2 = 1 - z2 z-bar1 - z1 z-bar2 + |z1|^2، کیونکہ |z2| = 1۔",
+    "math": "|z2 - z1|^2 = 1 - z2 z-bar1 - z1 z-bar2 + |z1|^2"
+   },
+   {
+    "en": "|1 - z-bar1 z2|^2 = (1 - z-bar1 z2)(1 - z1 z-bar2) = 1 - z-bar1 z2 - z1 z-bar2 + |z1|^2 |z2|^2 = 1 - z-bar1 z2 - z1 z-bar2 + |z1|^2, the same value. Hence the ratio of the moduli is 1.",
+    "ur": "|1 - z-bar1 z2|^2 بھی وہی مقدار ہے۔ اس لیے کسر کا معیار 1 ہے۔",
+    "math": "|1 - z-bar1 z2|^2 = 1 - z-bar1 z2 - z1 z-bar2 + |z1|^2; ratio = 1"
+   }
+  ],
+  "final_answer": "1",
+  "final_answer_en": "The modulus equals 1.",
+  "final_answer_ur": "معیار 1 کے برابر ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q18",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q18",
+  "question_text": "An AC source supplies a voltage of V = 120(cos pi/4 + i sin pi/4) volts to a circuit with impedance Z = (1 + i sqrt(3))/2 ohms. Calculate the current in polar form.",
+  "solution_steps": [
+   {
+    "en": "Z = (1 + i sqrt(3))/2 = cos 60 deg + i sin 60 deg = cos pi/3 + i sin pi/3, with |Z| = 1. By Ohm's law I = V/Z = 120[cos(pi/4 - pi/3) + i sin(pi/4 - pi/3)] = 120[cos(-pi/12) + i sin(-pi/12)] amperes.",
+    "ur": "Z = cos 60° + i sin 60° ہے۔ I = V/Z = 120[cos(-π/12) + i sin(-π/12)] ایمپیئر۔",
+    "math": "Z = cos pi/3 + i sin pi/3; I = V/Z = 120[cos(-pi/12) + i sin(-pi/12)] A"
+   }
+  ],
+  "final_answer": "I = 120[cos(-pi/12) + i sin(-pi/12)] A",
+  "final_answer_en": "The current in polar form is 120[cos(-pi/12) + i sin(-pi/12)] amperes.",
+  "final_answer_ur": "قطبی شکل میں کرنٹ 120[cos(-π/12) + i sin(-π/12)] ایمپیئر ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q19",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q19",
+  "question_text": "An AC circuit has an impedance of Z = 3 - 6i ohms and is connected to a voltage source of V = 90 + 30i volts. Find the current in both rectangular and polar form.",
+  "solution_steps": [
+   {
+    "en": "I = V/Z = (90 + 30i)/(3 - 6i) = (90 + 30i)(3 + 6i)/45 = (90 + 630i)/45 = 2 + 14i amperes.",
+    "ur": "I = V/Z = (90 + 30i)/(3 - 6i) = 2 + 14i ایمپیئر۔",
+    "math": "I = (90 + 30i)/(3 - 6i) = 2 + 14i A"
+   },
+   {
+    "en": "|I| = sqrt(4 + 196) = 10 sqrt(2) and arg I = tan^{-1}(14/2) = tan^{-1} 7 approx 81.87 deg. So in polar form I = 10 sqrt(2)(cos tan^{-1} 7 + i sin tan^{-1} 7) amperes.",
+    "ur": "|I| = 10√2 اور دلیل tan^{-1} 7 ≈ 81.87° ہے۔ قطبی شکل میں I = 10√2(cos tan^{-1} 7 + i sin tan^{-1} 7) ایمپیئر۔",
+    "math": "|I| = 10 sqrt(2); arg I = tan^{-1} 7; I = 10 sqrt(2)(cos tan^{-1} 7 + i sin tan^{-1} 7) A"
+   }
+  ],
+  "final_answer": "Rectangular: I = 2 + 14i A; Polar: I = 10 sqrt(2)(cos tan^{-1} 7 + i sin tan^{-1} 7) A",
+  "final_answer_en": "The current is 2 + 14i amperes in rectangular form, and 10 sqrt(2)(cos tan^{-1} 7 + i sin tan^{-1} 7) amperes in polar form.",
+  "final_answer_ur": "کرنٹ مستطیلی شکل میں 2 + 14i ایمپیئر اور قطبی شکل میں 10√2(cos tan^{-1} 7 + i sin tan^{-1} 7) ایمپیئر ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q20",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q20",
+  "question_text": "Encrypt the word \"CODE\" by multiplying the complex encryption key k = 2 - i. Then decrypt it back to the original word.",
+  "solution_steps": [
+   {
+    "en": "With A = 1, B = 2, ..., Z = 26: C = 3, O = 15, D = 4, E = 5. Multiplying by k = 2 - i: 3(2 - i) = 6 - 3i; 15(2 - i) = 30 - 15i; 4(2 - i) = 8 - 4i; 5(2 - i) = 10 - 5i.",
+    "ur": "C = 3، O = 15، D = 4، E = 5۔ k = 2 - i سے ضرب دینے پر: 6 - 3i، 30 - 15i، 8 - 4i، 10 - 5i۔",
+    "math": "3(2 - i) = 6 - 3i; 15(2 - i) = 30 - 15i; 4(2 - i) = 8 - 4i; 5(2 - i) = 10 - 5i"
+   },
+   {
+    "en": "Decrypt by dividing by k, i.e. multiplying by (2 + i)/5: (6 - 3i)(2 + i)/5 = 3, (30 - 15i)(2 + i)/5 = 15, (8 - 4i)(2 + i)/5 = 4, (10 - 5i)(2 + i)/5 = 5, giving back C, O, D, E = CODE.",
+    "ur": "k سے تقسیم کرنے پر (2 + i)/5 سے ضرب دیں: 3، 15، 4، 5 واپس ملتے ہیں، یعنی CODE۔",
+    "math": "(6 - 3i)(2 + i)/5 = 3; (30 - 15i)(2 + i)/5 = 15; (8 - 4i)(2 + i)/5 = 4; (10 - 5i)(2 + i)/5 = 5"
+   }
+  ],
+  "final_answer": "Encrypted: 6 - 3i, 30 - 15i, 8 - 4i, 10 - 5i; decrypted: CODE",
+  "final_answer_en": "The encrypted word is 6 - 3i, 30 - 15i, 8 - 4i, 10 - 5i, which decrypts back to CODE.",
+  "final_answer_ur": "خفیہ شدہ لفظ 6 - 3i، 30 - 15i، 8 - 4i، 10 - 5i ہے، جو واپس CODE بن جاتا ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q21",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q21",
+  "question_text": "Consider the complex encryption key k = 3 - 3i. Encrypt the word \"QUIZ\", and then recover the original word using the inverse of the key.",
+  "solution_steps": [
+   {
+    "en": "With A = 1, ..., Z = 26: Q = 17, U = 21, I = 9, Z = 26. Multiplying by k = 3 - 3i: 17(3 - 3i) = 51 - 51i; 21(3 - 3i) = 63 - 63i; 9(3 - 3i) = 27 - 27i; 26(3 - 3i) = 78 - 78i.",
+    "ur": "Q = 17، U = 21، I = 9، Z = 26۔ k = 3 - 3i سے ضرب دینے پر: 51 - 51i، 63 - 63i، 27 - 27i، 78 - 78i۔",
+    "math": "17(3 - 3i) = 51 - 51i; 21(3 - 3i) = 63 - 63i; 9(3 - 3i) = 27 - 27i; 26(3 - 3i) = 78 - 78i"
+   },
+   {
+    "en": "The inverse of k is 1/(3 - 3i) = (1 + i)/6. Multiplying each encrypted value by (1 + i)/6 gives 17, 21, 9, 26, i.e. Q, U, I, Z = QUIZ.",
+    "ur": "k کا معکوس (1 + i)/6 ہے۔ اس سے ضرب دینے پر 17، 21، 9، 26 واپس ملتے ہیں، یعنی QUIZ۔",
+    "math": "(51 - 51i)(1 + i)/6 = 17; (63 - 63i)(1 + i)/6 = 21; (27 - 27i)(1 + i)/6 = 9; (78 - 78i)(1 + i)/6 = 26"
+   }
+  ],
+  "final_answer": "Encrypted: 51 - 51i, 63 - 63i, 27 - 27i, 78 - 78i; decrypted: QUIZ",
+  "final_answer_en": "The encrypted word is 51 - 51i, 63 - 63i, 27 - 27i, 78 - 78i, which decrypts back to QUIZ.",
+  "final_answer_ur": "خفیہ شدہ لفظ 51 - 51i، 63 - 63i، 27 - 27i، 78 - 78i ہے، جو واپس QUIZ بن جاتا ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-1-ex1.5-q22",
+  "class": 11,
+  "unit_no": 1,
+  "unit_name": "Complex Numbers",
+  "exercise": "Exercise 1.5",
+  "question_no": "Q22",
+  "question_text": "Encrypt the word \"CLASS\" by adding the complex encryption key k = -3 + 4i. Then decrypt it back to the original word.",
+  "solution_steps": [
+   {
+    "en": "With A = 1, ..., Z = 26: C = 3, L = 12, A = 1, S = 19, S = 19. Adding k = -3 + 4i: 3 + (-3 + 4i) = 4i; 12 + (-3 + 4i) = 9 + 4i; 1 + (-3 + 4i) = -2 + 4i; 19 + (-3 + 4i) = 16 + 4i (twice).",
+    "ur": "C = 3، L = 12، A = 1، S = 19۔ k = -3 + 4i جمع کرنے پر: 4i، 9 + 4i، -2 + 4i، 16 + 4i، 16 + 4i۔",
+    "math": "3 + (-3 + 4i) = 4i; 12 + (-3 + 4i) = 9 + 4i; 1 + (-3 + 4i) = -2 + 4i; 19 + (-3 + 4i) = 16 + 4i"
+   },
+   {
+    "en": "Decrypt by subtracting k = -3 + 4i from each encrypted value: 4i - (-3 + 4i) = 3, (9 + 4i) - (-3 + 4i) = 12, (-2 + 4i) - (-3 + 4i) = 1, (16 + 4i) - (-3 + 4i) = 19, giving back C, L, A, S, S = CLASS.",
+    "ur": "k کو تفریق کرنے پر 3، 12، 1، 19، 19 واپس ملتے ہیں، یعنی CLASS۔",
+    "math": "4i - (-3 + 4i) = 3; (9 + 4i) - (-3 + 4i) = 12; (-2 + 4i) - (-3 + 4i) = 1; (16 + 4i) - (-3 + 4i) = 19"
+   }
+  ],
+  "final_answer": "Encrypted: 4i, 9 + 4i, -2 + 4i, 16 + 4i, 16 + 4i; decrypted: CLASS",
+  "final_answer_en": "The encrypted word is 4i, 9 + 4i, -2 + 4i, 16 + 4i, 16 + 4i, which decrypts back to CLASS.",
+  "final_answer_ur": "خفیہ شدہ لفظ 4i، 9 + 4i، -2 + 4i، 16 + 4i، 16 + 4i ہے، جو واپس CLASS بن جاتا ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 21,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-2-ex2.1-q1",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.1",
+  "question_no": "Q1",
+  "question_text": "Given that: (a) f(x) = x^2 - 1 (b) f(x) = sqrt(2x + 3). Find: (i) f(-3) (ii) f(0) (iii) f(x - 2) (iv) f(x^2 + 3)",
+  "solution_steps": [
+   {
+    "en": "(a) f(-3) = (-3)^2 - 1 = 8; f(0) = -1; f(x - 2) = (x - 2)^2 - 1 = x^2 - 4x + 3; f(x^2 + 3) = (x^2 + 3)^2 - 1 = x^4 + 6x^2 + 8.",
+    "ur": "(a) f(-3) = 8؛ f(0) = -1؛ f(x - 2) = x^2 - 4x + 3؛ f(x^2 + 3) = x^4 + 6x^2 + 8۔",
+    "math": "(a) f(-3) = 8; f(0) = -1; f(x - 2) = x^2 - 4x + 3; f(x^2 + 3) = x^4 + 6x^2 + 8"
+   },
+   {
+    "en": "(b) f(0) = sqrt(3); f(x - 2) = sqrt(2x - 1); f(x^2 + 3) = sqrt(2x^2 + 9). f(-3) = sqrt(-3) is not a real number, since the domain of f is x >= -3/2.",
+    "ur": "(b) f(0) = √3؛ f(x - 2) = √(2x - 1)؛ f(x^2 + 3) = √(2x^2 + 9)۔ f(-3) حقیقی عدد نہیں ہے، کیونکہ f کا دائرہ x ≥ -3/2 ہے۔",
+    "math": "(b) f(0) = sqrt(3); f(x - 2) = sqrt(2x - 1); f(x^2 + 3) = sqrt(2x^2 + 9); f(-3) = sqrt(-3) not real"
+   }
+  ],
+  "final_answer": "(a) f(-3) = 8, f(0) = -1, f(x - 2) = x^2 - 4x + 3, f(x^2 + 3) = x^4 + 6x^2 + 8 (b) f(-3) undefined in R, f(0) = sqrt(3), f(x - 2) = sqrt(2x - 1), f(x^2 + 3) = sqrt(2x^2 + 9)",
+  "final_answer_en": "For (a) the values are f(-3) = 8, f(0) = -1, f(x - 2) = x^2 - 4x + 3 and f(x^2 + 3) = x^4 + 6x^2 + 8; for (b) f(-3) is undefined in R, f(0) = sqrt(3), f(x - 2) = sqrt(2x - 1) and f(x^2 + 3) = sqrt(2x^2 + 9).",
+  "final_answer_ur": "(a) کے لیے اقدار f(-3) = 8، f(0) = -1، f(x - 2) = x^2 - 4x + 3 اور f(x^2 + 3) = x^4 + 6x^2 + 8 ہیں؛ (b) کے لیے f(-3) حقیقی اعداد میں غیر معین ہے، f(0) = √3، f(x - 2) = √(2x - 1) اور f(x^2 + 3) = √(2x^2 + 9) ہیں۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 26,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  },
+  "note": "For (b)(i) the book's Answers key (p. 293) prints f(-3) = sqrt(-3), which is not a real number; f is undefined at x = -3 over the reals (domain x >= -3/2)."
+ },
+ {
+  "id": "11-2-ex2.1-q2",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.1",
+  "question_no": "Q2",
+  "question_text": "Find (f(a + h) - f(a))/h and simplify where, (i) f(x) = 4x + 7 (ii) f(x) = sin x (iii) f(x) = x^3 + x^2 - 1 (iv) f(x) = tan x",
+  "solution_steps": [
+   {
+    "en": "(i) (4(a + h) + 7 - (4a + 7))/h = 4h/h = 4. (ii) (sin(a + h) - sin a)/h = 2 cos(a + h/2) sin(h/2)/h.",
+    "ur": "(i) جواب 4 ہے۔ (ii) (sin(a + h) - sin a)/h = 2 cos(a + h/2) sin(h/2)/h۔",
+    "math": "(i) (f(a + h) - f(a))/h = 4; (ii) (sin(a + h) - sin a)/h = 2 cos(a + h/2) sin(h/2)/h"
+   },
+   {
+    "en": "(iii) ((a + h)^3 + (a + h)^2 - 1 - (a^3 + a^2 - 1))/h = (3a^2 h + 3a h^2 + h^3 + 2a h + h^2)/h = 3a^2 + 3ah + h^2 + 2a + h. (iv) (tan(a + h) - tan a)/h = sin h/(h cos(a + h) cos a).",
+    "ur": "(iii) جواب 3a^2 + 3ah + h^2 + 2a + h ہے۔ (iv) جواب sin h/(h cos(a + h) cos a) ہے۔",
+    "math": "(iii) 3a^2 + 3ah + h^2 + 2a + h; (iv) (tan(a + h) - tan a)/h = sin h/(h cos(a + h) cos a)"
+   }
+  ],
+  "final_answer": "(i) 4 (ii) (sin(a + h) - sin a)/h = 2 cos(a + h/2) sin(h/2)/h (iii) 3a^2 + 3ah + h^2 + 2a + h (iv) sin h/(h cos(a + h) cos a)",
+  "final_answer_en": "The difference quotients are (i) 4, (ii) 2 cos(a + h/2) sin(h/2)/h, (iii) 3a^2 + 3ah + h^2 + 2a + h and (iv) sin h/(h cos(a + h) cos a).",
+  "final_answer_ur": "فرق خارج قسمت یہ ہیں: (i) 4، (ii) 2 cos(a + h/2) sin(h/2)/h، (iii) 3a^2 + 3ah + h^2 + 2a + h اور (iv) sin h/(h cos(a + h) cos a)۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 26,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-2-ex2.1-q3",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.1",
+  "question_no": "Q3",
+  "question_text": "Express the following: (a) The area A of a square as a function of its perimeter P. (b) The circumference C of a circle as a function of its area A. (c) The surface area S of a cube as a function of its volume V.",
+  "solution_steps": [
+   {
+    "en": "(a) Side of the square = P/4, so A = (P/4)^2 = P^2/16. (b) A = pi r^2 gives r = sqrt(A/pi), so C = 2 pi r = 2 pi sqrt(A/pi) = 2 sqrt(pi A).",
+    "ur": "(a) مربع کا رقبہ A = P^2/16 ہے۔ (b) دائرے کا محیط C = 2√(πA) ہے۔",
+    "math": "(a) A = (P/4)^2 = P^2/16; (b) C = 2 pi sqrt(A/pi) = 2 sqrt(pi A)"
+   },
+   {
+    "en": "(c) Side of the cube = V^{1/3}, so S = 6(V^{1/3})^2 = 6 V^{2/3}.",
+    "ur": "(c) مکعب کی سطحی رقبہ S = 6V^{2/3} ہے۔",
+    "math": "(c) S = 6(V^{1/3})^2 = 6 V^{2/3}"
+   }
+  ],
+  "final_answer": "(a) A = P^2/16 (b) C = 2 sqrt(pi A) (c) S = 6 V^{2/3}",
+  "final_answer_en": "The functions are (a) A = P^2/16, (b) C = 2 sqrt(pi A) and (c) S = 6 V^{2/3}.",
+  "final_answer_ur": "افعال یہ ہیں: (a) A = P^2/16، (b) C = 2√(πA) اور (c) S = 6V^{2/3}۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 27,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-2-ex2.1-q4",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.1",
+  "question_no": "Q4",
+  "question_text": "Find the domain and the range of the function g defined below: (i) g(x) = 5 - x (ii) g(x) = sqrt(x + 2) (iii) g(x) = {6x + 7, x <= -2; 4 - 3x, x > -2} (iv) g(x) = |x - 5| (v) g(x) = (x + 2)/(3 - x)",
+  "solution_steps": [
+   {
+    "en": "(i) Domain R, range R. (ii) x + 2 >= 0 gives domain [-2, infinity); range [0, infinity). (iii) Domain R. For x <= -2, g(x) = 6x + 7 <= -5; for x > -2, g(x) = 4 - 3x < 10; so range (-infinity, 10).",
+    "ur": "(i) دائرہ R، حد R۔ (ii) دائرہ [-2, ∞)، حد [0, ∞)۔ (iii) دائرہ R، حد (-∞, 10)۔",
+    "math": "(i) D = R, Rg = R; (ii) D = [-2, infinity), Rg = [0, infinity); (iii) D = R, Rg = (-infinity, 10)"
+   },
+   {
+    "en": "(iv) Domain R, range [0, infinity). (v) Domain R - {3}. Solving y = (x + 2)/(3 - x) gives x = (3y - 2)/(y + 1), so y != -1 and range R - {-1}.",
+    "ur": "(iv) دائرہ R، حد [0, ∞)۔ (v) دائرہ R - {3}، حد R - {-1}۔",
+    "math": "(iv) D = R, Rg = [0, infinity); (v) D = R - {3}, Rg = R - {-1}"
+   }
+  ],
+  "final_answer": "(i) D = R, Rg = R (ii) D = [-2, infinity), Rg = [0, infinity) (iii) D = R, Rg = (-infinity, 10) (iv) D = R, Rg = [0, infinity) (v) D = R - {3}, Rg = R - {-1}",
+  "final_answer_en": "The domains and ranges are (i) D = R, range R; (ii) D = [-2, infinity), range [0, infinity); (iii) D = R, range (-infinity, 10); (iv) D = R, range [0, infinity); and (v) D = R - {3}, range R - {-1}.",
+  "final_answer_ur": "دائرے اور حدود یہ ہیں: (i) D = R، حد R؛ (ii) D = [-2, ∞)، حد [0, ∞)؛ (iii) D = R، حد (-∞, 10)؛ (iv) D = R، حد [0, ∞)؛ اور (v) D = R - {3}، حد R - {-1}۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 27,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-2-ex2.1-q5",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.1",
+  "question_no": "Q5",
+  "question_text": "Given f(x) = x^3 - a x^2 + b x + 1. If f(2) = -3 and f(-1) = 0, Find the values of a and b.",
+  "solution_steps": [
+   {
+    "en": "f(2) = 8 - 4a + 2b + 1 = -3 gives -4a + 2b = -12, i.e. 2a - b = 6. f(-1) = -1 - a - b + 1 = 0 gives -a - b = 0, i.e. b = -a.",
+    "ur": "f(2) = -3 سے 2a - b = 6 اور f(-1) = 0 سے b = -a ملتا ہے۔",
+    "math": "2a - b = 6; b = -a"
+   },
+   {
+    "en": "Substituting b = -a in 2a - b = 6 gives 3a = 6, so a = 2 and b = -2.",
+    "ur": "حل کرنے سے a = 2 اور b = -2۔",
+    "math": "a = 2, b = -2"
+   }
+  ],
+  "final_answer": "a = 2, b = -2",
+  "final_answer_en": "The values are a = 2 and b = -2.",
+  "final_answer_ur": "اقدار a = 2 اور b = -2 ہیں۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 27,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-2-ex2.1-q6",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.1",
+  "question_no": "Q6",
+  "question_text": "A stone falls from a height of 60m on the ground, the height h after x seconds is approximately given by h(x) = 40 - 10x^2. (i) What is the height of stone when: (a) x = 1 sec? (b) x = 1.5 sec? (c) x = 1.7 sec? (ii) When does the stone strike the ground?",
+  "solution_steps": [
+   {
+    "en": "(i) (a) h(1) = 40 - 10(1)^2 = 30 m. (b) h(1.5) = 40 - 10(1.5)^2 = 40 - 22.5 = 17.5 m. (c) h(1.7) = 40 - 10(1.7)^2 = 40 - 28.9 = 11.1 m.",
+    "ur": "(i) (a) h(1) = 30 میٹر۔ (b) h(1.5) = 17.5 میٹر۔ (c) h(1.7) = 11.1 میٹر۔",
+    "math": "(i) h(1) = 30; h(1.5) = 17.5; h(1.7) = 11.1 m"
+   },
+   {
+    "en": "(ii) The stone strikes the ground when h(x) = 0: 40 - 10x^2 = 0 gives x^2 = 4, so x = 2 seconds.",
+    "ur": "(ii) پتھر 2 سیکنڈ بعد زمین سے ٹکراتا ہے۔",
+    "math": "40 - 10x^2 = 0; x = 2 sec"
+   }
+  ],
+  "final_answer": "(i) (a) 30 m (b) 17.5 m (c) 11.1 m (ii) After 2 seconds",
+  "final_answer_en": "The heights are (a) 30 m, (b) 17.5 m and (c) 11.1 m, and the stone strikes the ground after 2 seconds.",
+  "final_answer_ur": "اونچائیاں (a) 30 میٹر، (b) 17.5 میٹر اور (c) 11.1 میٹر ہیں، اور پتھر 2 سیکنڈ بعد زمین سے ٹکراتا ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 27,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  },
+  "note": "The question says the stone falls from 60 m, but the given formula h(x) = 40 - 10x^2 gives h(0) = 40 m; the answers follow the formula as printed."
+ },
+ {
+  "id": "11-2-ex2.1-q7",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.1",
+  "question_no": "Q7",
+  "question_text": "Consider the function f(x) = 3x - 5. (i) Determine the domain and range of f(x). (ii) Is the function f one-to-one? Justify your answer. (iii) Is the function f onto if the co-domain is all real numbers? Explain.",
+  "solution_steps": [
+   {
+    "en": "(i) Domain R and range R. (ii) Yes, f is one-to-one: if f(x1) = f(x2) then 3x1 - 5 = 3x2 - 5, so x1 = x2.",
+    "ur": "(i) دائرہ R اور حد R۔ (ii) ہاں، f یکے یکے ہے: f(x1) = f(x2) سے x1 = x2 ملتا ہے۔",
+    "math": "(i) D = R, Rg = R; (ii) f(x1) = f(x2) => 3x1 - 5 = 3x2 - 5 => x1 = x2"
+   },
+   {
+    "en": "(iii) Yes, f is onto: for every real y there is x = (y + 5)/3 in R with f(x) = y.",
+    "ur": "(iii) ہاں، f سرجیکٹو ہے: ہر y کے لیے x = (y + 5)/3 ہے۔",
+    "math": "(iii) For every y, x = (y + 5)/3 gives f(x) = y"
+   }
+  ],
+  "final_answer": "(i) Domain R, range R (ii) Yes, one-to-one (iii) Yes, onto",
+  "final_answer_en": "The domain and range are both R; f is one-to-one and onto.",
+  "final_answer_ur": "دائرہ اور حد دونوں R ہیں؛ f یکے یکے اور سرجیکٹو ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 27,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-2-ex2.1-q8",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.1",
+  "question_no": "Q8",
+  "question_text": "Let f: R -> R be defined by f(x) = (2x - 3)/(x + 1). (i) Find the domain and range of f(x). (ii) Determine whether f(x) is onto. (iii) Prove that f(x) is one-to-one.",
+  "solution_steps": [
+   {
+    "en": "(i) Domain R - {-1}. Solving y = (2x - 3)/(x + 1) gives x = (y + 3)/(2 - y), so y != 2 and range R - {2}. (ii) f is not onto R, since 2 in the co-domain has no pre-image.",
+    "ur": "(i) دائرہ R - {-1}، حد R - {2}۔ (ii) f سرجیکٹو نہیں ہے، کیونکہ 2 کی کوئی پیش تصویر نہیں ہے۔",
+    "math": "(i) D = R - {-1}, Rg = R - {2}; (ii) not onto: 2 has no pre-image"
+   },
+   {
+    "en": "(iii) If f(x1) = f(x2) then (2x1 - 3)/(x1 + 1) = (2x2 - 3)/(x2 + 1). Cross-multiplying gives 5x1 = 5x2, so x1 = x2. Hence f is one-to-one.",
+    "ur": "(iii) f(x1) = f(x2) سے x1 = x2 ملتا ہے۔ اس لیے f یکے یکے ہے۔",
+    "math": "(iii) f(x1) = f(x2) => 5x1 = 5x2 => x1 = x2"
+   }
+  ],
+  "final_answer": "(i) Domain R - {-1}, range R - {2} (ii) Not onto (iii) One-to-one",
+  "final_answer_en": "The domain is R - {-1} and the range is R - {2}; f is one-to-one but not onto R.",
+  "final_answer_ur": "دائرہ R - {-1} اور حد R - {2} ہے؛ f یکے یکے ہے لیکن سرجیکٹو نہیں ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 27,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-2-ex2.1-q9",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.1",
+  "question_no": "Q9",
+  "question_text": "Consider the function f: R+ -> R+ defined by f(x) = e^{-x}. Show that f(x) is a bijective.",
+  "solution_steps": [
+   {
+    "en": "f is one-to-one: if e^{-x1} = e^{-x2} then -x1 = -x2, so x1 = x2. However f is NOT onto R+: for x > 0, 0 < e^{-x} < 1, so values such as 2 in R+ have no pre-image in R+ (the pre-image of 2 would be x = -ln 2 < 0).",
+    "ur": "f یکے یکے ہے: e^{-x1} = e^{-x2} سے x1 = x2۔ لیکن f سرجیکٹو نہیں ہے: x > 0 کے لیے 0 < e^{-x} < 1، اس لیے 2 جیسی اقدار کی کوئی پیش تصویر نہیں ہے۔",
+    "math": "One-to-one: e^{-x1} = e^{-x2} => x1 = x2; range = (0, 1), not R+"
+   },
+   {
+    "en": "Hence, as printed, f is one-to-one but not onto, so it is NOT bijective. (The statement holds for f: R -> R+ defined by f(x) = e^{-x}.)",
+    "ur": "اس لیے جیسا چھپا ہے، f یکے یکے ہے لیکن سرجیکٹو نہیں، تو دو طرفہ نہیں ہے۔",
+    "math": "Not bijective as printed: not onto R+"
+   }
+  ],
+  "final_answer": "f is one-to-one but NOT onto R+, hence NOT bijective as printed",
+  "final_answer_en": "The function is one-to-one but not onto R+, so it is not bijective as printed.",
+  "final_answer_ur": "تابع یکے یکے ہے لیکن R+ پر سرجیکٹو نہیں ہے، اس لیے جیسا چھپا ہے دو طرفہ نہیں ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 27,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  },
+  "note": "BOOK ERROR: the question asks to show f: R+ -> R+ with f(x) = e^{-x} is bijective, but its range is (0, 1), not all of R+, so it is not onto and not bijective as printed. The claim would hold for f: R -> R+ with f(x) = e^{-x}."
+ },
+ {
+  "id": "11-2-ex2.1-q10",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.1",
+  "question_no": "Q10",
+  "question_text": "Let g: R -> R be given by g(x) = x^3 - 3x. Determine if g(x) is injective and/or surjective.",
+  "solution_steps": [
+   {
+    "en": "Not injective: g(0) = 0 and g(sqrt(3)) = (sqrt(3))^3 - 3 sqrt(3) = 0, so two different inputs give the same output.",
+    "ur": "انجیکٹو نہیں ہے: g(0) = 0 اور g(√3) = 0۔",
+    "math": "g(0) = 0 = g(sqrt(3)); not injective"
+   },
+   {
+    "en": "Surjective: g is continuous with g(x) -> infinity as x -> infinity and g(x) -> -infinity as x -> -infinity, so by the intermediate value theorem every real y is attained.",
+    "ur": "سرجیکٹو ہے: g مسلسل ہے اور حدود ±∞ ہیں، اس لیے ہر حقیقی y حاصل ہوتا ہے۔",
+    "math": "lim x->inf g(x) = inf, lim x->-inf g(x) = -inf; continuous => surjective"
+   }
+  ],
+  "final_answer": "Not injective; surjective",
+  "final_answer_en": "g is surjective but not injective.",
+  "final_answer_ur": "g سرجیکٹو ہے لیکن انجیکٹو نہیں ہے۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 27,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-2-ex2.2-q1",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.2",
+  "question_no": "Q1",
+  "question_text": "Find the point of intersection of the coordinate axes and the following linear functions graphically: (i) y = -5x + 10 (ii) y = 2x - 1 (iii) y = (1/2)x - 3 (iv) y = 3x + 3/2",
+  "solution_steps": [
+   {
+    "en": "The x-intercept is found by putting y = 0 and the y-intercept by putting x = 0. (i) y = -5x + 10: x-intercept (2, 0), y-intercept (0, 10). (ii) y = 2x - 1: x-intercept (1/2, 0), y-intercept (0, -1).",
+    "ur": "(i) y = -5x + 10: x-تراش (2, 0)، y-تراش (0, 10)۔ (ii) y = 2x - 1: x-تراش (1/2, 0)، y-تراش (0, -1)۔",
+    "math": "(i) x-int (2, 0), y-int (0, 10); (ii) x-int (1/2, 0), y-int (0, -1)"
+   },
+   {
+    "en": "(iii) y = (1/2)x - 3: x-intercept (6, 0), y-intercept (0, -3). (iv) y = 3x + 3/2: x-intercept (-1/2, 0), y-intercept (0, 3/2).",
+    "ur": "(iii) y = (1/2)x - 3: x-تراش (6, 0)، y-تراش (0, -3)۔ (iv) y = 3x + 3/2: x-تراش (-1/2, 0)، y-تراش (0, 3/2)۔",
+    "math": "(iii) x-int (6, 0), y-int (0, -3); (iv) x-int (-1/2, 0), y-int (0, 3/2)"
+   }
+  ],
+  "final_answer": "(i) x-intercept (2, 0), y-intercept (0, 10) (ii) x-intercept (1/2, 0), y-intercept (0, -1) (iii) x-intercept (6, 0), y-intercept (0, -3) (iv) x-intercept (-1/2, 0), y-intercept (0, 3/2)",
+  "final_answer_en": "The axis intercepts are (i) (2, 0) and (0, 10), (ii) (1/2, 0) and (0, -1), (iii) (6, 0) and (0, -3), and (iv) (-1/2, 0) and (0, 3/2).",
+  "final_answer_ur": "محوروں سے تقاطع یہ ہیں: (i) (2, 0) اور (0, 10)، (ii) (1/2, 0) اور (0, -1)، (iii) (6, 0) اور (0, -3)، اور (iv) (-1/2, 0) اور (0, 3/2)۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 32,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-2-ex2.2-q2",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.2",
+  "question_no": "Q2",
+  "question_text": "Find the point(s) of intersection of the following functions graphically: (i) f(x) = 2x + 5, g(x) = -x + 5 (ii) f(x) = 3x - 2, g(x) = 10 - x (iii) f(x) = 2x - 4, g(x) = 3x - 1 (iv) f(x) = -3x - 4, g(x) = (1/2)x + 3 (v) f(x) = x - 1, g(x) = x^2 - 4x + 3 (vi) f(x) = 3x + 4, g(x) = x^2 + 2x - 8 (vii) f(x) = -2x - 1, g(x) = x^2 - 4x (viii) f(x) = -x^2 - 3x + 2, g(x) = x + 6",
+  "solution_steps": [
+   {
+    "en": "(i) 2x + 5 = -x + 5 gives x = 0, y = 5: (0, 5). (ii) 3x - 2 = 10 - x gives x = 3, y = 7: (3, 7). (iii) 2x - 4 = 3x - 1 gives x = -3, y = -10: (-3, -10). (iv) -3x - 4 = (1/2)x + 3 gives x = -2, y = 2: (-2, 2).",
+    "ur": "(i) (0, 5)۔ (ii) (3, 7)۔ (iii) (-3, -10)۔ (iv) (-2, 2)۔",
+    "math": "(i) (0, 5); (ii) (3, 7); (iii) (-3, -10); (iv) (-2, 2)"
+   },
+   {
+    "en": "(v) x - 1 = x^2 - 4x + 3 gives x^2 - 5x + 4 = 0, so x = 1, 4: (1, 0) and (4, 3). (vi) 3x + 4 = x^2 + 2x - 8 gives x^2 - x - 12 = 0, so x = 4, -3: (4, 16) and (-3, -5). (vii) -2x - 1 = x^2 - 4x gives (x - 1)^2 = 0, so the tangent point (1, -3). (viii) -x^2 - 3x + 2 = x + 6 gives (x + 2)^2 = 0, so the tangent point (-2, 4).",
+    "ur": "(v) (1, 0) اور (4, 3)۔ (vi) (4, 16) اور (-3, -5)۔ (vii) مماسی نقطہ (1, -3)۔ (viii) مماسی نقطہ (-2, 4)۔",
+    "math": "(v) (1, 0), (4, 3); (vi) (4, 16), (-3, -5); (vii) (1, -3); (viii) (-2, 4)"
+   }
+  ],
+  "final_answer": "(i) (0, 5) (ii) (3, 7) (iii) (-3, -10) (iv) (-2, 2) (v) (1, 0), (4, 3) (vi) (4, 16), (-3, -5) (vii) (1, -3) (viii) (-2, 4)",
+  "final_answer_en": "The points of intersection are (i) (0, 5), (ii) (3, 7), (iii) (-3, -10), (iv) (-2, 2), (v) (1, 0) and (4, 3), (vi) (4, 16) and (-3, -5), (vii) (1, -3) and (viii) (-2, 4).",
+  "final_answer_ur": "تقاطع کے نقاط یہ ہیں: (i) (0, 5)، (ii) (3, 7)، (iii) (-3, -10)، (iv) (-2, 2)، (v) (1, 0) اور (4, 3)، (vi) (4, 16) اور (-3, -5)، (vii) (1, -3) اور (viii) (-2, 4)۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 32,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-2-ex2.2-q3",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.2",
+  "question_no": "Q3",
+  "question_text": "Graph the following functions: (i) y = sqrt(3x) (ii) y = sqrt(x) + 5 (iii) y = -(1/2) sqrt(x) (iv) y = -sqrt(x + 1) + 2 (v) y = cubert(2x + 1) (vi) y = 2 cubert(x) - 3 (vii) y = cubert(x^2 + x - 2)",
+  "solution_steps": [
+   {
+    "en": "(i) y = sqrt(3x): domain [0, infinity), range [0, infinity); passes through (0, 0), (1/3, 1), (4/3, 2), (3, 3). (ii) y = sqrt(x) + 5: domain [0, infinity), range [5, infinity); passes through (0, 5), (1, 6), (4, 7). (iii) y = -(1/2) sqrt(x): domain [0, infinity), range (-infinity, 0]; passes through (0, 0), (1, -1/2), (4, -1).",
+    "ur": "(i) دائرہ [0, ∞)، حد [0, ∞)۔ (ii) دائرہ [0, ∞)، حد [5, ∞)۔ (iii) دائرہ [0, ∞)، حد (-∞, 0]۔",
+    "math": "(i) D = [0, inf), Rg = [0, inf); (ii) D = [0, inf), Rg = [5, inf); (iii) D = [0, inf), Rg = (-inf, 0]"
+   },
+   {
+    "en": "(iv) y = -sqrt(x + 1) + 2: domain [-1, infinity), range (-infinity, 2]; passes through (-1, 2), (0, 1), (3, 0), (8, -1). (v) y = cubert(2x + 1): domain R, range R; passes through (-1/2, 0), (0, 1), (-1, -1). (vi) y = 2 cubert(x) - 3: domain R, range R; passes through (0, -3), (1, -1), (8, 1), (-1, -5). (vii) y = cubert(x^2 + x - 2): domain R, range R; zero at x = -2 and x = 1, passes through (0, cubert(-2)) approx (0, -1.26) and (2, cubert(4)) approx (2, 1.59).",
+    "ur": "(iv) دائرہ [-1, ∞)، حد (-∞, 2]۔ (v) دائرہ R، حد R۔ (vi) دائرہ R، حد R۔ (vii) دائرہ R، حد R؛ صفر x = -2 اور x = 1 پر۔",
+    "math": "(iv) D = [-1, inf), Rg = (-inf, 2]; (v) D = R, Rg = R; (vi) D = R, Rg = R; (vii) D = R, Rg = R; zeros at x = -2, 1"
+   }
+  ],
+  "final_answer": "(i) y = sqrt(3x), D = [0, infinity), Rg = [0, infinity) (ii) y = sqrt(x) + 5, D = [0, infinity), Rg = [5, infinity) (iii) y = -(1/2) sqrt(x), D = [0, infinity), Rg = (-infinity, 0] (iv) y = -sqrt(x + 1) + 2, D = [-1, infinity), Rg = (-infinity, 2] (v) y = cubert(2x + 1), D = R, Rg = R (vi) y = 2 cubert(x) - 3, D = R, Rg = R (vii) y = cubert(x^2 + x - 2), D = R, Rg = R",
+  "final_answer_en": "The graphs are the square-root curves (i) y = sqrt(3x), (ii) y = sqrt(x) + 5, (iii) y = -(1/2) sqrt(x), (iv) y = -sqrt(x + 1) + 2, and the cube-root curves (v) y = cubert(2x + 1), (vi) y = 2 cubert(x) - 3 and (vii) y = cubert(x^2 + x - 2), with the domains and ranges given in the steps.",
+  "final_answer_ur": "گراف یہ ہیں: (i) y = √(3x)، (ii) y = √x + 5، (iii) y = -(1/2)√x، (iv) y = -√(x + 1) + 2، (v) y = ∛(2x + 1)، (vi) y = 2∛x - 3 اور (vii) y = ∛(x^2 + x - 2)، جن کے دائرے اور حدود مراحل میں دیے گئے ہیں۔",
+  "verified": true,
+  "alp_excluded": false,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 33,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-2-ex2.2-q4",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.2",
+  "question_no": "Q4",
+  "question_text": "A building's height over time is modeled by H(t) = 100 + 20t which is in metres and t is the time in months. The height of a growing tree nearby is given by T(t) = 50 + 10t + t^2. (i) At what time will the building and tree have the same height? (ii) What will that height be? Sketch the graphs of both functions and determine the time when the tree will overtake the height of the building.",
+  "solution_steps": [
+   {
+    "en": "(i) Set H(t) = T(t): 100 + 20t = 50 + 10t + t^2 gives t^2 - 10t - 50 = 0, so t = 5 +- 5 sqrt(3). The positive root is t = 5 + 5 sqrt(3) approx 13.66 months.",
+    "ur": "(i) H(t) = T(t) رکھنے سے t = 5 + 5√3 ≈ 13.66 ماہ ملتا ہے۔",
+    "math": "t^2 - 10t - 50 = 0; t = 5 + 5 sqrt(3) approx 13.66 months"
+   },
+   {
+    "en": "(ii) H(5 + 5 sqrt(3)) = 100 + 20(5 + 5 sqrt(3)) = 200 + 100 sqrt(3) approx 373.2 m. The tree overtakes the building after about 13.66 months (for t > 13.66, T(t) > H(t)).",
+    "ur": "(ii) اونچائی 200 + 100√3 ≈ 373.2 میٹر ہوگی۔ درخت تقریباً 13.66 ماہ بعد عمارت سے آگے نکل جائے گا۔",
+    "math": "H = 200 + 100 sqrt(3) approx 373.2 m; tree overtakes after t approx 13.66 months"
+   }
+  ],
+  "final_answer": "(i) After t = 5 + 5 sqrt(3) approx 13.66 months (ii) Height approx 373.2 m; tree overtakes the building after about 13.66 months",
+  "final_answer_en": "The building and tree have the same height after about 13.66 months, at about 373.2 m, and the tree overtakes the building after that time.",
+  "final_answer_ur": "عمارت اور درخت کی اونچائی تقریباً 13.66 ماہ بعد برابر ہوگی، تقریباً 373.2 میٹر، اور اس کے بعد درخت عمارت سے آگے نکل جائے گا۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 33,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ },
+ {
+  "id": "11-2-ex2.2-q5",
+  "class": 11,
+  "unit_no": 2,
+  "unit_name": "Functions and Graphs",
+  "exercise": "Exercise 2.2",
+  "question_no": "Q5",
+  "question_text": "A radioactive substance has a half-life (t_{1/2}) of 2 years. If the initial quantity Q0 is 200 grams and the exponential decay function is Q(t) = Q0 (1/2)^{t/2}, then find the remaining quantity after 6 years graphically.",
+  "solution_steps": [
+   {
+    "en": "Q(t) = 200(1/2)^{t/2}. After 6 years: Q(6) = 200(1/2)^{6/2} = 200(1/2)^3 = 200/8 = 25 grams.",
+    "ur": "6 سال بعد Q(6) = 200(1/2)^3 = 25 گرام۔",
+    "math": "Q(6) = 200(1/2)^3 = 25 g"
+   },
+   {
+    "en": "Graphically, the decay curve passes through (0, 200), (2, 100), (4, 50) and (6, 25), halving every 2 years.",
+    "ur": "گراف (0, 200)، (2, 100)، (4, 50) اور (6, 25) سے گزرتا ہے۔",
+    "math": "Points (0, 200), (2, 100), (4, 50), (6, 25)"
+   }
+  ],
+  "final_answer": "25 grams after 6 years",
+  "final_answer_en": "The remaining quantity after 6 years is 25 grams.",
+  "final_answer_ur": "6 سال بعد باقی مقدار 25 گرام ہے۔",
+  "verified": true,
+  "alp_excluded": true,
+  "citation": {
+   "book": "Mathematics 11 (PECTAA, 2026-27 session)",
+   "page": 33,
+   "source_url": "https://notesofmath.com/wp-content/uploads/2026/07/11th-class-math-new-book-2025.pdf"
+  }
+ }
+]
