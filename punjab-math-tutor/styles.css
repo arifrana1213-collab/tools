@@ -5,7 +5,19 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto 
 h1,h2,h3{line-height:1.6}
 a{color:var(--blue)}
 header.site{background:linear-gradient(120deg,#102a43,#176b87);color:#fff;padding:18px max(16px,calc((100vw - 1120px)/2)) 14px}
-.brand{font-size:12px;opacity:.85;letter-spacing:.5px}
+.brand{font-size:12px;opacity:.85;letter-spacing:.5px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.langtoggle{display:inline-flex;border:1px solid #ffffff66;border-radius:20px;overflow:hidden}
+.langtoggle button{background:transparent;color:#d8e9f1;border:0;border-radius:0;padding:5px 13px;font-size:12px;line-height:1.4}
+.langtoggle button.active{background:#fff;color:var(--navy);font-weight:700}
+.langnote{color:#8a6d1b;background:#fff8e8;border:1px solid #f1dfb7;border-radius:8px;padding:2px 8px;display:inline-block;margin:2px 0}
+.askbox{border:2px solid #176b8733}
+.askbox input{font-size:16px;padding:13px}
+/* LTR (English) overrides — the base CSS is RTL-oriented */
+[dir="ltr"] .unit,[dir="ltr"] .opt{text-align:left}
+[dir="ltr"] .step{border-right:0;border-left:3px solid var(--teal)}
+[dir="ltr"] th,[dir="ltr"] td{text-align:left}
+[dir="ltr"] ul.tight{padding-right:0;padding-left:20px}
+[dir="ltr"] #dlg>div:last-child{text-align:right}
 .hero{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
 .hero h1{font-size:clamp(26px,4vw,38px);margin:6px 0}
 .hero p{margin:0;color:#d8e9f1}
@@ -60,6 +72,24 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);outline-of
 .steps{display:grid;gap:8px}
 .step{padding:10px 12px;border-right:3px solid var(--teal);background:#f0f7f8;border-radius:8px}
 .step .math{font-family:Arial,sans-serif;direction:ltr;text-align:left;margin-top:4px}
+/* Solution-first blocks (Phase 2): the written solution comes first,
+   the plain-words explanation sits below it in a muted box. */
+.solution-block{border:2px solid #176b8733;border-radius:14px;padding:14px;margin-top:12px;background:#fbfdff}
+.solution-h{margin:0 0 10px;color:var(--navy);font-size:17px}
+.solsteps{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.solstep{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-right:3px solid var(--teal);background:#f0f7f8;border-radius:8px}
+[dir="ltr"] .solstep{border-right:0;border-left:3px solid var(--teal)}
+.solnum{font-weight:700;color:var(--blue);white-space:nowrap;font-size:13px;padding-top:2px}
+.solbody{flex:1;min-width:0}
+.solmath{font-family:Arial,sans-serif;font-size:17px;font-weight:700;direction:ltr;text-align:left}
+.soltext{font-size:14px}
+.soltext.solmain{font-size:15px}
+.solanswer{margin-top:10px;padding:12px;background:#eaf8f1;border:1px solid #c6e8d6;border-radius:9px}
+.solanswer .ltr{font-size:16px;font-weight:700}
+.explain-box{margin-top:12px;background:#f7f3e8;border:1px solid #e8dcb8;border-radius:11px;padding:12px}
+.explain-box h4{margin:0 0 6px;font-size:14px;color:#705117}
+.explain-box p{margin:0;font-size:14px;color:#5c4a1e}
+.msg.ai .solution-block{margin-top:8px}
 .notice{background:#fff8e8;border:1px solid #f1dfb7;color:#705117;padding:12px;border-radius:11px;font-size:13px;line-height:1.8}
 .danger{background:var(--red);border-color:#f4c9c1;color:#87372d}
 .success{background:#eaf8f1;border:1px solid #c6e8d6;color:#176444;padding:10px;border-radius:9px}
