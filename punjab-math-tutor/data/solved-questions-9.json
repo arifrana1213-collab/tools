@@ -1,0 +1,2890 @@
+[
+  {
+    "id": "9-1-ex1.1-q1",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.1",
+    "question_no": "Q1",
+    "question_text": "Identify each of the following as a rational or irrational number: (i) 2.353535 (ii) 0.6̅ (iii) 2.236067... (iv) √7 (v) e (vi) π (vii) 5+√11 (viii) √3+√13 (ix) 15/4 (x) (2-√2)(2+√2)",
+    "solution_steps": [
+      {
+        "ur": "ناطق عدد وہ ہوتا ہے جسے p/q کی صورت میں لکھا جا سکے، جہاں p اور q صحیح اعداد ہوں اور q ≠ 0۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) 2.353535 ختم ہونے والا اعشاریہ ہے، اس لیے ناطق ہے۔ (ii) 0.6̅ دہرایا جانے والا اعشاریہ ہے، اس لیے ناطق ہے۔ (iii) 2.236067... نہ ختم ہوتا ہے نہ دہرایا جاتا ہے، اس لیے غیر ناطق ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "(iv) √7 غیر ناطق ہے کیونکہ 7 مکمل مربع نہیں۔ (v) e اور (vi) π مشہور غیر ناطق اعداد ہیں۔ (vii) 5+√11 اور (viii) √3+√13 غیر ناطق ہیں کیونکہ ان میں غیر ناطق جذر شامل ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "(ix) 15/4 پہلے ہی p/q کی صورت میں ہے، اس لیے ناطق ہے۔ (x) (2-√2)(2+√2) = 4 - 2 = 2، جو ناطق عدد ہے۔",
+        "math": "(2-√2)(2+√2) = 2² - (√2)² = 4 - 2 = 2"
+      }
+    ],
+    "final_answer": "(i) ناطق (ii) ناطق (iii) غیر ناطق (iv) غیر ناطق (v) غیر ناطق (vi) غیر ناطق (vii) غیر ناطق (viii) غیر ناطق (ix) ناطق (x) ناطق (= 2)",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 10,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.1-q2",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.1",
+    "question_no": "Q2",
+    "question_text": "Represent the following numbers on number line: (i) √2 (ii) √3 (iii) 4 1/3 (iv) -2 1/7 (v) 5/8 (vi) 2 3/4",
+    "solution_steps": [
+      {
+        "ur": "عددی خط پر 0 سے دائیں مثبت اور بائیں منفی اعداد نشان زد کریں۔ کسری اعداد کو اعشاریہ میں بدل کر ان کی جگہ معلوم کریں: 4 1/3 = 4.33، -2 1/7 ≈ -2.14، 5/8 = 0.625، 2 3/4 = 2.75۔",
+        "math": ""
+      },
+      {
+        "ur": "√2 کے لیے: 1 اکائی لمبا عمود کھڑا کر کے 1 اور 1 والے قائمہ زاویہ مثلث کا وتر بنائیں؛ فیثاغورث کے مطابق وتر = √(1²+1²) = √2۔ اس لمبائی کو پرکار سے عددی خط پر 0 سے منتقل کریں۔",
+        "math": "1² + 1² = 2, so hypotenuse = √2"
+      },
+      {
+        "ur": "√3 کے لیے: √2 والی لمبائی پر 1 اکائی کا عمود کھڑا کریں؛ نیا وتر = √((√2)²+1²) = √3۔ اسے بھی پرکار سے عددی خط پر منتقل کریں۔",
+        "math": "(√2)² + 1² = 3, so hypotenuse = √3"
+      },
+      {
+        "ur": "کسری اعداد 4 1/3، -2 1/7، 5/8 اور 2 3/4 کو ان کی اعشاری قدروں کے مطابق متعلقہ جگہوں پر نقطوں سے ظاہر کریں۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "√2 ≈ 1.414، √3 ≈ 1.732، 4 1/3 ≈ 4.33، -2 1/7 ≈ -2.14، 5/8 = 0.625، 2 3/4 = 2.75 — سب عددی خط پر اپنی جگہوں پر نشان زد",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 10,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.1-q3",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.1",
+    "question_no": "Q3",
+    "question_text": "Express the following as a rational number p/q where p and q are integers and q ≠ 0: (i) 0.4̅ (ii) 0.37̅ (iii) 0.21̅",
+    "solution_steps": [
+      {
+        "ur": "دہرائے جانے والے اعشاریے کو p/q میں بدلنے کے لیے: فرض کریں x برابر ہے اس عدد کے، پھر 10 یا 100 سے ضرب دے کر دہرائے جانے والے حصے کو ختم کریں اور گھٹائیں۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) فرض کریں x = 0.444... تو 10x = 4.444...۔ گھٹانے سے 9x = 4، اس لیے x = 4/9۔",
+        "math": "x = 0.444..., 10x - x = 4, 9x = 4, x = 4/9"
+      },
+      {
+        "ur": "(ii) فرض کریں x = 0.3737... تو 100x = 37.3737...۔ گھٹانے سے 99x = 37، اس لیے x = 37/99۔",
+        "math": "x = 0.3737..., 100x - x = 37, 99x = 37, x = 37/99"
+      },
+      {
+        "ur": "(iii) فرض کریں x = 0.2121... تو 100x = 21.2121...۔ گھٹانے سے 99x = 21، اس لیے x = 21/99 = 7/33۔",
+        "math": "x = 0.2121..., 100x - x = 21, 99x = 21, x = 21/99 = 7/33"
+      }
+    ],
+    "final_answer": "(i) 4/9 (ii) 37/99 (iii) 21/99 = 7/33",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 10,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.1-q4",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.1",
+    "question_no": "Q4",
+    "question_text": "Name the property used in the following: (i) (a+4)+b = a+(4+b) (ii) √2+√3 = √3+√2 (iii) x+(-x) = 0 (iv) a(b+c) = ab+ac (v) 16+0 = 16 (vi) 100·1 = 100 (vii) 4·(5·8) = (4·5)·8 (viii) a·b = b·a",
+    "solution_steps": [
+      {
+        "ur": "خاصیت کی پہچان اس کی شکل سے کریں: ترتیب بدلنا مبادلہ، گروہ بندی بدلنا تلازم، صفر یا ایک سے وہی عدد شناختی، مخالف کا مجموعہ صفر معکوس، اور ضرب کی تقسیم توزیعی خاصیت ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) گروہ بندی بدلی ہے، ترتیب نہیں — تلازم خاصیت برائے جمع۔ (ii) ترتیب بدلی ہے — مبادلہ خاصیت برائے جمع۔ (iii) عدد اور اس کا جمعی معکوس صفر دیتا ہے — جمعی معکوس۔ (iv) ضرب جمع پر تقسیم ہوئی ہے — بائیں توزیعی خاصیت۔",
+        "math": ""
+      },
+      {
+        "ur": "(v) 0 جمع کرنے سے عدد وہی رہتا ہے — جمعی شناخت۔ (vi) 1 سے ضرب دینے سے عدد وہی رہتا ہے — ضربی شناخت۔ (vii) گروہ بندی بدلی ہے — تلازم خاصیت برائے ضرب۔ (viii) ترتیب بدلی ہے — مبادلہ خاصیت برائے ضرب۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) تلازم خاصیت برائے جمع (ii) مبادلہ خاصیت برائے جمع (iii) جمعی معکوس (iv) بائیں توزیعی خاصیت (v) جمعی شناخت (vi) ضربی شناخت (vii) تلازم خاصیت برائے ضرب (viii) مبادلہ خاصیت برائے ضرب",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 11,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.1-q5",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.1",
+    "question_no": "Q5",
+    "question_text": "Name the property used in the following: (i) -3 < -1 ⇒ 0 < 2 (ii) If a < b then 1/a > 1/b (iii) If a < b then a+c < b+c (iv) If ac < bc and c > 0 then a < b (v) If ac < bc and c < 0 then a > b (vi) Either a > b or a = b or a < b",
+    "solution_steps": [
+      {
+        "ur": "ترتیبی خاصیتیں: دونوں طرف ایک ہی عدد جمع کرنا، مثبت عدد سے ضرب/تقسیم، منفی عدد سے ضرب/تقسیم پر علامت الٹنا، اور معکوس لینے پر ترتیب الٹنا۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) دونوں طرف 3 جمع کیا گیا: -3+3 < -1+3 یعنی 0 < 2 — جمع کے لحاظ سے ترتیبی خاصیت۔ (ii) مثبت اعداد کے معکوس لینے پر ترتیب الٹ جاتی ہے — معکوس خاصیت۔ (iii) دونوں طرف c جمع کیا گیا — جمع کے لحاظ سے ترتیبی خاصیت۔",
+        "math": ""
+      },
+      {
+        "ur": "(iv) مثبت c سے تقسیم کرنے پر ترتیب وہی رہتی ہے — ضرب کے لحاظ سے ترتیبی خاصیت۔ (v) منفی c سے تقسیم کرنے پر ترتیب الٹ جاتی ہے — ضرب کے لحاظ سے ترتیبی خاصیت۔ (vi) دو حقیقی اعداد میں سے صرف ایک صورت ممکن ہے — ثلاثی خاصیت۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) جمع کے لحاظ سے ترتیبی خاصیت (ii) معکوس خاصیت (iii) جمع کے لحاظ سے ترتیبی خاصیت (iv) ضرب کے لحاظ سے ترتیبی خاصیت (v) ضرب کے لحاظ سے ترتیبی خاصیت (vi) ثلاثی خاصیت",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 11,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.1-q6",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.1",
+    "question_no": "Q6",
+    "question_text": "Find two rational numbers between: (i) 1/3 and 1/4 (ii) 3 and 4 (iii) 3/5 and 4/5",
+    "solution_steps": [
+      {
+        "ur": "دو ناطق اعداد کے درمیان ناطق عدد نکالنے کے لیے دونوں کو ایک جیسے مخرج میں لکھیں یا ان کا اوسط لیں۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) 1/4 = 6/24 اور 1/3 = 8/24، ان کے درمیان 7/24 ہے؛ اسی طرح 5/18 = 0.277... بھی 0.25 اور 0.333... کے درمیان ہے۔",
+        "math": "1/4 < 7/24 < 1/3, 1/4 < 5/18 < 1/3"
+      },
+      {
+        "ur": "(ii) 3 اور 4 کے درمیان 7/2 = 3.5 اور 13/4 = 3.25 ہیں۔",
+        "math": "3 < 13/4 < 7/2 < 4"
+      },
+      {
+        "ur": "(iii) 3/5 = 12/20 اور 4/5 = 16/20، ان کے درمیان 13/20 = 0.65 اور 7/10 = 0.7 ہیں۔",
+        "math": "3/5 < 13/20 < 7/10 < 4/5"
+      }
+    ],
+    "final_answer": "(i) 7/24 اور 5/18 (ii) 7/2 اور 13/4 (iii) 13/20 اور 7/10",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 11,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.2-q1",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.2",
+    "question_no": "Q1",
+    "question_text": "Rationalize the denominator of following: (i) 13/(4+√3) (ii) (√2+√5)/√3 (iii) (√2-1)/√5 (iv) (6-4√2)/(6+4√2) (v) (√3-√2)/(√3+√2) (vi) 4√3/(√7+√5)",
+    "solution_steps": [
+      {
+        "ur": "مخرج کو ناطق بنانے کے لیے صورت اور مخرج کو مخرج کے مزوج (conjugate) سے ضرب دیں اور (a+b)(a-b) = a²-b² استعمال کریں۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) 13/(4+√3) × (4-√3)/(4-√3) = 13(4-√3)/(16-3) = 4-√3۔ (ii) (√2+√5)/√3 × √3/√3 = (√6+√15)/3۔ (iii) (√2-1)/√5 × √5/√5 = (√10-√5)/5۔",
+        "math": "13(4-√3)/13 = 4-√3"
+      },
+      {
+        "ur": "(iv) (6-4√2)/(6+4√2) × (6-4√2)/(6-4√2) = (6-4√2)²/(36-32) = (68-48√2)/4 = 17-12√2۔ (v) (√3-√2)/(√3+√2) × (√3-√2)/(√3-√2) = (5-2√6)/1 = 5-2√6۔ (vi) 4√3/(√7+√5) × (√7-√5)/(√7-√5) = 4√3(√7-√5)/2 = 2√3(√7-√5)۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 4-√3 (ii) (√6+√15)/3 (iii) (√10-√5)/5 (iv) 17-12√2 (v) 5-2√6 (vi) 2√3(√7-√5)",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 13,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.2-q2",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.2",
+    "question_no": "Q2",
+    "question_text": "Simplify the following: (i) (81/16)^(-3/4) (ii) (3/4)^(-2) ÷ (4/9)^3 × 16/27 (iii) (0.027)^(-1/3) (iv) 7th root of (x^14 × y^21 × z^35)/(y^14 z^7) (v) [5·(25)^(n+1) - 25·(5)^(2n)]/[5·(5)^(2n+3) - (25)^(n+1)] (vi) [(16)^(x+1) + 20(4^(2x))]/[2^(x-3) × 8^(x+2)] (vii) (64)^(-2/3) × (9)^(3/2) (viii) [3^n × 9^(n+1)]/[3^(n-1) × 9^(n-1)] (ix) [5^(n+3) - 6·5^(n+1)]/[9×5^n - 4×5^n]",
+    "solution_steps": [
+      {
+        "ur": "قوت نما کے قوانین استعمال کریں: a^(-m) = 1/a^m، (a^m)^n = a^(mn)، اور جذر کو کسری قوت نما میں بدلیں۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) (81/16)^(-3/4) = (16/81)^(3/4) = (2/3)^3 = 8/27۔ (ii) (3/4)^(-2) ÷ (4/9)^3 × 16/27 = (16/9) × (729/64) × (16/27) = 12۔ (iii) (0.027)^(-1/3) = (27/1000)^(-1/3) = (1000/27)^(1/3) = 10/3۔",
+        "math": ""
+      },
+      {
+        "ur": "(iv) ساتواں جذر: x^14 y^7 z^28 کا ساتواں جذر = x^2 y z^4۔ (v) صورت = 100·25^n اور مخرج = 600·25^n، اس لیے جواب 1/6۔ (vi) صورت = 36·16^x اور مخرج = 8·16^x، اس لیے جواب 9/2۔",
+        "math": ""
+      },
+      {
+        "ur": "(vii) (64)^(-2/3) × (9)^(3/2) = (1/16) × 27 = 27/16۔ (viii) 3^(3n+2)/3^(3n-3) = 3^5 = 243۔ (ix) (125-30)5^n/(5·5^n) = 95/5 = 19۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 8/27 (ii) 12 (iii) 10/3 (iv) x²yz⁴ (v) 1/6 (vi) 9/2 (vii) 27/16 (viii) 243 (ix) 19",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 14,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.2-q3",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.2",
+    "question_no": "Q3",
+    "question_text": "If x = 3 + √8 then find the value of: (i) x + 1/x (ii) x - 1/x (iii) x² + 1/x² (iv) x² - 1/x² (v) x⁴ + 1/x⁴ (vi) (x - 1/x)²",
+    "solution_steps": [
+      {
+        "ur": "پہلے 1/x نکالیں: x = 3+√8 = 3+2√2، اور (3+2√2)(3-2√2) = 9-8 = 1، اس لیے 1/x = 3-2√2۔",
+        "math": "1/x = 3 - √8 = 3 - 2√2"
+      },
+      {
+        "ur": "(i) x + 1/x = (3+2√2) + (3-2√2) = 6۔ (ii) x - 1/x = (3+2√2) - (3-2√2) = 4√2۔",
+        "math": ""
+      },
+      {
+        "ur": "(iii) x² + 1/x² = (x + 1/x)² - 2 = 36 - 2 = 34۔ (iv) x² - 1/x² = (x - 1/x)(x + 1/x) = 4√2 × 6 = 24√2۔ (v) x⁴ + 1/x⁴ = (x² + 1/x²)² - 2 = 34² - 2 = 1154۔ (vi) (x - 1/x)² = (4√2)² = 32۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 6 (ii) 4√2 (iii) 34 (iv) 24√2 (v) 1154 (vi) 32",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 14,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.2-q4",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.2",
+    "question_no": "Q4",
+    "question_text": "Find the rational numbers p and q such that (8 - 3√2)/(4 + 3√2) = p + q√2",
+    "solution_steps": [
+      {
+        "ur": "مخرج کو ناطق بنانے کے لیے صورت اور مخرج کو (4 - 3√2) سے ضرب دیں۔",
+        "math": ""
+      },
+      {
+        "ur": "(8-3√2)(4-3√2) = 32 - 24√2 - 12√2 + 18 = 50 - 36√2، اور مخرج (4+3√2)(4-3√2) = 16 - 18 = -2۔",
+        "math": "(8-3√2)(4-3√2)/(16-18) = (50-36√2)/(-2)"
+      },
+      {
+        "ur": "اس لیے (50-36√2)/(-2) = -25 + 18√2۔ p + q√2 سے موازنہ کرنے پر p = -25 اور q = 18۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "p = -25، q = 18",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 14,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.2-q5",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.2",
+    "question_no": "Q5",
+    "question_text": "Simplify the following: (i) [(25)^(3/2) × (243)^(3/5)]/[(16)^(5/4) × (8)^(4/3)] (ii) [54 × cube root of (27)^(2x)]/[9^(x+1) + 216(3^(2x-1))] (iii) square root of [(216)^(2/3) × (25)^(1/2)/(0.04)^(-3/2)] (iv) (a^(1/3) + b^(2/3)) × (a^(2/3) - a^(1/3)b^(2/3) + b^(4/3))",
+    "solution_steps": [
+      {
+        "ur": "کسری قوت نما کو جذر کی صورت میں حل کریں اور مشترک اجزا نکالیں۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) صورت = 125 × 27 = 3375، مخرج = 32 × 16 = 512، اس لیے جواب 3375/512۔ (ii) صورت = 54 × 9^x، مخرج = 9·9^x + 72·9^x = 81·9^x، اس لیے جواب 54/81 = 2/3۔",
+        "math": ""
+      },
+      {
+        "ur": "(iii) اندرونی قیمت = 36 × 5 / 125 = 36/25، اس کا جذر = 6/5۔ (iv) یہ (u+v)(u²-uv+v²) = u³+v³ کی صورت ہے، جہاں u = a^(1/3) اور v = b^(2/3)، اس لیے جواب a + b²۔",
+        "math": "(a^(1/3))³ + (b^(2/3))³ = a + b²"
+      }
+    ],
+    "final_answer": "(i) 3375/512 (ii) 2/3 (iii) 6/5 (iv) a + b²",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 14,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.3-q1",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.3",
+    "question_no": "Q1",
+    "question_text": "The sum of three consecutive integers is forty-two, find the three integers.",
+    "solution_steps": [
+      {
+        "ur": "فرض کریں تین مسلسل صحیح اعداد x، x+1 اور x+2 ہیں۔ ان کا مجموعہ 42 ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "x + (x+1) + (x+2) = 42 یعنی 3x + 3 = 42، اس لیے 3x = 39 اور x = 13۔",
+        "math": "3x + 3 = 42, x = 13"
+      },
+      {
+        "ur": "تیسرا عدد 13، دوسرا 14 اور تیسرا 15 ہے۔ جانچ: 13+14+15 = 42۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "13، 14، 15",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 18,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.3-q2",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.3",
+    "question_no": "Q2",
+    "question_text": "The diagram shows right angled ΔABC in which the length of AC is (√3 + √5) cm. The area of ΔABC is (1 + √15) cm². Find the length AB in the form (a√3 + b√5) cm, where a and b are integers.",
+    "solution_steps": [
+      {
+        "ur": "قائمہ زاویہ مثلث کا رقبہ = (1/2) × AB × AC۔ اس لیے AB = 2 × رقبہ / AC۔",
+        "math": "AB = 2(1+√15)/(√3+√5)"
+      },
+      {
+        "ur": "AB = 2(1+√15)/(√3+√5)۔ مخرج کو ناطق بنانے کے لیے (√3-√5) سے ضرب دیں: مخرج = 3-5 = -2۔",
+        "math": ""
+      },
+      {
+        "ur": "AB = -(1+√15)(√3-√5) = -(√3 - √5 + 3√5 - 5√3) = 4√3 - 2√5۔ اس لیے a = 4 اور b = -2۔ جانچ: (1/2)(4√3-2√5)(√3+√5) = 1+√15۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "AB = 4√3 - 2√5 cm (a = 4، b = -2)",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 18,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.3-q3",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.3",
+    "question_no": "Q3",
+    "question_text": "A rectangle has sides of length 2 + √18 m and (5 - 4/√2) m. Express the area of the rectangle in the form a + b√2, where a and b are integers.",
+    "solution_steps": [
+      {
+        "ur": "مستطیل کا رقبہ = لمبائی × چوڑائی۔ پہلے √18 = 3√2 اور 4/√2 = 2√2 لکھیں۔",
+        "math": "√18 = 3√2, 4/√2 = 2√2"
+      },
+      {
+        "ur": "رقبہ = (2+3√2)(5-2√2) = 10 - 4√2 + 15√2 - 12 = -2 + 11√2۔",
+        "math": "(2+3√2)(5-2√2) = -2 + 11√2"
+      },
+      {
+        "ur": "اس لیے a = -2 اور b = 11۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "رقبہ = (11√2 - 2) m² (a = -2، b = 11)",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 18,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.3-q4",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.3",
+    "question_no": "Q4",
+    "question_text": "Find two numbers whose sum is 68 and difference is 22.",
+    "solution_steps": [
+      {
+        "ur": "فرض کریں دونوں اعداد x اور y ہیں، جہاں x + y = 68 اور x - y = 22۔",
+        "math": ""
+      },
+      {
+        "ur": "دونوں مساواتیں جمع کرنے سے 2x = 90، اس لیے x = 45۔ پھر y = 68 - 45 = 23۔",
+        "math": "2x = 90, x = 45, y = 23"
+      },
+      {
+        "ur": "جانچ: 45 + 23 = 68 اور 45 - 23 = 22۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "45 اور 23",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 18,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.3-q5",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.3",
+    "question_no": "Q5",
+    "question_text": "The weather in Lahore was unusually warm during the summer of 2024. The TV news reported temperature as high as 48°C. By using the formula (°F = 9/5 °C + 32) find the temperature as Fahrenheit scale.",
+    "solution_steps": [
+      {
+        "ur": "فارن ہائیٹ میں بدلنے کا فارمولا °F = (9/5)°C + 32 ہے۔ °C = 48 رکھیں۔",
+        "math": ""
+      },
+      {
+        "ur": "°F = (9/5) × 48 + 32 = 86.4 + 32 = 118.4۔",
+        "math": "°F = 9/5 × 48 + 32 = 118.4"
+      }
+    ],
+    "final_answer": "118.4 °F",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 19,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.3-q6",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.3",
+    "question_no": "Q6",
+    "question_text": "The sum of the ages of the father and son is 72 years. Six years ago, the father's age was 2 times the age of the son. What was son's age six years ago?",
+    "solution_steps": [
+      {
+        "ur": "فرض کریں چھ سال پہلے بیٹے کی عمر x سال تھی، تو باپ کی عمر 2x سال تھی۔",
+        "math": ""
+      },
+      {
+        "ur": "آج بیٹے کی عمر x+6 اور باپ کی عمر 2x+6 ہے۔ مجموعہ 72 ہے: (x+6) + (2x+6) = 72 یعنی 3x + 12 = 72، اس لیے x = 20۔",
+        "math": "3x + 12 = 72, x = 20"
+      },
+      {
+        "ur": "جانچ: آج بیٹا 26 اور باپ 46 سال کا ہے، مجموعہ 72۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "چھ سال پہلے بیٹے کی عمر 20 سال تھی",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 19,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.3-q7",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.3",
+    "question_no": "Q7",
+    "question_text": "Mirha bought a toy for Rs. 1500 and sold for Rs. 1520. What was her profit percentage?",
+    "solution_steps": [
+      {
+        "ur": "نفع = فروخت قیمت - خرید قیمت = 1520 - 1500 = 20 روپے۔",
+        "math": "Profit = 1520 - 1500 = 20"
+      },
+      {
+        "ur": "نفع فیصد = (نفع / خرید قیمت) × 100 = (20/1500) × 100 = 1.33%۔",
+        "math": "Profit% = 20/1500 × 100 = 1.33%"
+      }
+    ],
+    "final_answer": "1.33%",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 19,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.3-q8",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.3",
+    "question_no": "Q8",
+    "question_text": "The annual income of Tayyab is Rs. 9,60,000, while the exempted amount is Rs. 1,30,000. How much tax would he have to pay at the rate of 0.75%?",
+    "solution_steps": [
+      {
+        "ur": "قابلِ ٹیکس آمدنی = کل آمدنی - مستثنیٰ رقم = 9,60,000 - 1,30,000 = 8,30,000 روپے۔",
+        "math": "Taxable income = 960000 - 130000 = 830000"
+      },
+      {
+        "ur": "ٹیکس = 8,30,000 کا 0.75% = 8,30,000 × 0.0075 = 6225 روپے۔",
+        "math": "Tax = 830000 × 0.75/100 = 6225"
+      }
+    ],
+    "final_answer": "Rs. 6225",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 19,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-ex1.3-q9",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Exercise 1.3",
+    "question_no": "Q9",
+    "question_text": "Find the compound markup on Rs. 3,75,000 for one year at the rate of 14% compounded annually.",
+    "solution_steps": [
+      {
+        "ur": "ایک سال کے لیے مرکب منافع سادہ منافع کے برابر ہوتا ہے کیونکہ سود صرف ایک بار لگتا ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "مرکب منافع = اصل رقم × شرح = 3,75,000 × 14/100 = 52,500 روپے۔",
+        "math": "Markup = 375000 × 14/100 = 52500"
+      }
+    ],
+    "final_answer": "Rs. 52500",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 19,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-rev1-q1",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Review Exercise 1",
+    "question_no": "Q1",
+    "question_text": "Four options are given against each statement. Encircle the correct option. (i) √7 is: (a) integer (b) rational number (c) irrational number (d) natural number (ii) π and e are: (a) natural numbers (b) integers (c) rational numbers (d) irrational numbers (iii) If n is not a perfect square, then √n is: (a) rational number (b) natural number (c) integer (d) irrational number (iv) √3+√5 is: (a) whole number (b) integer (c) rational number (d) irrational number (v) For all x ∈ R, x = x is called: (a) reflexive property (b) transitive number (c) symmetric property (d) trichotomy property (vi) Let a, b, c ∈ R, then a > b and b > c ⇒ a > c is called ____ property. (a) trichotomy (b) transitive (c) additive (d) multiplicative (vii) 2^x × 8^x = 64 then x = : (a) 3/2 (b) 3/4 (c) 5/6 (d) 2/3 (viii) Let a, b ∈ R, then a = b and b = a is called ____ property. (a) reflexive (b) symmetric (c) transitive (d) additive (ix) √75 + √27 = : (a) √102 (b) 9√3 (c) 5√3 (d) 8√3 (x) The product of (3+√5)(3-√5) is: (a) prime number (b) odd number (c) irrational number (d) rational number",
+    "solution_steps": [
+      {
+        "ur": "(i) √7 غیر ناطق ہے۔ (ii) π اور e دونوں غیر ناطق ہیں۔ (iii) غیر مکمل مربع کا جذر غیر ناطق ہوتا ہے۔ (iv) √3+√5 غیر ناطق ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "(v) x = x انعکاسی خاصیت ہے۔ (vi) a > b اور b > c سے a > c انتقالی خاصیت ہے۔ (vii) 2^x × 8^x = 2^(4x) = 64 = 2^6، اس لیے 4x = 6 اور x = 3/2۔",
+        "math": "2^(4x) = 2^6, x = 3/2"
+      },
+      {
+        "ur": "(viii) a = b اور b = a تماثلی خاصیت ہے۔ (ix) √75 + √27 = 5√3 + 3√3 = 8√3۔ (x) (3+√5)(3-√5) = 9 - 5 = 4، جو ناطق عدد ہے۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) c (ii) d (iii) d (iv) d (v) a (vi) b (vii) a (viii) b (ix) d (x) d",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 19,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-rev1-q2",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Review Exercise 1",
+    "question_no": "Q2",
+    "question_text": "If a = 3/2, b = 5/3 and c = 7/5, then verify that (i) a(b+c) = ab+ac (ii) (a+b)c = ac+bc",
+    "solution_steps": [
+      {
+        "ur": "(i) بائیں طرف: a(b+c) = (3/2)(5/3 + 7/5) = (3/2)(46/15) = 23/5۔ دائیں طرف: ab + ac = (3/2)(5/3) + (3/2)(7/5) = 5/2 + 21/10 = 23/5۔ دونوں برابر ہیں۔",
+        "math": "LHS = 23/5, RHS = 23/5"
+      },
+      {
+        "ur": "(ii) بائیں طرف: (a+b)c = (3/2 + 5/3)(7/5) = (19/6)(7/5) = 133/30۔ دائیں طرف: ac + bc = (3/2)(7/5) + (5/3)(7/5) = 21/10 + 7/3 = 133/30۔ دونوں برابر ہیں۔",
+        "math": "LHS = 133/30, RHS = 133/30"
+      }
+    ],
+    "final_answer": "دونوں توزیعی خاصیتیں درست ثابت ہوئیں: (i) 23/5 = 23/5 (ii) 133/30 = 133/30",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 20,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-rev1-q3",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Review Exercise 1",
+    "question_no": "Q3",
+    "question_text": "If a = 4/3, b = 5/2, c = 7/4, then verify the associative property of real numbers w.r.t addition and multiplication.",
+    "solution_steps": [
+      {
+        "ur": "جمع کے لحاظ سے: (a+b)+c = (4/3 + 5/2) + 7/4 = 23/6 + 7/4 = 67/12۔ a+(b+c) = 4/3 + (5/2 + 7/4) = 4/3 + 17/4 = 67/12۔ دونوں برابر ہیں۔",
+        "math": "(a+b)+c = a+(b+c) = 67/12"
+      },
+      {
+        "ur": "ضرب کے لحاظ سے: (ab)c = (4/3 × 5/2) × 7/4 = (10/3) × (7/4) = 35/6۔ a(bc) = (4/3) × (5/2 × 7/4) = (4/3) × (35/8) = 35/6۔ دونوں برابر ہیں۔",
+        "math": "(ab)c = a(bc) = 35/6"
+      }
+    ],
+    "final_answer": "تلازم خاصیت درست ثابت ہوئی: جمع کے لیے 67/12 = 67/12، ضرب کے لیے 35/6 = 35/6",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 20,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-rev1-q4",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Review Exercise 1",
+    "question_no": "Q4",
+    "question_text": "Is 0 a rational number? Explain.",
+    "solution_steps": [
+      {
+        "ur": "ناطق عدد وہ ہے جسے p/q کی صورت میں لکھا جا سکے، جہاں p اور q صحیح اعداد ہوں اور q ≠ 0۔",
+        "math": ""
+      },
+      {
+        "ur": "0 کو 0/1 کی صورت میں لکھا جا سکتا ہے، جہاں p = 0 اور q = 1 ہے۔ اس لیے 0 ایک ناطق عدد ہے۔",
+        "math": "0 = 0/1"
+      }
+    ],
+    "final_answer": "جی ہاں، 0 ایک ناطق عدد ہے کیونکہ 0 = 0/1",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 20,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-rev1-q5",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Review Exercise 1",
+    "question_no": "Q5",
+    "question_text": "State trichotomy property of real numbers.",
+    "solution_steps": [
+      {
+        "ur": "ثلاثی خاصیت کہتی ہے کہ کسی بھی دو حقیقی اعداد a اور b کے لیے تین میں سے صرف ایک صورت ممکن ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "یا تو a > b، یا a = b، یا a < b۔ ان میں سے ایک سے زیادہ صورت ایک ساتھ ممکن نہیں۔",
+        "math": "For all a, b ∈ R, exactly one of a > b, a = b, a < b holds"
+      }
+    ],
+    "final_answer": "کسی بھی دو حقیقی اعداد a اور b کے لیے صرف ایک صورت درست ہوتی ہے: a > b یا a = b یا a < b",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 20,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-rev1-q6",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Review Exercise 1",
+    "question_no": "Q6",
+    "question_text": "Find two rational numbers between 4 and 5.",
+    "solution_steps": [
+      {
+        "ur": "4 اور 5 کے درمیان ناطق اعداد کے لیے ان کا اوسط لیں یا مخرج بڑھا کر لکھیں: 4 = 16/4 اور 5 = 20/4۔",
+        "math": ""
+      },
+      {
+        "ur": "ان کے درمیان 9/2 = 4.5 اور 19/4 = 4.75 ہیں۔ جانچ: 4 < 4.5 < 4.75 < 5۔",
+        "math": "4 < 9/2 < 19/4 < 5"
+      }
+    ],
+    "final_answer": "9/2 اور 19/4",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 20,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-rev1-q7",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Review Exercise 1",
+    "question_no": "Q7",
+    "question_text": "Simplify the following: (i) 5th root of (x^15 y^35)/z^20 (ii) cube root of (27)^(2x) (iii) 6(3)^(n+2)/(3^(n+1) - 3^n)",
+    "solution_steps": [
+      {
+        "ur": "(i) پانچواں جذر ہر قوت نما کو 5 سے تقسیم کرتا ہے: x^(15/5) y^(35/5) / z^(20/5) = x^3 y^7 / z^4۔",
+        "math": ""
+      },
+      {
+        "ur": "(ii) (27)^(2x) کا مکعب جذر = 27^(2x/3) = (3^3)^(2x/3) = 3^(2x)۔",
+        "math": "((27)^(2x))^(1/3) = 3^(2x)"
+      },
+      {
+        "ur": "(iii) صورت = 6 × 9 × 3^n = 54 × 3^n، مخرج = 3 × 3^n - 3^n = 2 × 3^n، اس لیے جواب 54/2 = 27۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) x³y⁷/z⁴ (ii) 3^(2x) (iii) 27",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 20,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-rev1-q8",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Review Exercise 1",
+    "question_no": "Q8",
+    "question_text": "The sum of three consecutive odd integers is 51. Find the three integers.",
+    "solution_steps": [
+      {
+        "ur": "فرض کریں تین مسلسل طاق اعداد x، x+2 اور x+4 ہیں۔ ان کا مجموعہ 51 ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "x + (x+2) + (x+4) = 51 یعنی 3x + 6 = 51، اس لیے 3x = 45 اور x = 15۔",
+        "math": "3x + 6 = 51, x = 15"
+      },
+      {
+        "ur": "اعداد 15، 17 اور 19 ہیں۔ جانچ: 15+17+19 = 51۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "15، 17، 19",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 20,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-rev1-q9",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Review Exercise 1",
+    "question_no": "Q9",
+    "question_text": "Abdullah picked up 96 balls and placed them into two buckets. One bucket has twenty-eight more balls than the other bucket. How many balls were in each bucket?",
+    "solution_steps": [
+      {
+        "ur": "فرض کریں ایک بالٹی میں x گیندیں ہیں، تو دوسری میں x+28 گیندیں ہیں۔ کل 96 ہیں۔",
+        "math": ""
+      },
+      {
+        "ur": "x + (x+28) = 96 یعنی 2x = 68، اس لیے x = 34۔ دوسری بالٹی میں 34+28 = 62 گیندیں ہیں۔",
+        "math": "2x + 28 = 96, x = 34"
+      },
+      {
+        "ur": "جانچ: 34 + 62 = 96 اور 62 - 34 = 28۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "34 اور 62 گیندیں",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 20,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-1-rev1-q10",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "exercise": "Review Exercise 1",
+    "question_no": "Q10",
+    "question_text": "Salma invested Rs. 3,50,000 in a bank, which paid simple profit at the rate of 7 1/4% per annum. After 2 years, the rate was increased to 8% per annum. Find the amount she had at the end of 7 years.",
+    "solution_steps": [
+      {
+        "ur": "سادہ منافع اصل رقم پر لگتا ہے۔ پہلے 2 سال کا منافع = 3,50,000 × 7.25/100 × 2 = 50,750 روپے۔",
+        "math": "Profit (2 yrs) = 350000 × 7.25/100 × 2 = 50750"
+      },
+      {
+        "ur": "اگلے 5 سال (کل 7 سال) کا منافع 8% کی شرح سے اصل رقم پر = 3,50,000 × 8/100 × 5 = 1,40,000 روپے۔",
+        "math": "Profit (5 yrs) = 350000 × 8/100 × 5 = 140000"
+      },
+      {
+        "ur": "کل رقم = 3,50,000 + 50,750 + 1,40,000 = 5,40,750 روپے۔",
+        "math": "Total = 350000 + 50750 + 140000 = 540750"
+      }
+    ],
+    "final_answer": "Rs. 540750",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 20,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.1-q1",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.1",
+    "question_no": "Q1",
+    "question_text": "Express the following numbers in scientific notation: (i) 2000000 (ii) 48900 (iii) 0.0042 (iv) 0.0000009 (v) 73 × 10³ (vi) 0.65 × 10²",
+    "solution_steps": [
+      {
+        "ur": "سائنسی ترقیم میں عدد کو a × 10^n کی صورت میں لکھتے ہیں، جہاں 1 ≤ a < 10 اور n صحیح عدد ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) 2000000 = 2 × 10^6۔ (ii) 48900 = 4.89 × 10^4۔ (iii) 0.0042 = 4.2 × 10^(-3)۔ (iv) 0.0000009 = 9 × 10^(-7)۔",
+        "math": ""
+      },
+      {
+        "ur": "(v) 73 × 10³ = 7.3 × 10 × 10³ = 7.3 × 10^4۔ (vi) 0.65 × 10² = 6.5 × 10^(-1) × 10² = 6.5 × 10^1۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 2 × 10⁶ (ii) 4.89 × 10⁴ (iii) 4.2 × 10⁻³ (iv) 9 × 10⁻⁷ (v) 7.3 × 10⁴ (vi) 6.5 × 10¹",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 22,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.1-q2",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.1",
+    "question_no": "Q2",
+    "question_text": "Express the following numbers in ordinary notation: (i) 8.04 × 10² (ii) 3 × 10⁵ (iii) 1.5 × 10^(-2) (iv) 1.77 × 10⁷ (v) 5.5 × 10^(-6) (vi) 4 × 10^(-5)",
+    "solution_steps": [
+      {
+        "ur": "مثبت قوت نما پر اعشاریہ دائیں طرف اور منفی قوت نما پر بائیں طرف منتقل کریں۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) 8.04 × 10² = 804۔ (ii) 3 × 10⁵ = 300000۔ (iii) 1.5 × 10^(-2) = 0.015۔ (iv) 1.77 × 10⁷ = 17700000۔ (v) 5.5 × 10^(-6) = 0.0000055۔ (vi) 4 × 10^(-5) = 0.00004۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 804 (ii) 300000 (iii) 0.015 (iv) 17700000 (v) 0.0000055 (vi) 0.00004",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 22,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.1-q3",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.1",
+    "question_no": "Q3",
+    "question_text": "The speed of light is approximately 3 × 10⁸ metres per second. Express it in standard form.",
+    "solution_steps": [
+      {
+        "ur": "معیاری صورت میں 3 × 10⁸ کو عام عدد میں لکھیں: اعشاریہ 8 جگہ دائیں طرف منتقل کریں۔",
+        "math": ""
+      },
+      {
+        "ur": "3 × 10⁸ = 300,000,000 میٹر فی سیکنڈ۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "300,000,000 m/s",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 23,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.1-q4",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.1",
+    "question_no": "Q4",
+    "question_text": "The circumference of the Earth at the equator is about 40075000 metres. Express this number in scientific notation.",
+    "solution_steps": [
+      {
+        "ur": "40075000 میں اعشاریہ کو 7 جگہ بائیں طرف منتقل کر کے 1 اور 10 کے درمیان عدد بنائیں: 4.0075۔",
+        "math": ""
+      },
+      {
+        "ur": "40075000 = 4.0075 × 10⁷ میٹر۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "4.0075 × 10⁷ m",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 23,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.1-q5",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.1",
+    "question_no": "Q5",
+    "question_text": "The diameter of Mars is 6.779 × 10³ km. Express this number in standard form.",
+    "solution_steps": [
+      {
+        "ur": "6.779 × 10³ میں اعشاریہ 3 جگہ دائیں طرف منتقل کریں: 6779۔",
+        "math": ""
+      },
+      {
+        "ur": "6.779 × 10³ = 6779 کلومیٹر۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "6779 km",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 23,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.1-q6",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.1",
+    "question_no": "Q6",
+    "question_text": "The diameter of Earth is about 1.2756 × 10⁴ km. Express this number in standard form.",
+    "solution_steps": [
+      {
+        "ur": "1.2756 × 10⁴ میں اعشاریہ 4 جگہ دائیں طرف منتقل کریں: 12756۔",
+        "math": ""
+      },
+      {
+        "ur": "1.2756 × 10⁴ = 12756 کلومیٹر۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "12756 km",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 23,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.2-q1",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.2",
+    "question_no": "Q1",
+    "question_text": "Express each of the following in logarithmic form: (i) 10³ = 1000 (ii) 2⁸ = 256 (iii) 3^(-3) = 1/27 (iv) 20² = 400 (v) 16^(-1/4) = 1/2 (vi) 11² = 121 (vii) p = q^r (viii) (32)^(-1/5) = 1/2",
+    "solution_steps": [
+      {
+        "ur": "قوت نمائی صورت b^y = x کی لوگارتمی صورت log_b(x) = y ہوتی ہے۔",
+        "math": "b^y = x ⇔ log_b(x) = y"
+      },
+      {
+        "ur": "(i) log_10(1000) = 3۔ (ii) log_2(256) = 8۔ (iii) log_3(1/27) = -3۔ (iv) log_20(400) = 2۔",
+        "math": ""
+      },
+      {
+        "ur": "(v) log_16(1/2) = -1/4۔ (vi) log_11(121) = 2۔ (vii) log_q(p) = r۔ (viii) log_32(1/2) = -1/5۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) log₁₀ 1000 = 3 (ii) log₂ 256 = 8 (iii) log₃ (1/27) = -3 (iv) log₂₀ 400 = 2 (v) log₁₆ (1/2) = -1/4 (vi) log₁₁ 121 = 2 (vii) log_q p = r (viii) log₃₂ (1/2) = -1/5",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 24,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.2-q2",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.2",
+    "question_no": "Q2",
+    "question_text": "Express each of the following in exponential form: (i) log_5 125 = 3 (ii) log_2 16 = 4 (iii) log_23 1 = 0 (iv) log_5 5 = 1 (v) log_2 (1/8) = -3 (vi) 1/2 = log_9 3 (vii) 5 = log_10 100000 (viii) log_4 (1/16) = -2",
+    "solution_steps": [
+      {
+        "ur": "لوگارتمی صورت log_b(x) = y کی قوت نمائی صورت b^y = x ہوتی ہے۔",
+        "math": "log_b(x) = y ⇔ b^y = x"
+      },
+      {
+        "ur": "(i) 5³ = 125۔ (ii) 2⁴ = 16۔ (iii) 23⁰ = 1۔ (iv) 5¹ = 5۔",
+        "math": ""
+      },
+      {
+        "ur": "(v) 2^(-3) = 1/8۔ (vi) 9^(1/2) = 3۔ (vii) 10⁵ = 100000۔ (viii) 4^(-2) = 1/16۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 5³ = 125 (ii) 2⁴ = 16 (iii) 23⁰ = 1 (iv) 5¹ = 5 (v) 2⁻³ = 1/8 (vi) 9^(1/2) = 3 (vii) 10⁵ = 100000 (viii) 4⁻² = 1/16",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 24,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.2-q3",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.2",
+    "question_no": "Q3",
+    "question_text": "Find the value of x in each of the following: (i) log_x 64 = 3 (ii) log_5 1 = x (iii) log_x 8 = 1 (iv) log_10 x = -3 (v) log_4 x = 3/2 (vi) log_2 1024 = x",
+    "solution_steps": [
+      {
+        "ur": "لوگارتم کو قوت نمائی صورت میں بدل کر حل کریں۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) log_x 64 = 3 یعنی x³ = 64 = 4³، اس لیے x = 4۔ (ii) log_5 1 = x یعنی 5^x = 1، اس لیے x = 0۔ (iii) log_x 8 = 1 یعنی x¹ = 8، اس لیے x = 8۔",
+        "math": ""
+      },
+      {
+        "ur": "(iv) log_10 x = -3 یعنی x = 10^(-3) = 1/1000۔ (v) log_4 x = 3/2 یعنی x = 4^(3/2) = 8۔ (vi) log_2 1024 = x یعنی 2^x = 1024 = 2^10، اس لیے x = 10۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) x = 4 (ii) x = 0 (iii) x = 8 (iv) x = 1/1000 (v) x = 8 (vi) x = 10",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 25,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.3-q1",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.3",
+    "question_no": "Q1",
+    "question_text": "Find characteristic of the following numbers: (i) 5287 (ii) 59.28 (iii) 0.0567 (iv) 234.7 (v) 0.000049 (vi) 145000",
+    "solution_steps": [
+      {
+        "ur": "1 سے بڑے عدد کے لیے خاصہ (characteristic) = اعشاریہ کے بائیں طرف ہندسوں کی تعداد - 1۔ 1 سے چھوٹے عدد کے لیے خاصہ = -(اعشاریہ اور پہلے غیر صفر ہندسے کے درمیان صفر + 1)۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) 5287 میں بائیں طرف 4 ہندسے ہیں، خاصہ = 3۔ (ii) 59.28 میں 2 ہندسے ہیں، خاصہ = 1۔ (iii) 0.0567 میں ایک صفر ہے، خاصہ = -2۔",
+        "math": ""
+      },
+      {
+        "ur": "(iv) 234.7 کا خاصہ = 2۔ (v) 0.000049 میں چار صفر ہیں، خاصہ = -5۔ (vi) 145000 کا خاصہ = 5۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 3 (ii) 1 (iii) -2 (iv) 2 (v) -5 (vi) 5",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 30,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.3-q2",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.3",
+    "question_no": "Q2",
+    "question_text": "Find logarithm of the following numbers: (i) 43 (ii) 579 (iii) 1.982 (iv) 0.0876 (v) 0.047 (vi) 0.000354",
+    "solution_steps": [
+      {
+        "ur": "لاگ ٹیبل سے مینٹیسا معلوم کریں اور خاصہ اس میں شامل کریں۔ (کیلکولیٹر سے جانچ بھی وہی قدریں دیتی ہے۔)",
+        "math": ""
+      },
+      {
+        "ur": "(i) log 43 = 1.6335۔ (ii) log 579 = 2.7627۔ (iii) log 1.982 = 0.2971۔",
+        "math": ""
+      },
+      {
+        "ur": "(iv) log 0.0876 = -1.0575۔ (v) log 0.047 = -1.3279۔ (vi) log 0.000354 = -3.4510۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 1.6335 (ii) 2.7627 (iii) 0.2971 (iv) -1.0575 (v) -1.3279 (vi) -3.4510",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 30,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.3-q3",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.3",
+    "question_no": "Q3",
+    "question_text": "If log 3.177 = 0.5019, then find: (i) log 3177 (ii) log 31.77 (iii) log 0.03177",
+    "solution_steps": [
+      {
+        "ur": "ایک ہی ہندسوں والے اعداد کا مینٹیسا ایک جیسا ہوتا ہے، صرف خاصہ بدلتا ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) 3177 = 3.177 × 10³، اس لیے log 3177 = 0.5019 + 3 = 3.5019۔ (ii) 31.77 = 3.177 × 10، اس لیے log 31.77 = 0.5019 + 1 = 1.5019۔ (iii) 0.03177 = 3.177 × 10^(-2)، اس لیے log 0.03177 = 0.5019 - 2 = -1.4981۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 3.5019 (ii) 1.5019 (iii) -1.4981",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 30,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.3-q4",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.3",
+    "question_no": "Q4",
+    "question_text": "Find the value of x: (i) log x = 0.0065 (ii) log x = 1.192 (iii) log x = -3.434 (iv) log x = -1.5726 (v) log x = 4.3561 (vi) log x = -2.0184",
+    "solution_steps": [
+      {
+        "ur": "x = antilog(log x) = 10^(log x)۔ منفی مینٹیسا کو مثبت بنانے کے لیے خاصہ میں 1 گھٹا کر مینٹیسا میں 1 جمع کریں۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) x = 10^0.0065 = 1.015۔ (ii) x = 10^1.192 = 15.56۔ (iii) log x = -3.434 = بار 4 + 0.566، اس لیے x = 0.0003681۔",
+        "math": ""
+      },
+      {
+        "ur": "(iv) log x = -1.5726 = بار 2 + 0.4274، اس لیے x = 0.02675۔ (v) x = 10^4.3561 ≈ 22710 (لاگ ٹیبل کے مطابق)۔ (vi) log x = -2.0184 = بار 3 + 0.9816، اس لیے x = 0.009585۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) x = 1.015 (ii) x = 15.56 (iii) x = 0.0003681 (iv) x = 0.02675 (v) x = 22710 (vi) x = 0.009585",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 30,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.4-q1",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.4",
+    "question_no": "Q1",
+    "question_text": "Without using calculator, evaluate the following: (i) log_2 18 - log_2 9 (ii) log_2 64 + log_2 2 (iii) (1/3)log_3 8 - log_3 18 (iv) 2log 2 + log 25 (v) (1/3)log_4 64 + 2log_5 25 (vi) log_3 12 + log_3 0.25",
+    "solution_steps": [
+      {
+        "ur": "لوگارتم کے قوانین استعمال کریں: log_b x - log_b y = log_b(x/y)، log_b x + log_b y = log_b(xy)، اور n log_b x = log_b(x^n)۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) log_2(18/9) = log_2 2 = 1۔ (ii) log_2(64 × 2) = log_2 128 = 7۔ (iii) log_3 2 - log_3 18 = log_3(2/18) = log_3(1/9) = -2۔",
+        "math": ""
+      },
+      {
+        "ur": "(iv) log 4 + log 25 = log 100 = 2۔ (v) (1/3)(3) + 2(2) = 1 + 4 = 5۔ (vi) log_3(12 × 0.25) = log_3 3 = 1۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 1 (ii) 7 (iii) -2 (iv) 2 (v) 5 (vi) 1",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 34,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.4-q2",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.4",
+    "question_no": "Q2",
+    "question_text": "Write the following as a single logarithm: (i) (1/2)log 25 + 2log 3 (ii) log 9 - log (1/3) (iii) log_5 b² × log_a 5³ (iv) 2log_3 x + log_3 y (v) 4log_5 x - log_5 y + log_5 z (vi) 2 ln a + 3 ln b - 4 ln c",
+    "solution_steps": [
+      {
+        "ur": "قوت کا قانون اور حاصل ضرب/حاصل تقسیم کے قوانین استعمال کریں۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) log 5 + log 9 = log 45۔ (ii) log(9 ÷ (1/3)) = log 27۔ (iii) log_5 b² = 2 log_5 b اور log_a 5³ = 3 log_a 5؛ اساس کی تبدیلی سے حاصل ضرب = 6 log_a b۔",
+        "math": "log_5 b² × log_a 5³ = 6 × (ln b/ln a) = 6 log_a b"
+      },
+      {
+        "ur": "(iv) log_3 x² + log_3 y = log_3 x²y۔ (v) log_5(x⁴z/y)۔ (vi) ln(a²b³/c⁴)۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) log 45 (ii) log 27 (iii) 6 log_a b (iv) log₃ x²y (v) log₅ (x⁴z/y) (vi) ln (a²b³/c⁴)",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 34,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.4-q3",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.4",
+    "question_no": "Q3",
+    "question_text": "Expand the following using laws of logarithms: (i) log (11/5) (ii) log_5 √(8a^6) (iii) ln (a²b/c) (iv) log ((xy/z)^(1/9)) (v) ln cube root of (16x³) (vi) log_2 ((1-a)/b)^5",
+    "solution_steps": [
+      {
+        "ur": "حاصل تقسیم کا قانون: log(x/y) = log x - log y؛ قوت کا قانون: log(x^n) = n log x۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) log 11 - log 5۔ (ii) (1/2)(log_5 8 + 6 log_5 a) = (3/2)log_5 2 + 3 log_5 a۔ (iii) 2 ln a + ln b - ln c۔",
+        "math": ""
+      },
+      {
+        "ur": "(iv) (1/9)[log x + log y - log z]۔ (v) (1/3)(ln 16 + 3 ln x) = (4/3)ln 2 + ln x۔ (vi) 5[log_2(1-a) - log_2 b]۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) log 11 - log 5 (ii) (3/2)log₅ 2 + 3 log₅ a (iii) 2 ln a + ln b - ln c (iv) (1/9)[log x + log y - log z] (v) (4/3)ln 2 + ln x (vi) 5[log₂(1-a) - log₂ b]",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 34,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.4-q4",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.4",
+    "question_no": "Q4",
+    "question_text": "Find the value of x in the following equations: (i) log 2 + log x = 1 (ii) log_2 x + log_2 8 = 5 (iii) (81)^x = (243)^(x+2) (iv) (1/27)^(x-6) = 27 (v) log (5x - 10) = 2 (vi) log_2 (x+1) - log_2 (x-4) = 2",
+    "solution_steps": [
+      {
+        "ur": "(i) log(2x) = 1 یعنی 2x = 10، اس لیے x = 5۔ (ii) log_2(8x) = 5 یعنی 8x = 32، اس لیے x = 4۔",
+        "math": ""
+      },
+      {
+        "ur": "(iii) 81 = 3⁴ اور 243 = 3⁵، اس لیے 3^(4x) = 3^(5x+10) یعنی 4x = 5x + 10، اس لیے x = -10۔ (iv) (1/27)^(x-6) = 27 یعنی 3^(-3x+18) = 3³، اس لیے -3x + 18 = 3 اور x = 5۔",
+        "math": ""
+      },
+      {
+        "ur": "(v) 5x - 10 = 100، اس لیے x = 22۔ (vi) log_2((x+1)/(x-4)) = 2 یعنی (x+1)/(x-4) = 4، اس لیے x + 1 = 4x - 16 اور x = 17/3۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) x = 5 (ii) x = 4 (iii) x = -10 (iv) x = 5 (v) x = 22 (vi) x = 5 2/3",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 34,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.4-q5",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.4",
+    "question_no": "Q5",
+    "question_text": "Find the values of the following with the help of logarithm table: (i) (3.68 × 4.21)/5.234 (ii) 4.67 × 2.11 × 2.397 (iii) [(20.46)² × (2.4122)]/754.3 (iv) [cube root of 9.364 × 21.64]/3.21",
+    "solution_steps": [
+      {
+        "ur": "لاگ ٹیبل سے ہر عدد کا log لیں، ضرب کے لیے log جمع کریں اور تقسیم کے لیے گھٹائیں، پھر antilog لیں۔ (کیلکولیٹر سے جانچ بھی یہی قدریں دیتی ہے۔)",
+        "math": ""
+      },
+      {
+        "ur": "(i) 3.68 × 4.21 / 5.234 = 2.960۔ (ii) 4.67 × 2.11 × 2.397 = 23.62۔",
+        "math": ""
+      },
+      {
+        "ur": "(iii) (20.46² × 2.4122)/754.3 = 1.339۔ (iv) (³√9.364 × 21.64)/3.21 = 14.21۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 2.960 (ii) 23.62 (iii) 1.339 (iv) 14.21",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 35,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.4-q6",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.4",
+    "question_no": "Q6",
+    "question_text": "The formula to measure the magnitude of earthquakes is given by M = log_10 (A/A_o). If amplitude (A) is 10,000 and reference amplitude (A_o) is 10. What is the magnitude of the earthquake?",
+    "solution_steps": [
+      {
+        "ur": "M = log_10(A/A_o) میں A = 10,000 اور A_o = 10 رکھیں۔",
+        "math": ""
+      },
+      {
+        "ur": "M = log_10(10000/10) = log_10(1000) = 3۔",
+        "math": "M = log_10 1000 = 3"
+      }
+    ],
+    "final_answer": "زلزلے کی شدت M = 3",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 35,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.4-q7",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.4",
+    "question_no": "Q7",
+    "question_text": "Abdullah invested Rs. 100,000 in a saving scheme and gains interest at the rate of 5% per annum so that the total value of this investment after t years is Rs y. This is modelled by an equation y = 100,000 (1.05)^t, t ≥ 0. Find after how many years the investment will be double.",
+    "solution_steps": [
+      {
+        "ur": "دوگنا ہونے کے لیے y = 200,000 رکھیں: 200,000 = 100,000(1.05)^t یعنی (1.05)^t = 2۔",
+        "math": ""
+      },
+      {
+        "ur": "دونوں طرف log لیں: t = log 2 / log 1.05 = 0.3010/0.0212 ≈ 14.21 سال۔ کتاب کے مطابق تقریباً 14 سال۔",
+        "math": "t = ln 2 / ln 1.05 ≈ 14.21"
+      }
+    ],
+    "final_answer": "تقریباً 14 سال بعد (14.21 سال)",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 35,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-ex2.4-q8",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Exercise 2.4",
+    "question_no": "Q8",
+    "question_text": "Huria is hiking up a mountain where the temperature (T) decreases by 3% (or a factor of 0.97) for every 100 metres gained in altitude. The initial temperature (T_i) at sea level is 20°C. Using the formula T = T_i × 0.97^(h/100), calculate the temperature at an altitude (h) of 500 metres.",
+    "solution_steps": [
+      {
+        "ur": "T = 20 × 0.97^(500/100) = 20 × 0.97⁵۔",
+        "math": ""
+      },
+      {
+        "ur": "0.97⁵ ≈ 0.8587، اس لیے T ≈ 20 × 0.8587 = 17.17°C۔ کتاب کی لاگ ٹیبل قدر 17.18°C ہے۔",
+        "math": "T = 20 × 0.97^5 ≈ 17.17"
+      }
+    ],
+    "final_answer": "17.18 °C (لاگ ٹیبل کے مطابق)",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 35,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-rev2-q1",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Review Exercise 2",
+    "question_no": "Q1",
+    "question_text": "Four options are given against each statement. Encircle the correct option. (i) The standard form of 5.2 × 10^6 is: (a) 52,000 (b) 520,000 (c) 5,200,000 (d) 52,000,000 (ii) Scientific notation of 0.00034 is: (a) 3.4 × 10³ (b) 3.4 × 10^(-4) (c) 3.4 × 10⁴ (d) 3.4 × 10^(-3) (iii) The base of common logarithm is: (a) 2 (b) 10 (c) 5 (d) e (iv) log_2 2³ = ______. (a) 1 (b) 2 (c) 5 (d) 3 (v) log 100 = ______. (a) 2 (b) 3 (c) 10 (d) 1 (vi) If log 2 = 0.3010, then log 200 is: (a) 1.3010 (b) 0.6010 (c) 2.3010 (d) 2.6010 (vii) log (0) = ______. (a) positive (b) negative (c) zero (d) undefined (viii) log 10,000 = : (a) 2 (b) 3 (c) 4 (d) 5 (ix) log 5 + log 3 = ______. (a) log 0 (b) log 2 (c) log (5/3) (d) log 15 (x) 3⁴ = 81 in logarithmic form is: (a) log_3 4 = 81 (b) log_4 3 = 81 (c) log_3 81 = 4 (d) log_4 81 = 3",
+    "solution_steps": [
+      {
+        "ur": "(i) 5.2 × 10^6 = 5,200,000۔ (ii) 0.00034 = 3.4 × 10^(-4)۔ (iii) عام لوگارتم کی اساس 10 ہوتی ہے۔ (iv) log_2 2³ = 3۔ (v) log 100 = 2۔",
+        "math": ""
+      },
+      {
+        "ur": "(vi) log 200 = log(2 × 100) = 0.3010 + 2 = 2.3010۔ (vii) log 0 غیر متعین (undefined) ہے۔ (viii) log 10,000 = 4۔ (ix) log 5 + log 3 = log 15۔ (x) 3⁴ = 81 کی لوگارتمی صورت log_3 81 = 4 ہے۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) c (ii) b (iii) b (iv) d (v) a (vi) c (vii) d (viii) c (ix) d (x) c",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 35,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-rev2-q2",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Review Exercise 2",
+    "question_no": "Q2",
+    "question_text": "Express the following numbers in scientific notation: (i) 0.000567 (ii) 734 (iii) 0.33 × 10³",
+    "solution_steps": [
+      {
+        "ur": "(i) 0.000567 = 5.67 × 10^(-4)۔ (ii) 734 = 7.34 × 10²۔ (iii) 0.33 × 10³ = 3.3 × 10²۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 5.67 × 10⁻⁴ (ii) 7.34 × 10² (iii) 3.3 × 10²",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 36,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-rev2-q3",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Review Exercise 2",
+    "question_no": "Q3",
+    "question_text": "Express the following numbers in ordinary notation: (i) 2.6 × 10³ (ii) 8.794 × 10^(-4) (iii) 6 × 10^(-6)",
+    "solution_steps": [
+      {
+        "ur": "(i) 2.6 × 10³ = 2600۔ (ii) 8.794 × 10^(-4) = 0.0008794۔ (iii) 6 × 10^(-6) = 0.000006۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 2600 (ii) 0.0008794 (iii) 0.000006",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 36,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-rev2-q4",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Review Exercise 2",
+    "question_no": "Q4",
+    "question_text": "Express each of the following in logarithmic form: (i) 3⁷ = 2187 (ii) a^b = c (iii) (12)² = 144",
+    "solution_steps": [
+      {
+        "ur": "(i) log_3 2187 = 7۔ (ii) log_a c = b۔ (iii) log_12 144 = 2۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) log₃ 2187 = 7 (ii) log_a c = b (iii) log₁₂ 144 = 2",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 36,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-rev2-q5",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Review Exercise 2",
+    "question_no": "Q5",
+    "question_text": "Express each of the following in exponential form: (i) log_4 8 = x (ii) log_9 729 = 3 (iii) log_4 1024 = 5",
+    "solution_steps": [
+      {
+        "ur": "(i) 4^x = 8۔ (ii) 9³ = 729۔ (iii) 4⁵ = 1024۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 4^x = 8 (ii) 9³ = 729 (iii) 4⁵ = 1024",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 36,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-rev2-q6",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Review Exercise 2",
+    "question_no": "Q6",
+    "question_text": "Find value of x in the following: (i) log_9 x = 0.5 (ii) (1/9)^(3x) = 27 (iii) (1/32)^(2x) = 64",
+    "solution_steps": [
+      {
+        "ur": "(i) x = 9^0.5 = 3۔ (ii) (1/9)^(3x) = 27 یعنی 9^(-3x) = 3³ یعنی 3^(-6x) = 3³، اس لیے -6x = 3 اور x = -1/2۔",
+        "math": ""
+      },
+      {
+        "ur": "(iii) (1/32)^(2x) = 64 یعنی 2^(-10x) = 2^6، اس لیے -10x = 6 اور x = -3/5۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) x = 3 (ii) x = -1/2 (iii) x = -3/5",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 36,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-rev2-q7",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Review Exercise 2",
+    "question_no": "Q7",
+    "question_text": "Write the following as a single logarithm: (i) 7log x - 3log y² (ii) 3 log 4 - log 32 (iii) (1/3)(log_5 8 + log_5 27) - log_5 3",
+    "solution_steps": [
+      {
+        "ur": "(i) log x⁷ - log y^6 = log(x⁷/y^6)۔ (ii) log 64 - log 32 = log 2۔ (iii) (1/3)log_5 216 - log_5 3 = log_5 6 - log_5 3 = log_5 2۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) log (x⁷/y⁶) (ii) log 2 (iii) log₅ 2",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 36,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-rev2-q8",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Review Exercise 2",
+    "question_no": "Q8",
+    "question_text": "Expand the following using laws of logarithms: (i) log (x y z^6) (ii) log_3 6th root of (m^5 n³) (iii) log √(8x³)",
+    "solution_steps": [
+      {
+        "ur": "(i) log x + log y + 6 log z۔ (ii) (1/6)(5 log_3 m + 3 log_3 n)۔ (iii) (1/2)(log 8 + 3 log x) = (3/2)[log 2 + log x]۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) log x + log y + 6 log z (ii) (1/6)[5 log₃ m + 3 log₃ n] (iii) (3/2)[log 2 + log x]",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 36,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-rev2-q9",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Review Exercise 2",
+    "question_no": "Q9",
+    "question_text": "Find the values of the following with the help of logarithm table: (i) cube root of 68.24 (ii) 319.8 × 3.543 (iii) (36.12 × 750.9)/(113.2 × 9.98)",
+    "solution_steps": [
+      {
+        "ur": "لاگ ٹیبل سے log لیں، پھر antilog لیں۔ (کیلکولیٹر سے جانچ بھی یہی قدریں دیتی ہے۔)",
+        "math": ""
+      },
+      {
+        "ur": "(i) ³√68.24 = 4.086۔ (ii) 319.8 × 3.543 = 1133۔ (iii) (36.12 × 750.9)/(113.2 × 9.98) = 24.01۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 4.086 (ii) 1133 (iii) 24.01",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 36,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-2-rev2-q10",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "exercise": "Review Exercise 2",
+    "question_no": "Q10",
+    "question_text": "In the year 2016, the population of a city was 22 millions and was growing at a rate of 2.5% per year. The function p(t) = 22(1.025)^t gives the population in millions, t years after 2016. Use the model to determine in which year the population will reach 35 millions. Round the answer to the nearest year.",
+    "solution_steps": [
+      {
+        "ur": "35 = 22(1.025)^t رکھیں، اس لیے (1.025)^t = 35/22 = 1.5909۔",
+        "math": ""
+      },
+      {
+        "ur": "دونوں طرف log لیں: t = log(1.5909)/log(1.025) = 0.2017/0.0107 ≈ 18.8 سال۔",
+        "math": "t = ln(35/22)/ln(1.025) ≈ 18.8"
+      },
+      {
+        "ur": "2016 + 18.8 = 2034.8، اس لیے قریب ترین سال 2035 ہے۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "سال 2035",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 36,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.1-q1",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.1",
+    "question_no": "Q1",
+    "question_text": "Write the following sets in set builder notation: (i) {1, 4, 9, 16, 25, 36, ..., 484} (ii) {2, 4, 8, 16, ..., 256} (iii) {0, ±1, ±2, ..., ±1000} (iv) {6, 12, 18, ..., 120} (v) {100, 102, 104, ..., 400} (vi) {1, 3, 9, 27, 81, ...} (vii) {1, 2, 4, 5, 10, 20, 25, 50, 100} (viii) {5, 10, 15, ..., 100} (ix) The set of all integers between -100 and 1000",
+    "solution_steps": [
+      {
+        "ur": "سیٹ بلڈر صورت میں عنصر کی عام شکل اور اس کی شرط لکھیں۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) {x | x = n², n ∈ N ∧ 1 ≤ n ≤ 22}۔ (ii) {x | x = 2^n, n ∈ N ∧ 1 ≤ n ≤ 8}۔ (iii) {x | x ∈ Z ∧ -1000 ≤ x ≤ 1000}۔ (iv) {x | x = 6n, n ∈ N ∧ 1 ≤ n ≤ 20}۔",
+        "math": ""
+      },
+      {
+        "ur": "(v) {x | x = 100 + 2n, n ∈ W ∧ 0 ≤ n ≤ 150}۔ (vi) {x | x = 3^n, n ∈ W}۔ (vii) {x | x is a divisor of 100}۔ (viii) {x | x = 5n, n ∈ N ∧ 1 ≤ n ≤ 20}۔ (ix) {x | x ∈ Z ∧ -100 < x < 1000}۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) {x | x = n², n ∈ N ∧ 1 ≤ n ≤ 22} (ii) {x | x = 2^n, n ∈ N ∧ 1 ≤ n ≤ 8} (iii) {x | x ∈ Z ∧ -1000 ≤ x ≤ 1000} (iv) {x | x = 6n, n ∈ N ∧ 1 ≤ n ≤ 20} (v) {x | x = 100 + 2n, n ∈ W ∧ 0 ≤ n ≤ 150} (vi) {x | x = 3^n, n ∈ W} (vii) {x | x 100 کا مقسوم علیہ ہے} (viii) {x | x = 5n, n ∈ N ∧ 1 ≤ n ≤ 20} (ix) {x | x ∈ Z ∧ -100 < x < 1000}",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 42,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.1-q2",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.1",
+    "question_no": "Q2",
+    "question_text": "Write each of the following sets in tabular forms: (i) {x | x is a multiple of 3 ∧ x ≤ 36} (ii) {x | x ∈ R ∧ 2x+1 = 0} (iii) {x | x ∈ P ∧ x < 12} (iv) {x | x is a divisor of 128} (v) {x | x = 2^n, n ∈ N ∧ n < 8} (vi) {x | x ∈ N ∧ x+4 = 0} (vii) {x | x ∈ N ∧ x = x} (viii) {x | x ∈ Z ∧ 3x+1 = 0}",
+    "solution_steps": [
+      {
+        "ur": "شرط پر پورا اترنے والے تمام عناصر فہرست کی صورت میں لکھیں۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) 3 کے اضعاف جو 36 سے کم یا برابر ہوں: {3, 6, 9, ..., 36}۔ (ii) 2x+1 = 0 سے x = -1/2، اس لیے {-1/2}۔ (iii) 12 سے چھوٹے مفرد اعداد: {2, 3, 5, 7, 11}۔ (iv) 128 کے مقسوم علیہ: {1, 2, 4, 8, 16, 32, 64, 128}۔",
+        "math": ""
+      },
+      {
+        "ur": "(v) n = 1 سے 7 تک 2^n: {2, 4, 8, 16, 32, 64, 128}۔ (vi) N میں x+4 = 0 کا کوئی حل نہیں: {}۔ (vii) ہر قدرتی عدد اپنے برابر ہے: {1, 2, 3, 4, 5, ...}۔ (viii) 3x+1 = 0 سے x = -1/3 جو صحیح عدد نہیں: {}۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) {3, 6, 9, ..., 36} (ii) {-1/2} (iii) {2, 3, 5, 7, 11} (iv) {1, 2, 4, 8, 16, 32, 64, 128} (v) {2, 4, 8, 16, 32, 64, 128} (vi) {} (vii) {1, 2, 3, 4, 5, ...} (viii) {}",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 42,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.1-q3",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.1",
+    "question_no": "Q3",
+    "question_text": "Write two proper subsets of each of the following sets: (i) {a, b, c} (ii) {0, 1} (iii) N (iv) Z (v) Q (vi) R (vii) {x | x ∈ Q ∧ 0 < x ≤ 2}",
+    "solution_steps": [
+      {
+        "ur": "حقیقی ذیلی سیٹ (proper subset) وہ ہوتا ہے جو اصل سیٹ کے تمام عناصر نہ رکھتا ہو اور اصل سیٹ سے چھوٹا ہو۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) {a} اور {a, b}۔ (ii) {0} اور {1}۔ (iii) {2, 4, 6, ...} (جفت قدرتی اعداد) اور {1}۔ (iv) N اور {0}۔",
+        "math": ""
+      },
+      {
+        "ur": "(v) Z اور N۔ (vi) Q اور Z۔ (vii) {1} اور {x | x ∈ Q ∧ 0 < x < 1}۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) {a}، {a, b} (ii) {0}، {1} (iii) جفت قدرتی اعداد، {1} (iv) N، {0} (v) Z، N (vi) Q، Z (vii) {1}، {x | x ∈ Q ∧ 0 < x < 1}",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 42,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.1-q4",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.1",
+    "question_no": "Q4",
+    "question_text": "Is there any set which has no proper subset? If so, name that set.",
+    "solution_steps": [
+      {
+        "ur": "حقیقی ذیلی سیٹ اصل سیٹ سے چھوٹا ہوتا ہے۔ خالی سیٹ کا واحد ذیلی سیٹ وہ خود ہے، جو اس کے برابر ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "اس لیے خالی سیٹ {} یا ∅ کا کوئی حقیقی ذیلی سیٹ نہیں ہوتا۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "جی ہاں، خالی سیٹ {} (∅) کا کوئی حقیقی ذیلی سیٹ نہیں ہوتا",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 42,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.1-q5",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.1",
+    "question_no": "Q5",
+    "question_text": "What is the difference between {a, b} and {{a, b}}?",
+    "solution_steps": [
+      {
+        "ur": "{a, b} ایک سیٹ ہے جس کے دو عناصر a اور b ہیں۔",
+        "math": ""
+      },
+      {
+        "ur": "{{a, b}} ایک سیٹ ہے جس کا صرف ایک عنصر ہے، اور وہ عنصر خود سیٹ {a, b} ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "اس لیے {a, b} میں 2 عناصر ہیں جبکہ {{a, b}} میں صرف 1 عنصر ہے۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "{a, b} کے دو عناصر a اور b ہیں، جبکہ {{a, b}} کا صرف ایک عنصر ہے جو سیٹ {a, b} ہے",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 42,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.1-q6",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.1",
+    "question_no": "Q6",
+    "question_text": "What is the number of elements of the power set of each of the following sets? (i) { } (ii) {0, 1} (iii) {1, 2, 3, 4, 5, 6, 7} (iv) {0, 1, 2, 3, 4, 5, 6, 7} (v) {a, {b, c}} (vi) {{a, b}, {b, c}, {d, e}}",
+    "solution_steps": [
+      {
+        "ur": "اگر کسی سیٹ میں n عناصر ہوں تو اس کے پاور سیٹ میں 2^n عناصر ہوتے ہیں۔",
+        "math": "n(P(A)) = 2^n"
+      },
+      {
+        "ur": "(i) 0 عناصر، اس لیے 2⁰ = 1۔ (ii) 2 عناصر، اس لیے 2² = 4۔ (iii) 7 عناصر، اس لیے 2⁷ = 128۔ (iv) 8 عناصر، اس لیے 2⁸ = 256۔",
+        "math": ""
+      },
+      {
+        "ur": "(v) 2 عناصر (a اور {b, c})، اس لیے 2² = 4۔ (vi) 3 عناصر، اس لیے 2³ = 8۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 1 (ii) 4 (iii) 128 (iv) 256 (v) 4 (vi) 8",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 42,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.1-q7",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.1",
+    "question_no": "Q7",
+    "question_text": "Write down the power set of each of the following sets: (i) {9, 11} (ii) {+, -, ×, ÷} (iii) {∅} (iv) {a, {b, c}}",
+    "solution_steps": [
+      {
+        "ur": "پاور سیٹ میں اصل سیٹ کے تمام ذیلی سیٹ شامل ہوتے ہیں، بشمول خالی سیٹ اور خود سیٹ۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) P({9, 11}) = {∅, {9}, {11}, {9, 11}}۔ (iii) P({∅}) = {∅, {∅}}۔ (iv) P({a, {b, c}}) = {∅, {a}, {{b, c}}, {a, {b, c}}}۔",
+        "math": ""
+      },
+      {
+        "ur": "(ii) 4 عناصر ہیں، اس لیے 2⁴ = 16 ذیلی سیٹ: {∅, {+}, {-}, {×}, {÷}, {+, -}, {+, ×}, {+, ÷}, {-, ×}, {-, ÷}, {×, ÷}, {+, -, ×}, {+, -, ÷}, {+, ×, ÷}, {-, ×, ÷}, {+, -, ×, ÷}}۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) {∅, {9}, {11}, {9, 11}} (ii) 16 ذیلی سیٹ (اوپر درج) (iii) {∅, {∅}} (iv) {∅, {a}, {{b, c}}, {a, {b, c}}}",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 42,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.2-q1",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.2",
+    "question_no": "Q1",
+    "question_text": "Consider the universal set U = {x | x is multiple of 2 and 0 < x ≤ 30}, A = {x | x is a multiple of 6} and B = {x | x is a multiple of 8} (i) List all elements of sets A and B in tabular form (ii) Find A ∩ B (iii) Draw a Venn diagram",
+    "solution_steps": [
+      {
+        "ur": "U = {2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30}۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) A = {6, 12, 18, 24, 30} (6 کے اضعاف) اور B = {8, 16, 24} (8 کے اضعاف)۔ (ii) A ∩ B = {24} کیونکہ صرف 24 دونوں میں مشترک ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "(iii) وین خاکے میں U کا مستطیل بنائیں، اس میں A اور B کے دو متداخل دائرے بنائیں، مشترک حصے میں 24 لکھیں، A میں 6، 12، 18، 30 اور B میں 8، 16 لکھیں۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) A = {6, 12, 18, 24, 30}، B = {8, 16, 24} (ii) A ∩ B = {24} (iii) وین خاکہ (مشترک حصہ {24})",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 53,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.2-q2",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.2",
+    "question_no": "Q2",
+    "question_text": "Let U = {x | x is an integer and 0 < x ≤ 150}, G = {x | x = 2^m for integer m} and H = {x | x is a square} (i) List all elements of sets G and H in tabular form (ii) Find G ∪ H (iii) Find G ∩ H",
+    "solution_steps": [
+      {
+        "ur": "(i) G = {1, 2, 4, 8, 16, 32, 64, 128} (2 کی قوتیں) اور H = {1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144} (مربع اعداد)۔",
+        "math": ""
+      },
+      {
+        "ur": "(ii) G ∪ H = {1, 2, 4, 8, 9, 16, 25, 32, 36, 49, 64, 81, 100, 121, 128, 144}۔ (iii) G ∩ H = {1, 4, 16, 64} کیونکہ یہی اعداد 2 کی قوت بھی ہیں اور مربع بھی۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) G = {1, 2, 4, 8, 16, 32, 64, 128}، H = {1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144} (ii) G ∪ H = {1, 2, 4, 8, 9, 16, 25, 32, 36, 49, 64, 81, 100, 121, 128, 144} (iii) G ∩ H = {1, 4, 16, 64}",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 53,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.2-q3",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.2",
+    "question_no": "Q3",
+    "question_text": "Consider the sets P = {x | x is a prime number and 0 < x ≤ 20} and Q = {x | x is a divisor of 210 and 0 < x ≤ 20} (i) Find P ∩ Q (ii) Find P ∪ Q",
+    "solution_steps": [
+      {
+        "ur": "P = {2, 3, 5, 7, 11, 13, 17, 19} (20 تک مفرد اعداد) اور Q = {1, 2, 3, 5, 6, 7, 10, 14, 15} (210 کے مقسوم علیہ جو 20 تک ہوں)۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) P ∩ Q = {2, 3, 5, 7}۔ (ii) P ∪ Q = {1, 2, 3, 5, 6, 7, 10, 11, 13, 14, 15, 17, 19}۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) P ∩ Q = {2, 3, 5, 7} (ii) P ∪ Q = {1, 2, 3, 5, 6, 7, 10, 11, 13, 14, 15, 17, 19}",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 53,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.2-q4",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.2",
+    "question_no": "Q4",
+    "question_text": "Verify the commutative properties of union and intersection for the following pairs of sets: (i) A = {1, 2, 3, 4, 5}, B = {4, 6, 8, 10} (ii) N, Z (iii) A = {x | x ∈ R ∧ x ≥ 0}, B = R",
+    "solution_steps": [
+      {
+        "ur": "(i) A ∪ B = {1, 2, 3, 4, 5, 6, 8, 10} = B ∪ A، اور A ∩ B = {4} = B ∩ A۔",
+        "math": ""
+      },
+      {
+        "ur": "(ii) N ∪ Z = Z = Z ∪ N کیونکہ N ⊆ Z، اور N ∩ Z = N = Z ∩ N۔",
+        "math": ""
+      },
+      {
+        "ur": "(iii) A ∪ R = R = R ∪ A کیونکہ A ⊆ R، اور A ∩ R = A = R ∩ A۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "مبادلہ خاصیت تینوں صورتوں میں درست: A ∪ B = B ∪ A اور A ∩ B = B ∩ A",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 54,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.2-q5",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.2",
+    "question_no": "Q5",
+    "question_text": "Let U = {a, b, c, d, e, f, g, h, i, j}, A = {a, b, c, d, g, h}, B = {c, d, e, f, j}. Verify De Morgan's Laws for these sets. Draw Venn diagram",
+    "solution_steps": [
+      {
+        "ur": "ڈی مورگن کے قوانین: (A ∪ B)' = A' ∩ B' اور (A ∩ B)' = A' ∪ B'۔",
+        "math": ""
+      },
+      {
+        "ur": "A ∪ B = {a, b, c, d, e, f, g, h, j}، اس لیے (A ∪ B)' = {i}۔ A' = {e, f, i, j} اور B' = {a, b, g, h, i}، اس لیے A' ∩ B' = {i}۔ دونوں برابر ہیں۔",
+        "math": ""
+      },
+      {
+        "ur": "A ∩ B = {c, d}، اس لیے (A ∩ B)' = {a, b, e, f, g, h, i, j}۔ A' ∪ B' = {a, b, e, f, g, h, i, j}۔ دونوں برابر ہیں۔ وین خاکے میں A اور B کے متداخل دائرے بنائیں اور i کو دونوں سے باہر لکھیں۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "ڈی مورگن کے دونوں قوانین درست ثابت ہوئے: (A ∪ B)' = A' ∩ B' = {i} اور (A ∩ B)' = A' ∪ B' = {a, b, e, f, g, h, i, j}",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 54,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.2-q6",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.2",
+    "question_no": "Q6",
+    "question_text": "If U = {1, 2, 3, ..., 20} and A = {1, 3, 5, ..., 19}, verify the following: (i) A ∪ A' = U (ii) A ∩ U = A (iii) A ∩ A' = ∅",
+    "solution_steps": [
+      {
+        "ur": "A' = {2, 4, 6, ..., 20} (جفت اعداد)۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) A ∪ A' = {1, 2, 3, ..., 20} = U۔ (ii) A ∩ U = A کیونکہ A ⊆ U۔ (iii) A ∩ A' = ∅ کیونکہ کوئی عدد بیک وقت طاق اور جفت نہیں۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) A ∪ A' = U (ii) A ∩ U = A (iii) A ∩ A' = ∅ — تینوں درست",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 54,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.2-q7",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.2",
+    "question_no": "Q7",
+    "question_text": "In a class of 55 students, 34 like to play cricket and 30 like to play hockey. Also each student likes to play at least one of the two games. How many students like to play both games?",
+    "solution_steps": [
+      {
+        "ur": "n(C ∪ H) = n(C) + n(H) - n(C ∩ H)۔ ہر طالب علم کم از کم ایک کھیل پسند کرتا ہے، اس لیے n(C ∪ H) = 55۔",
+        "math": ""
+      },
+      {
+        "ur": "55 = 34 + 30 - n(C ∩ H)، اس لیے n(C ∩ H) = 64 - 55 = 9۔",
+        "math": "n(C ∩ H) = 34 + 30 - 55 = 9"
+      }
+    ],
+    "final_answer": "9 طلبہ دونوں کھیل پسند کرتے ہیں",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 54,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.2-q8",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.2",
+    "question_no": "Q8",
+    "question_text": "In a group of 380 employees, 250 can speak Urdu, 150 can speak English, 50 can speak Punjabi, 40 can speak Urdu and English, 30 can speak both English and Punjabi, and 10 can speak Urdu and Punjabi. How many can speak all three languages?",
+    "solution_steps": [
+      {
+        "ur": "تین سیٹوں کے لیے: n(U∪E∪P) = n(U) + n(E) + n(P) - n(U∩E) - n(E∩P) - n(U∩P) + n(U∩E∩P)۔ تمام 380 ملازمین کم از کم ایک زبان بولتے ہیں، اس لیے n(U∪E∪P) = 380۔",
+        "math": ""
+      },
+      {
+        "ur": "380 = 250 + 150 + 50 - 40 - 30 - 10 + x یعنی 380 = 370 + x، اس لیے x = 10۔",
+        "math": "380 = 370 + x, x = 10"
+      }
+    ],
+    "final_answer": "10 ملازمین تینوں زبانیں بول سکتے ہیں",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 54,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.2-q9",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.2",
+    "question_no": "Q9",
+    "question_text": "In sports events, 19 people wear blue shirts, 15 wear green shirts, 3 wear blue and green shirts, 4 wear a cap and blue shirts, and 2 wear a cap and green shirts, nobody wear all the three items. The total number of people with either a blue or green shirt or cap is 34. How many people are wearing caps?",
+    "solution_steps": [
+      {
+        "ur": "فرض کریں ٹوپی پہننے والے n(C) ہیں۔ |B∪G∪C| = 19 + 15 + n(C) - 3 - 4 - 2 + 0 = 34۔",
+        "math": ""
+      },
+      {
+        "ur": "25 + n(C) = 34، اس لیے n(C) = 9۔",
+        "math": "n(C) = 34 - 25 = 9"
+      }
+    ],
+    "final_answer": "9 افراد ٹوپیاں پہنے ہوئے ہیں",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 54,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.2-q10",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.2",
+    "question_no": "Q10",
+    "question_text": "In a training session, 17 participants have laptops, 11 have tablets, 9 have laptops and tablets, 6 have laptops and books, and 4 have both tablets and books. Four participants have all three items. The total number of participants with laptops, tablets, or books is 35. How many participants have books?",
+    "solution_steps": [
+      {
+        "ur": "فرض کریں کتابیں رکھنے والے n(B) ہیں۔ |L∪T∪B| = 17 + 11 + n(B) - 9 - 6 - 4 + 4 = 35۔",
+        "math": ""
+      },
+      {
+        "ur": "13 + n(B) = 35، اس لیے n(B) = 22۔",
+        "math": "n(B) = 35 - 13 = 22"
+      }
+    ],
+    "final_answer": "22 شرکا کے پاس کتابیں ہیں",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 54,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.2-q11",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.2",
+    "question_no": "Q11",
+    "question_text": "A shopping mall has 150 employees labelled 1 to 150, representing the Universal set U. The employees fall into the following categories: Set A: 40 employees with a salary range of 30k-45k, labelled from 50 to 89. Set B: 50 employees with a salary range of 50k-80k, labelled from 101 to 150. Set C: 60 employees with a salary range of 100k-150k, labelled from 1 to 49 and 90 to 100. (a) Find (A' ∪ B') ∩ C (b) Find n{A ∩ (B' ∩ C')}",
+    "solution_steps": [
+      {
+        "ur": "A = {50, ..., 89}، B = {101, ..., 150}، C = {1, ..., 49, 90, ..., 100}۔ A اور B جداگانہ ہیں، اس لیے A ∩ B = ∅۔",
+        "math": ""
+      },
+      {
+        "ur": "(a) (A' ∪ B') = (A ∩ B)' = U، اس لیے (A' ∪ B') ∩ C = C = {1, ..., 49, 90, ..., 100}۔",
+        "math": ""
+      },
+      {
+        "ur": "(b) B' ∩ C' = (B ∪ C)' = {50, ..., 89} = A، اس لیے A ∩ (B' ∩ C') = A اور اس کے عناصر کی تعداد 40 ہے۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(a) {1, 2, ..., 49, 90, 91, ..., 100} (b) 40",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 54,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.2-q12",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.2",
+    "question_no": "Q12",
+    "question_text": "In a secondary school with 125 students participate in at least one of the following sports: cricket, football, or hockey. 60 students play cricket. 70 students play football. 40 students play hockey. 25 students play both cricket and football. 15 students play both football and hockey. 10 students play both cricket and hockey. (a) How many students play all three sports? (b) Draw a Venn diagram showing the distribution of sports participation in all the games.",
+    "solution_steps": [
+      {
+        "ur": "n(C∪F∪H) = 60 + 70 + 40 - 25 - 15 - 10 + x = 125۔",
+        "math": ""
+      },
+      {
+        "ur": "120 + x = 125، اس لیے x = 5۔ وین خاکے میں تین متداخل دائرے بنائیں: صرف کرکٹ 30، صرف فٹبال 35، صرف ہاکی 20، صرف کرکٹ و فٹبال 20، صرف فٹبال و ہاکی 10، صرف کرکٹ و ہاکی 5، تینوں 5۔",
+        "math": "125 = 120 + x, x = 5"
+      }
+    ],
+    "final_answer": "(a) 5 طلبہ تینوں کھیل کھیلتے ہیں (b) وین خاکہ (اوپر کی تقسیم کے مطابق)",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 55,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.2-q13",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.2",
+    "question_no": "Q13",
+    "question_text": "A survey was conducted in which 130 people were asked about their favourite foods. The survey results showed the following information: 40 people said they liked nihari, 65 people said they liked biryani, 50 people said they liked korma, 20 people said they liked nihari and biryani, 35 people said they liked biryani and korma, 27 people said they liked nihari and korma, 12 people said they liked all three foods nihari, biryani, and korma. (a) At least how many people like nihari, biryani or korma? (b) How many people did not like nihari, biryani, or korma? (c) How many people like only one of the following foods: nihari, biryani, or korma? (d) Draw a Venn diagram.",
+    "solution_steps": [
+      {
+        "ur": "(a) کم از کم ایک پسند کرنے والے = 40 + 65 + 50 - 20 - 35 - 27 + 12 = 85۔ (b) کوئی بھی پسند نہ کرنے والے = 130 - 85 = 45۔",
+        "math": ""
+      },
+      {
+        "ur": "(c) صرف نہاری = 40 - 20 - 27 + 12 = 5، صرف بریانی = 65 - 20 - 35 + 12 = 22، صرف قورمہ = 50 - 35 - 27 + 12 = 0۔ کل صرف ایک پسند کرنے والے = 5 + 22 + 0 = 27۔ (d) وین خاکے میں تین متداخل دائرے بنائیں اور ہر حصے کی تعداد لکھیں۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(a) 85 (b) 45 (c) 27 (d) وین خاکہ",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 55,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.3-q1",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.3",
+    "question_no": "Q1",
+    "question_text": "For A = {1, 2, 3, 4}, find the following relations in A. State the domain and range of each relation. (i) {(x, y) | y = x} (ii) {(x, y) | y + x = 5} (iii) {(x, y) | x + y < 5} (iv) {(x, y) | x + y > 5}",
+    "solution_steps": [
+      {
+        "ur": "A کے عناصر کے تمام ممکنہ جوڑے (x, y) چیک کریں جو دی گئی شرط پوری کرتے ہوں۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) y = x: {(1, 1), (2, 2), (3, 3), (4, 4)}، ڈومین = {1, 2, 3, 4}، رینج = {1, 2, 3, 4}۔ (ii) y + x = 5: {(1, 4), (2, 3), (3, 2), (4, 1)}، ڈومین = {1, 2, 3, 4}، رینج = {1, 2, 3, 4}۔",
+        "math": ""
+      },
+      {
+        "ur": "(iii) x + y < 5: {(1, 1), (1, 2), (1, 3), (2, 1), (2, 2), (3, 1)}، ڈومین = {1, 2, 3}، رینج = {1, 2, 3}۔ (iv) x + y > 5: {(2, 4), (3, 3), (3, 4), (4, 2), (4, 3), (4, 4)}، ڈومین = {2, 3, 4}، رینج = {2, 3, 4}۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) {(1,1),(2,2),(3,3),(4,4)}، ڈومین {1,2,3,4}، رینج {1,2,3,4} (ii) {(1,4),(2,3),(3,2),(4,1)}، ڈومین {1,2,3,4}، رینج {1,2,3,4} (iii) {(1,1),(1,2),(1,3),(2,1),(2,2),(3,1)}، ڈومین {1,2,3}، رینج {1,2,3} (iv) {(2,4),(3,3),(3,4),(4,2),(4,3),(4,4)}، ڈومین {2,3,4}، رینج {2,3,4}",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 61,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.3-q2",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.3",
+    "question_no": "Q2",
+    "question_text": "Which of the following diagrams represent functions and of which type? Fig (1): 1 maps to a and b, 2 maps to c, 3 maps to d. Fig (2): a maps to 1, b maps to 3, c maps to 5. Fig (3): 1 maps to a, 2 maps to b, 3 maps to c. Fig (4): l maps to x, m maps to x, n maps to z.",
+    "solution_steps": [
+      {
+        "ur": "فنکشن وہ تعلق ہے جس میں ڈومین کا ہر عنصر صرف ایک ہی عنصر سے جڑا ہو۔",
+        "math": ""
+      },
+      {
+        "ur": "شکل (1) میں 1 دو عناصر a اور b سے جڑا ہے، اس لیے یہ فنکشن نہیں ہے۔ شکل (2) میں ہر عنصر ایک ہی جگہ جاتا ہے اور رینج کے تمام عناصر استعمال ہوتے ہیں — یہ یک رخی (bijective) فنکشن ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "شکل (3) میں بھی ہر عنصر ایک ہی جگہ جاتا ہے اور تمام عناصر استعمال ہوتے ہیں — یک رخی (bijective) فنکشن ہے۔ شکل (4) میں l اور m دونوں x سے جڑے ہیں اور y استعمال نہیں ہوا — یہ انٹو (into) فنکشن ہے۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "شکل (1) فنکشن نہیں ہے؛ شکل (2) فنکشن ہے، یک رخی (bijective)؛ شکل (3) فنکشن ہے، یک رخی (bijective)؛ شکل (4) فنکشن ہے، انٹو (into)",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 61,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.3-q3",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.3",
+    "question_no": "Q3",
+    "question_text": "If g(x) = 3x + 2 and h(x) = x² + 1, then find: (i) g(0) (ii) g(-3) (iii) g(2/3) (iv) h(1) (v) h(-4) (vi) h(-1/2)",
+    "solution_steps": [
+      {
+        "ur": "دی گئی قیمت کو x کی جگہ رکھ کر حساب کریں۔",
+        "math": ""
+      },
+      {
+        "ur": "(i) g(0) = 3(0) + 2 = 2۔ (ii) g(-3) = 3(-3) + 2 = -7۔ (iii) g(2/3) = 3(2/3) + 2 = 4۔",
+        "math": ""
+      },
+      {
+        "ur": "(iv) h(1) = 1² + 1 = 2۔ (v) h(-4) = (-4)² + 1 = 17۔ (vi) h(-1/2) = (-1/2)² + 1 = 5/4۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) 2 (ii) -7 (iii) 4 (iv) 2 (v) 17 (vi) 5/4",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 61,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.3-q4",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.3",
+    "question_no": "Q4",
+    "question_text": "Given that f(x) = ax + b + 1, where a and b are constant numbers. If f(3) = 8 and f(6) = 14, then find the values of a and b.",
+    "solution_steps": [
+      {
+        "ur": "f(3) = 8 سے 3a + b + 1 = 8 یعنی 3a + b = 7۔ f(6) = 14 سے 6a + b + 1 = 14 یعنی 6a + b = 13۔",
+        "math": ""
+      },
+      {
+        "ur": "دوسری مساوات میں سے پہلی گھٹانے سے 3a = 6، اس لیے a = 2۔ پھر 3(2) + b = 7 سے b = 1۔",
+        "math": "3a = 6, a = 2, b = 1"
+      }
+    ],
+    "final_answer": "a = 2، b = 1",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 61,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.3-q5",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.3",
+    "question_no": "Q5",
+    "question_text": "Given that g(x) = ax + b + 5, where a and b are constant numbers. If g(-1) = 0 and g(2) = 10, find the values of a and b.",
+    "solution_steps": [
+      {
+        "ur": "g(-1) = 0 سے -a + b + 5 = 0 یعنی -a + b = -5۔ g(2) = 10 سے 2a + b + 5 = 10 یعنی 2a + b = 5۔",
+        "math": ""
+      },
+      {
+        "ur": "دوسری میں سے پہلی گھٹانے سے 3a = 10، اس لیے a = 10/3۔ پھر -10/3 + b = -5 سے b = -5/3۔",
+        "math": "3a = 10, a = 10/3, b = -5/3"
+      }
+    ],
+    "final_answer": "a = 10/3، b = -5/3",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 61,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.3-q6",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.3",
+    "question_no": "Q6",
+    "question_text": "Consider the function defined by f(x) = 5x + 2. If f(x) = 32, find the x value.",
+    "solution_steps": [
+      {
+        "ur": "5x + 2 = 32 رکھیں۔",
+        "math": ""
+      },
+      {
+        "ur": "5x = 30، اس لیے x = 6۔ جانچ: f(6) = 5(6) + 2 = 32۔",
+        "math": "5x = 30, x = 6"
+      }
+    ],
+    "final_answer": "x = 6",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 61,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-ex3.3-q7",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Exercise 3.3",
+    "question_no": "Q7",
+    "question_text": "Consider the function f(x) = cx² + d, where c and d are constant numbers. If f(1) = 6 and f(-2) = 10, then find the values of c and d.",
+    "solution_steps": [
+      {
+        "ur": "f(1) = 6 سے c + d = 6۔ f(-2) = 10 سے 4c + d = 10۔",
+        "math": ""
+      },
+      {
+        "ur": "دوسری میں سے پہلی گھٹانے سے 3c = 4، اس لیے c = 4/3۔ پھر d = 6 - 4/3 = 14/3۔",
+        "math": "3c = 4, c = 4/3, d = 14/3"
+      }
+    ],
+    "final_answer": "c = 4/3، d = 14/3",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 61,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q1",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q1",
+    "question_text": "Four options are given against each statement. Encircle the correct option. (i) The set builder form of the set {1, 1/3, 1/5, 1/7, ...} is: (a) {x | x = 1/n, n ∈ W} (b) {x | x = 1/(2n+1), n ∈ W} (c) {x | x = 1/(n+1), n ∈ W} (d) {x | x = 2n+1, n ∈ W} (ii) If A = { }, then P(A) is: (a) { } (b) {1} (c) {{ }} (d) ∅ (iii) If U = {1, 2, 3, 4, 5}, A = {1, 2, 3} and B = {3, 4, 5}, then U - (A ∩ B) is: (a) {1, 2, 4, 5} (b) {2, 3} (c) {1, 3, 4, 5} (d) {1, 2, 3} (iv) If A and B are overlapping sets, then n(A - B) is equal to (a) n(A) (b) n(B) (c) A ∩ B (d) n(A) - n(A ∩ B) (v) If A ⊆ B and B - A ≠ ∅, then n(B - A) is equal to (a) 0 (b) n(B) (c) n(A) (d) n(B) - n(A) (vi) If n(A ∪ B) = 50, n(A) = 30 and n(B) = 35, then n(A ∩ B) = : (a) 23 (b) 15 (c) 9 (d) 40 (vii) If A = {1, 2, 3, 4} and B = {x, y, z}, then cartesian product of A and B contains exactly ____ elements. (a) 13 (b) 12 (c) 10 (d) 6 (viii) If f(x) = x² - 3x + 2, then the value of f(a + 1) is equal to: (a) a + 1 (b) a² + 1 (c) a² + 2a + 1 (d) a² - a (ix) Given that f(x) = 3x + 1, if f(x) = 28, then the value of x is: (a) 9 (b) 27 (c) 3 (d) 18 (x) Let A = {1, 2, 3} and B = {a, b} two non-empty sets and f : A → B be a function defined as f = {(1, a), (2, b), (3, b)}, then which of the following statement is true? (a) f is injective (b) f is surjective (c) f is bijective (d) f is into only",
+    "solution_steps": [
+      {
+        "ur": "(i) 1, 1/3, 1/5, ... کی عام شکل 1/(2n+1) ہے۔ (ii) P({}) = {{}}۔ (iii) A ∩ B = {3}، اس لیے U - {3} = {1, 2, 4, 5}۔ (iv) n(A - B) = n(A) - n(A ∩ B)۔ (v) A ⊆ B ہو تو n(B - A) = n(B) - n(A)۔",
+        "math": ""
+      },
+      {
+        "ur": "(vi) n(A ∩ B) = 30 + 35 - 50 = 15۔ (vii) 4 × 3 = 12 عناصر۔ (viii) f(a+1) = (a+1)² - 3(a+1) + 2 = a² - a۔ (ix) 3x + 1 = 28 سے x = 9۔ (x) a اور b دونوں استعمال ہوئے ہیں مگر 2 اور 3 دونوں b سے جڑے ہیں، اس لیے f سرجیکٹو ہے۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) b (ii) c (iii) a (iv) d (v) d (vi) b (vii) b (viii) d (ix) a (x) b",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 62,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q2",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q2",
+    "question_text": "Write each of the following sets in tabular forms: (i) {x | x = 2n, n ∈ N} (ii) {x | x = 2m+1, m ∈ N} (iii) {x | x = 11n, n ∈ W ∧ n < 11} (iv) {x | x ∈ E ∧ 4 < x < 6} (v) {x | x ∈ O ∧ 5 < x < 7} (vi) {x | x ∈ Q ∧ x² = 2} (vii) {x | x ∈ Q ∧ x = -x} (viii) {x | x ∈ R ∧ x ∉ Q'}",
+    "solution_steps": [
+      {
+        "ur": "(i) {2, 4, 6, 8, 10, ...}۔ (ii) {3, 5, 7, 9, 11, ...}۔ (iii) n = 0 سے 10 تک 11n: {0, 11, 22, 33, 44, 55, 66, 77, 88, 99, 110}۔",
+        "math": ""
+      },
+      {
+        "ur": "(iv) 4 اور 6 کے درمیان کوئی جفت عدد نہیں: ∅۔ (v) 5 اور 7 کے درمیان کوئی طاق عدد نہیں: ∅۔ (vi) x² = 2 کا ناطق حل نہیں: ∅۔ (vii) x = -x سے x = 0: {0}۔ (viii) Q' غیر ناطق اعداد ہیں، ان سے باہر حقیقی اعداد ناطق ہیں: Q۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) {2, 4, 6, 8, 10, ...} (ii) {3, 5, 7, 9, 11, ...} (iii) {0, 11, 22, 33, 44, 55, 66, 77, 88, 99, 110} (iv) ∅ (v) ∅ (vi) ∅ (vii) {0} (viii) Q",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 62,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q3",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q3",
+    "question_text": "Let U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}, A = {2, 4, 6, 8, 10}, B = {1, 2, 3, 4, 5} and C = {1, 3, 5, 7, 9}. List the members of each of the following sets: (i) A' (ii) B' (iii) A ∪ B (iv) A - B (v) A ∩ C (vi) A' ∪ C' (vii) A' ∪ C (viii) U'",
+    "solution_steps": [
+      {
+        "ur": "A' = U - A = {1, 3, 5, 7, 9}، B' = U - B = {6, 7, 8, 9, 10}، C' = {2, 4, 6, 8, 10}۔",
+        "math": ""
+      },
+      {
+        "ur": "(iii) A ∪ B = {1, 2, 3, 4, 5, 6, 8, 10}۔ (iv) A - B = {6, 8, 10}۔ (v) A ∩ C = ∅۔ (vi) A' ∪ C' = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10} = U۔ (vii) A' ∪ C = {1, 3, 5, 7, 9}۔ (viii) U' = ∅۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) {1, 3, 5, 7, 9} (ii) {6, 7, 8, 9, 10} (iii) {1, 2, 3, 4, 5, 6, 8, 10} (iv) {6, 8, 10} (v) ∅ (vi) {1, 2, 3, 4, 5, 6, 7, 8, 9, 10} (vii) {1, 3, 5, 7, 9} (viii) ∅",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 63,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q4",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q4",
+    "question_text": "Using the Venn diagrams, if necessary, find the single sets equal to the following: (i) A' (ii) A ∩ U (iii) A ∪ U (iv) A ∪ ∅ (v) ∅ ∩ ∅",
+    "solution_steps": [
+      {
+        "ur": "وین خاکے سے: (i) A' وہ حصہ ہے جو A سے باہر ہے۔ (ii) A ∩ U = A کیونکہ A ⊆ U۔ (iii) A ∪ U = U۔ (iv) A ∪ ∅ = A۔ (v) ∅ ∩ ∅ = ∅۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) A' (ii) A (iii) U (iv) A (v) ∅",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 63,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q5",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q5",
+    "question_text": "Use Venn diagrams to verify the following: (i) A - B = A ∩ B' (ii) (A - B)' ∩ B = B",
+    "solution_steps": [
+      {
+        "ur": "(i) A - B وہ عناصر ہیں جو A میں ہیں مگر B میں نہیں — یہ بالکل A ∩ B' ہے۔ وین خاکے میں دونوں کا سایہ دار حصہ ایک جیسا ہے۔",
+        "math": ""
+      },
+      {
+        "ur": "(ii) (A - B)' میں B کے تمام عناصر شامل ہیں اور B سے باہر کوئی عنصر نہیں، اس لیے (A - B)' ∩ B = B۔ وین خاکے سے دونوں طرف ایک جیسا حصہ بنتا ہے۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) A - B = A ∩ B' درست (ii) (A - B)' ∩ B = B درست",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 63,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q6",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q6",
+    "question_text": "Verify the properties for the sets A, B and C given below: (i) Associativity of Union (ii) Associativity of intersection. (iii) Distributivity of Union over intersection. (iv) Distributivity of intersection over union. (a) A = {1, 2, 3, 4}, B = {3, 4, 5, 6, 7, 8}, C = {5, 6, 7, 9, 10} (b) A = ∅, B = {0}, C = {0, 1, 2} (c) A = N, B = Z, C = Q",
+    "solution_steps": [
+      {
+        "ur": "(a) کے لیے: (A∪B)∪C = {1, ..., 10} = A∪(B∪C)۔ (A∩B)∩C = {5, 6} = A∩(B∩C)۔ A∪(B∩C) = {1, 2, 3, 4, 5, 6, 7} = (A∪B)∩(A∪C)۔ A∩(B∪C) = {3, 4} = (A∩B)∪(A∩C)۔",
+        "math": ""
+      },
+      {
+        "ur": "(b) کے لیے: A = ∅ ہونے سے (A∪B)∪C = {0, 1, 2} = A∪(B∪C)؛ (A∩B)∩C = ∅ = A∩(B∩C)؛ توزیعی قوانین بھی اسی طرح درست ہیں۔",
+        "math": ""
+      },
+      {
+        "ur": "(c) کے لیے: N ⊆ Z ⊆ Q ہونے سے ہر طرف اتحاد Q اور تقاطع N بنتا ہے، اس لیے چاروں خاصیتیں درست ہیں۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "چاروں خاصیتیں (a)، (b) اور (c) تینوں صورتوں میں درست ثابت ہوئیں",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 63,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q7",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q7",
+    "question_text": "Verify De Morgan's Laws for the following sets: U = {1, 2, 3, ..., 20}, A = {2, 4, 6, ..., 20} and B = {1, 3, 5, ..., 19}.",
+    "solution_steps": [
+      {
+        "ur": "A جفت اعداد ہیں اور B طاق اعداد ہیں۔ A' = B اور B' = A۔",
+        "math": ""
+      },
+      {
+        "ur": "(A ∪ B)' = U' = ∅ اور A' ∩ B' = B ∩ A = ∅۔ (A ∩ B)' = ∅' = U اور A' ∪ B' = B ∪ A = U۔ دونوں قوانین درست ہیں۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "ڈی مورگن کے دونوں قوانین درست: (A ∪ B)' = A' ∩ B' = ∅ اور (A ∩ B)' = A' ∪ B' = U",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 63,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q8",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q8",
+    "question_text": "Consider the set P = {x | x = 5m, m ∈ N} and Q = {x | x = 2m, m ∈ N}. Find P ∩ Q",
+    "solution_steps": [
+      {
+        "ur": "P = {5, 10, 15, 20, ...} (5 کے اضعاف) اور Q = {2, 4, 6, 8, ...} (2 کے اضعاف)۔",
+        "math": ""
+      },
+      {
+        "ur": "مشترک عناصر وہ ہیں جو 5 اور 2 دونوں کے اضعاف ہوں، یعنی 10 کے اضعاف: P ∩ Q = {10, 20, 30, 40, 50, ...}۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "P ∩ Q = {10, 20, 30, 40, 50, ...}",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 63,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q9",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q9",
+    "question_text": "From suitable properties of union and intersection, deduce the following results: (i) A ∩ (A ∪ B) = A ∪ (A ∩ B) (ii) A ∪ (A ∩ B) = A ∩ (A ∪ B)",
+    "solution_steps": [
+      {
+        "ur": "یہ جذب (absorption) کے قوانین ہیں۔ بائیں طرف: A ∩ (A ∪ B) = A کیونکہ A ⊆ (A ∪ B)۔ دائیں طرف: A ∪ (A ∩ B) = A کیونکہ (A ∩ B) ⊆ A۔",
+        "math": ""
+      },
+      {
+        "ur": "اسی طرح (ii) میں A ∪ (A ∩ B) = A اور A ∩ (A ∪ B) = A، اس لیے دونوں طرف برابر ہیں۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) دونوں طرف A کے برابر ہیں (ii) دونوں طرف A کے برابر ہیں",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 63,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q10",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q10",
+    "question_text": "If g(x) = 7x - 2 and s(x) = 8x² - 3 find: (i) g(0) (ii) g(-1) (iii) g(-5/3) (iv) s(1) (v) s(-9) (vi) s(7/2)",
+    "solution_steps": [
+      {
+        "ur": "(i) g(0) = 7(0) - 2 = -2۔ (ii) g(-1) = 7(-1) - 2 = -9۔ (iii) g(-5/3) = 7(-5/3) - 2 = -35/3 - 6/3 = -41/3۔",
+        "math": ""
+      },
+      {
+        "ur": "(iv) s(1) = 8(1) - 3 = 5۔ (v) s(-9) = 8(81) - 3 = 645۔ (vi) s(7/2) = 8(49/4) - 3 = 98 - 3 = 95۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(i) -2 (ii) -9 (iii) -41/3 (iv) 5 (v) 645 (vi) 95",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 63,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q11",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q11",
+    "question_text": "Given that f(x) = ax + b, where a and b are constant numbers. If f(-2) = 3 and f(4) = 10, then find the values of a and b.",
+    "solution_steps": [
+      {
+        "ur": "f(-2) = 3 سے -2a + b = 3۔ f(4) = 10 سے 4a + b = 10۔",
+        "math": ""
+      },
+      {
+        "ur": "دوسری میں سے پہلی گھٹانے سے 6a = 7، اس لیے a = 7/6۔ پھر b = 3 + 2(7/6) = 3 + 7/3 = 16/3۔",
+        "math": "6a = 7, a = 7/6, b = 16/3"
+      }
+    ],
+    "final_answer": "a = 7/6، b = 16/3",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 63,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q12",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q12",
+    "question_text": "Consider the function defined by k(x) = 7x - 5. If k(x) = 100, find the value of x.",
+    "solution_steps": [
+      {
+        "ur": "7x - 5 = 100 رکھیں۔",
+        "math": ""
+      },
+      {
+        "ur": "7x = 105، اس لیے x = 15۔ جانچ: k(15) = 7(15) - 5 = 100۔",
+        "math": "7x = 105, x = 15"
+      }
+    ],
+    "final_answer": "x = 15",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 63,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q13",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q13",
+    "question_text": "Consider the function g(x) = mx² + n, where m and n are constant numbers. If g(4) = 20 and g(0) = 5, find the values of m and n.",
+    "solution_steps": [
+      {
+        "ur": "g(0) = 5 سے n = 5۔ g(4) = 20 سے 16m + n = 20۔",
+        "math": ""
+      },
+      {
+        "ur": "16m + 5 = 20 یعنی 16m = 15، اس لیے m = 15/16۔",
+        "math": "16m = 15, m = 15/16, n = 5"
+      }
+    ],
+    "final_answer": "m = 15/16، n = 5",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 64,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q14",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q14",
+    "question_text": "A shopping mall has 100 products from various categories labeled 1 to 100, representing the universal set U. The products are categorized as follows: Set A: Electronics, consisting of 30 products labeled from 1 to 30. Set B: Clothing comprises 25 products labeled from 31 to 55. Set C: Beauty Products, comprising 25 products labeled from 76 to 100. Write each set in tabular form, and find the union of all three sets.",
+    "solution_steps": [
+      {
+        "ur": "A = {1, 2, 3, ..., 30}، B = {31, 32, 33, ..., 55}، C = {76, 77, 78, ..., 100}۔",
+        "math": ""
+      },
+      {
+        "ur": "تینوں سیٹ جداگانہ ہیں، اس لیے ان کا اتحاد صرف ان کے عناصر کو جمع کرنا ہے: A ∪ B ∪ C = {1, 2, 3, ..., 30, 31, 32, ..., 55, 76, 77, ..., 100}۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "A = {1, ..., 30}، B = {31, ..., 55}، C = {76, ..., 100}؛ A ∪ B ∪ C = {1, ..., 55, 76, ..., 100}",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 64,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q15",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q15",
+    "question_text": "Out of the 180 students who appeared in the annual examination, 120 passed the math test, 90 passed the science test, and 60 passed both the math and science tests. (a) How many passed either the math or science test? (b) How many did not pass either of the two tests? (c) How many passed the science test but not the math test? (d) How many failed the science test?",
+    "solution_steps": [
+      {
+        "ur": "(a) ریاضی یا سائنس میں سے کم از کم ایک پاس کرنے والے = 120 + 90 - 60 = 150۔ (b) دونوں میں فیل = 180 - 150 = 30۔",
+        "math": ""
+      },
+      {
+        "ur": "(c) صرف سائنس پاس کرنے والے = 90 - 60 = 30۔ (d) سائنس میں فیل = 180 - 90 = 90۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(a) 150 (b) 30 (c) 30 (d) 90",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 64,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  },
+  {
+    "id": "9-3-rev3-q16",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "exercise": "Review Exercise 3",
+    "question_no": "Q16",
+    "question_text": "In a software house of a city with 300 software developers, a survey was conducted to determine which programming languages are liked more. The survey revealed the following statistics: 150 developers like Python. 130 developers like Java. 120 developers like PHP. 70 developers like both Python and Java. 60 developers like both Python and PHP. 50 developers like both Java and PHP. 40 developers like all three languages: Python, Java and PHP. (a) How many developers use at least one of these languages? (b) How many developers use only one of these languages? (c) How many developers do not use any of these languages? (d) How many developers use only PHP?",
+    "solution_steps": [
+      {
+        "ur": "(a) کم از کم ایک زبان = 150 + 130 + 120 - 70 - 60 - 50 + 40 = 260۔ (b) صرف Python = 150 - 70 - 60 + 40 = 60، صرف Java = 130 - 70 - 50 + 40 = 50، صرف PHP = 120 - 60 - 50 + 40 = 50، کل صرف ایک = 60 + 50 + 50 = 160۔",
+        "math": ""
+      },
+      {
+        "ur": "(c) کوئی زبان استعمال نہ کرنے والے = 300 - 260 = 40۔ (d) صرف PHP = 50۔",
+        "math": ""
+      }
+    ],
+    "final_answer": "(a) 260 (b) 160 (c) 40 (d) 50",
+    "verified": true,
+    "citation": {
+      "book": "Mathematics 9 (PECTAA, 2026-27 session)",
+      "page": 64,
+      "source_url": "https://drive.google.com/file/d/1qJF9YsdVpOKk-HzRUwftZZzINLmVkJv3/view?usp=drive_link"
+    }
+  }
+]

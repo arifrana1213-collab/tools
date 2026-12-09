@@ -1,0 +1,933 @@
+[
+  {
+    "class": 9,
+    "unit_no": 1,
+    "exercise_label": "Exercise 1.3 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 1,
+    "exercise_label": "Review Exercise 1: Q3, Q8–Q10",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 2,
+    "exercise_label": "Exercise 2.4 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 2,
+    "exercise_label": "Review Exercise 2: Q1 (iv, ix, x), Q6 (ii, iii), Q7–Q10",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 3,
+    "exercise_label": "Exercise 3.2: Q9, Q11–Q13",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 3,
+    "exercise_label": "Exercise 3.3 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 3,
+    "exercise_label": "Review Exercise 3: Q1 (vii–x), Q10–Q16",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 4,
+    "exercise_label": "Exercise 4.4 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 4,
+    "exercise_label": "Review Exercise 4: Q1 (vi), Q4 and Q5",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 5,
+    "exercise_label": "Exercise 5.2 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 5,
+    "exercise_label": "Review Exercise 5: Q1 (vii, ix, x), Q3–Q5",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.3: Q10–Q12",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.4: Q2 (vii, viii), Q3 (iii)",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.5: Q5, Q6 and Q9",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.6 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 6,
+    "exercise_label": "Review Exercise 6: Q1 (iii), Q3 (iii–vi), Q5 and Q6",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 7,
+    "exercise_label": "Exercise 7.1: Q6, Q9 and Q10",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 7,
+    "exercise_label": "Exercise 7.2: Q2 (iii, iv), Q12 and Q13",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 7,
+    "exercise_label": "Exercise 7.3 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 7,
+    "exercise_label": "Review Exercise 7: Q4–Q10",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 8,
+    "exercise_label": "—",
+    "alp_status": "excluded",
+    "note_ur": "یہ پورا یونٹ امتحان 2027 کے لیے خارج ہے، اس لیے اس کی مشقیں بھی شامل نہیں ہیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 9,
+    "exercise_label": "Exercise 9.1: Q8 and Q9",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 9,
+    "exercise_label": "Exercise 9.2: Q5 and Q8",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 9,
+    "exercise_label": "Exercise 9.4 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 9,
+    "exercise_label": "Review Exercise 9: Q1 (iv, vi–x), Q2, Q4, Q7–Q9",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 10,
+    "exercise_label": "Exercise 10.2 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 10,
+    "exercise_label": "Review Exercise 10: Q3, Q5–Q7",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 11,
+    "exercise_label": "Exercise 11.2 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 11,
+    "exercise_label": "Review Exercise 11: Q1 (x), Q2–Q8",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 12,
+    "exercise_label": "Exercise 12.1: Q8",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 12,
+    "exercise_label": "Exercise 12.2: Q11 (ii), Q13–Q20",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 12,
+    "exercise_label": "Review Exercise 12: Q7 and Q12",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 13,
+    "exercise_label": "Exercise 13.2: Q5–Q8",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 9,
+    "unit_no": 13,
+    "exercise_label": "Review Exercise 13: Q1 (v), Q2 (ii), Q3–Q7",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 1,
+    "exercise_label": "Exercise 1.3: Q2–4",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 1,
+    "exercise_label": "Exercise 1.4: Q2 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 1,
+    "exercise_label": "Review Exercise 1: Q5,8",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 2,
+    "exercise_label": "Exercise 2.1: Q5",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 2,
+    "exercise_label": "Exercise 2.2: Q3",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 2,
+    "exercise_label": "Exercise 2.3: Q4,8,9",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 2,
+    "exercise_label": "Exercise 2.5 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 2,
+    "exercise_label": "Exercise 2.7 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 3,
+    "exercise_label": "Exercise 3.4: Q2(ii,iii,v)",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 3,
+    "exercise_label": "Exercise 3.5: Q8",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 3,
+    "exercise_label": "Exercise 3.6: Q3–9",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 3,
+    "exercise_label": "Review Exercise 3: Q3(iii,iv,v,viii), Q6–8",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 4,
+    "exercise_label": "Exercise 4.3 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 4,
+    "exercise_label": "Review Exercise 4: Q9–11",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 5,
+    "exercise_label": "Exercise 5.4: Q1(iv–xii)",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 5,
+    "exercise_label": "Exercise 5.5 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 5,
+    "exercise_label": "Review Exercise 5: Q1(vii,viii), Q4(iii–vii), Q5–7",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.3 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 6,
+    "exercise_label": "Review Exercise 6: Q1(vii), Q6–10",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 7,
+    "exercise_label": "Exercise 7.3: Q1–5",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 7,
+    "exercise_label": "Exercise 7.4 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 7,
+    "exercise_label": "Review Exercise 7: Q1(ix,x), Q4–7",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 8,
+    "exercise_label": "Exercise 8.2 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 8,
+    "exercise_label": "Review Exercise 8: Q4–8",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 9,
+    "exercise_label": "Exercise 9.1: Q4,5,9,10",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 9,
+    "exercise_label": "Exercise 9.2: Q4–7",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 9,
+    "exercise_label": "Review Exercise 9: Q4–7",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 10,
+    "exercise_label": "Exercise 10.1: Q4,7",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 10,
+    "exercise_label": "Exercise 10.2: Q1–4",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 10,
+    "exercise_label": "Review Exercise 10: Q5,6",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 11,
+    "exercise_label": "Exercise 11.1: Q1,2,3,5,8,9",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 11,
+    "exercise_label": "Exercise 11.2: Q6,7,10,13(ii,iii)",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 11,
+    "exercise_label": "Review Exercise 11: Q2,4,6,9",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 12,
+    "exercise_label": "Exercise 12.2: Q1,2,7,9,13,14",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 12,
+    "exercise_label": "Exercise 12.3 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 10,
+    "unit_no": 12,
+    "exercise_label": "Review Exercise 12: Q3–6",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 1,
+    "exercise_label": "Exercise 1.5: Q2–22",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 2,
+    "exercise_label": "Exercise 2.2: Q4–5",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 3,
+    "exercise_label": "Exercise 3.2: Q2–7",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 4,
+    "exercise_label": "Exercise 4.3: Q1,2,5–11",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 5,
+    "exercise_label": "—",
+    "alp_status": "included",
+    "note_ur": "یہ یونٹ مکمل طور پر برقرار ہے اور ڈیٹا سیٹ میں اس کی مشق کا کوئی حوالہ موجود نہیں ہے۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.11 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.2: Q20–23",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.3: Q6",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.4: Q17–19",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.5: Q7–10,14",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.6: Q7–8",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.7: Q6",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.8 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.9: Q13–18",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 7,
+    "exercise_label": "Exercise 7.2: Q6,9,11",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 7,
+    "exercise_label": "Exercise 7.3: Q9–11",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 7,
+    "exercise_label": "Exercise 7.4: Q4–6,17,18",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 8,
+    "exercise_label": "—",
+    "alp_status": "excluded",
+    "note_ur": "یہ پورا یونٹ امتحان 2027 کے لیے خارج ہے، اس لیے اس کی مشقیں بھی شامل نہیں ہیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 9,
+    "exercise_label": "—",
+    "alp_status": "included",
+    "note_ur": "یہ یونٹ مکمل طور پر برقرار ہے اور ڈیٹا سیٹ میں اس کی مشق کا کوئی حوالہ موجود نہیں ہے۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 10,
+    "exercise_label": "Exercise 10.3: Q2(viii,ix,x,xii), Q5",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 10,
+    "exercise_label": "Exercise 10.4: Q6–10",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 11,
+    "exercise_label": "Exercise 11.2 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 12,
+    "exercise_label": "Exercise 12.3 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 13,
+    "exercise_label": "Exercise 13.3 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 14,
+    "exercise_label": "Exercise 14.1: Q9–10",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 14,
+    "exercise_label": "Exercise 14.2: Q7,8,12",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 11,
+    "unit_no": 14,
+    "exercise_label": "Exercise 14.4 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 1,
+    "exercise_label": "Exercise 1.1: Q1(v), Q2",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 1,
+    "exercise_label": "Exercise 1.2: Q1–4,6",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 1,
+    "exercise_label": "Exercise 1.3: Q1,3,5,7–9",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 1,
+    "exercise_label": "Exercise 1.4: Q1(iii,v), Q2(v,vi)",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 1,
+    "exercise_label": "Exercise 1.5: Q4,7,8,11,12",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 2,
+    "exercise_label": "Exercise 2.3: Q2,6",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 2,
+    "exercise_label": "Exercise 2.4: Q1(iv), Q2(iv,v), Q3,5",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 2,
+    "exercise_label": "Exercise 2.5: Q2(b), Q3(ii), Q4(i)",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 2,
+    "exercise_label": "Exercise 2.6: Q2(ii), Q3(i,iii), Q5",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 2,
+    "exercise_label": "Exercise 2.7: Q1,4,5,7",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 3,
+    "exercise_label": "Exercise 3.1: Q3(viii,ix,x,xii)",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 3,
+    "exercise_label": "Exercise 3.2: Q1(iii,v,viii), Q2(v,ix,xi,xiii,xiv)",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 3,
+    "exercise_label": "Exercise 3.3: Q11,15,16,20,23",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 3,
+    "exercise_label": "Exercise 3.4: Q4–6,9,12–15",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 3,
+    "exercise_label": "Exercise 3.5 selected questions",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 3,
+    "exercise_label": "Exercise 3.6: Q2,3(iii,iv),11–15",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 3,
+    "exercise_label": "Exercise 3.7: Q1,2,7,10–12",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 4,
+    "exercise_label": "Exercise 4.1: Q1(v), Q2–6 from 4.2.4 Flow of Electricity in Series Circuits",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 4,
+    "exercise_label": "Exercise 4.3: Q5–10",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 5,
+    "exercise_label": "Exercise 5.1: Q4,5,7(vi),8,11",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 5,
+    "exercise_label": "Exercise 5.2: Q6,7,9",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 5,
+    "exercise_label": "Exercise 5.3: Q11,12",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.1: Q4,8,10,12",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.2: Q5,6",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.3: Q5–7",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.4: Q5–7,11–13",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.5: Q3,6,9,11,12,14,18–20",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 6,
+    "exercise_label": "Exercise 6.6: Q6–11",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 7,
+    "exercise_label": "Exercise 7: Q1–5",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 8,
+    "exercise_label": "Exercise 8.2: Q1(i,iii), Q2(ii,iii), Q3(iv,v)",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 8,
+    "exercise_label": "Exercise 8.3: Q1,2,7,8",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 8,
+    "exercise_label": "Exercise 8.4 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 9,
+    "exercise_label": "Exercise 9.2: Q11–13,17,18,20,21",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 10,
+    "exercise_label": "Exercise 10.1: Q14,19–24",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 10,
+    "exercise_label": "Exercise 10.2: Q1–5",
+    "alp_status": "partially-excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  },
+  {
+    "class": 12,
+    "unit_no": 11,
+    "exercise_label": "Exercise 11.3 — complete",
+    "alp_status": "excluded",
+    "note_ur": "اس مشق کے اصل سوالات اس ٹول میں شامل نہیں — براہ کرم اپنی کتاب دیکھیں۔"
+  }
+]

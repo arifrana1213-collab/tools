@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "F9-01",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "topic": "مربع کا فارمولا",
+    "title_ur": "دو اعداد کے مجموعے کا مربع",
+    "formula": "(a + b)² = a² + 2ab + b²",
+    "symbols": [
+      {
+        "symbol": "a, b",
+        "meaning_ur": "حقیقی اعداد"
+      }
+    ],
+    "explanation_ur": "دو اعداد کے مجموعے کا مربع پہلے عدد کے مربع، دونوں کے حاصل ضرب کے دوگنے اور دوسرے عدد کے مربع کے برابر ہوتا ہے۔",
+    "example": {
+      "question": "(x + 3)² کو پھیلائیں۔",
+      "answer": "x² + 6x + 9"
+    }
+  },
+  {
+    "id": "F9-02",
+    "class": 9,
+    "unit_no": 1,
+    "unit_name": "Real Numbers",
+    "topic": "مربعوں کا فرق",
+    "title_ur": "دو مربعوں کا فرق",
+    "formula": "a² − b² = (a + b)(a − b)",
+    "symbols": [
+      {
+        "symbol": "a, b",
+        "meaning_ur": "حقیقی اعداد"
+      }
+    ],
+    "explanation_ur": "دو مربعوں کا فرق ان کے مجموعے اور فرق کے حاصل ضرب کے برابر ہوتا ہے۔ یہ تجزیہ (factorization) میں بہت استعمال ہوتا ہے۔",
+    "example": {
+      "question": "x² − 25 کی تجزیہ کریں۔",
+      "answer": "(x + 5)(x − 5)"
+    }
+  },
+  {
+    "id": "F9-03",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "topic": "لوگارتھم کا حاصل ضرب کا قانون",
+    "title_ur": "لوگارتھم — حاصل ضرب کا قانون",
+    "formula": "log(mn) = log m + log n",
+    "symbols": [
+      {
+        "symbol": "m, n",
+        "meaning_ur": "مثبت اعداد"
+      },
+      {
+        "symbol": "log",
+        "meaning_ur": "لوگارتھم (اساس 10 یا کوئی بھی اساس)"
+      }
+    ],
+    "explanation_ur": "دو اعداد کے حاصل ضرب کا لوگارتھم ان کے لوگارتھموں کے مجموعے کے برابر ہوتا ہے۔",
+    "example": {
+      "question": "log 2 + log 5 کی قیمت بتائیں۔",
+      "answer": "log 10 = 1"
+    }
+  },
+  {
+    "id": "F9-04",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "topic": "لوگارتھم کا تقسیم کا قانون",
+    "title_ur": "لوگارتھم — تقسیم کا قانون",
+    "formula": "log(m / n) = log m − log n",
+    "symbols": [
+      {
+        "symbol": "m, n",
+        "meaning_ur": "مثبت اعداد"
+      }
+    ],
+    "explanation_ur": "دو اعداد کی تقسیم کا لوگارتھم ان کے لوگارتھموں کے فرق کے برابر ہوتا ہے۔",
+    "example": {
+      "question": "log 100 − log 10 کی قیمت بتائیں۔",
+      "answer": "log 10 = 1"
+    }
+  },
+  {
+    "id": "F9-05",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "topic": "لوگارتھم کا قوت کا قانون",
+    "title_ur": "لوگارتھم — قوت کا قانون",
+    "formula": "log(mⁿ) = n log m",
+    "symbols": [
+      {
+        "symbol": "m",
+        "meaning_ur": "مثبت عدد"
+      },
+      {
+        "symbol": "n",
+        "meaning_ur": "قوت (exponent)"
+      }
+    ],
+    "explanation_ur": "کسی عدد کی قوت کا لوگارتھم، قوت کو اس عدد کے لوگارتھم سے ضرب دینے کے برابر ہوتا ہے۔",
+    "example": {
+      "question": "log(8) کو log 2 کی صورت میں لکھیں (8 = 2³)۔",
+      "answer": "3 log 2"
+    }
+  },
+  {
+    "id": "F9-06",
+    "class": 9,
+    "unit_no": 2,
+    "unit_name": "Logarithms",
+    "topic": "اساس کی تبدیلی",
+    "title_ur": "اساس بدلنے کا فارمولا",
+    "formula": "log_a(x) = log(x) / log(a)",
+    "symbols": [
+      {
+        "symbol": "a",
+        "meaning_ur": "نئی اساس، a > 0 اور a ≠ 1"
+      },
+      {
+        "symbol": "x",
+        "meaning_ur": "مثبت عدد"
+      }
+    ],
+    "explanation_ur": "کسی بھی اساس کا لوگارتھم عام لوگارتھم (اساس 10) کی تقسیم سے نکالا جا سکتا ہے۔",
+    "example": {
+      "question": "log₂(8) کی قیمت نکالیں۔",
+      "answer": "log 8 / log 2 = 3"
+    }
+  },
+  {
+    "id": "F9-07",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "topic": "ڈی مورگن کا قانون",
+    "title_ur": "ڈی مورگن کا قانون",
+    "formula": "(A ∪ B)′ = A′ ∩ B′",
+    "symbols": [
+      {
+        "symbol": "A, B",
+        "meaning_ur": "سیٹ"
+      },
+      {
+        "symbol": "′",
+        "meaning_ur": "تکملہ (complement)"
+      },
+      {
+        "symbol": "∪",
+        "meaning_ur": "اتحاد (union)"
+      },
+      {
+        "symbol": "∩",
+        "meaning_ur": "اشتراک (intersection)"
+      }
+    ],
+    "explanation_ur": "دو سیٹوں کے اتحاد کا تکملہ ان کے تکملوں کے اشتراک کے برابر ہوتا ہے۔",
+    "example": {
+      "question": "اگر U = {1, 2, 3, 4}، A = {1, 2}، B = {2, 3} ہو تو (A ∪ B)′ کیا ہے؟",
+      "answer": "{4}"
+    }
+  },
+  {
+    "id": "F9-08",
+    "class": 9,
+    "unit_no": 3,
+    "unit_name": "Sets and Functions",
+    "topic": "اتحاد کے ارکان کی تعداد",
+    "title_ur": "دو سیٹوں کے اتحاد کی تعداد",
+    "formula": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)",
+    "symbols": [
+      {
+        "symbol": "n(A)",
+        "meaning_ur": "سیٹ A کے ارکان کی تعداد"
+      },
+      {
+        "symbol": "A ∩ B",
+        "meaning_ur": "دونوں سیٹوں کے مشترک ارکان"
+      }
+    ],
+    "explanation_ur": "اتحاد کے ارکان گنتے وقت مشترک ارکان دو بار گنے جاتے ہیں، اس لیے انہیں ایک بار منفی کیا جاتا ہے۔",
+    "example": {
+      "question": "n(A) = 5، n(B) = 4، n(A ∩ B) = 2 ہو تو n(A ∪ B) کیا ہے؟",
+      "answer": "5 + 4 − 2 = 7"
+    }
+  },
+  {
+    "id": "F9-09",
+    "class": 9,
+    "unit_no": 4,
+    "unit_name": "Factorization and Algebraic Manipulation",
+    "topic": "مکعب کا فارمولا",
+    "title_ur": "مجموعے کا مکعب",
+    "formula": "(a + b)³ = a³ + 3a²b + 3ab² + b³",
+    "symbols": [
+      {
+        "symbol": "a, b",
+        "meaning_ur": "حقیقی اعداد"
+      }
+    ],
+    "explanation_ur": "دو اعداد کے مجموعے کا مکعب اس فارمولے سے پھیلایا جاتا ہے۔",
+    "example": {
+      "question": "(x + 1)³ کو پھیلائیں۔",
+      "answer": "x³ + 3x² + 3x + 1"
+    }
+  },
+  {
+    "id": "F9-10",
+    "class": 9,
+    "unit_no": 4,
+    "unit_name": "Factorization and Algebraic Manipulation",
+    "topic": "مکعبوں کا مجموعہ",
+    "title_ur": "دو مکعبوں کا مجموعہ",
+    "formula": "a³ + b³ = (a + b)(a² − ab + b²)",
+    "symbols": [
+      {
+        "symbol": "a, b",
+        "meaning_ur": "حقیقی اعداد"
+      }
+    ],
+    "explanation_ur": "دو مکعبوں کا مجموعہ ان کے مجموعے اور ایک خاص دو درجی جملے کے حاصل ضرب کے برابر ہوتا ہے۔",
+    "example": {
+      "question": "x³ + 8 کی تجزیہ کریں۔",
+      "answer": "(x + 2)(x² − 2x + 4)"
+    }
+  },
+  {
+    "id": "F9-11",
+    "class": 9,
+    "unit_no": 5,
+    "unit_name": "Linear Equations and Inequalities",
+    "topic": "خطی مساوات کا حل",
+    "title_ur": "ایک متغیر کی خطی مساوات",
+    "formula": "ax + b = 0 ⇒ x = −b / a (جب a ≠ 0)",
+    "symbols": [
+      {
+        "symbol": "a",
+        "meaning_ur": "x کا ضریب، a ≠ 0"
+      },
+      {
+        "symbol": "b",
+        "meaning_ur": "مستقل رقم"
+      },
+      {
+        "symbol": "x",
+        "meaning_ur": "نامعلوم متغیر"
+      }
+    ],
+    "explanation_ur": "خطی مساوات میں x کو ایک طرف الگ کر کے حل نکالا جاتا ہے۔",
+    "example": {
+      "question": "2x + 6 = 0 حل کریں۔",
+      "answer": "x = −3"
+    }
+  },
+  {
+    "id": "F9-12",
+    "class": 9,
+    "unit_no": 6,
+    "unit_name": "Trigonometry",
+    "topic": "فیثاغورث کا نظریہ",
+    "title_ur": "فیثاغورث کا نظریہ",
+    "formula": "c² = a² + b²",
+    "symbols": [
+      {
+        "symbol": "c",
+        "meaning_ur": "وتر (hypotenuse)، سب سے لمبی ضلع"
+      },
+      {
+        "symbol": "a, b",
+        "meaning_ur": "قائمہ زاویہ مثلث کی دو چھوٹی ضلعیں"
+      }
+    ],
+    "explanation_ur": "قائمہ زاویہ مثلث میں وتر کا مربع باقی دو ضلعوں کے مربعوں کے مجموعے کے برابر ہوتا ہے۔",
+    "example": {
+      "question": "ضلعیں 3 اور 4 ہوں تو وتر کیا ہے؟",
+      "answer": "c = √(9 + 16) = 5"
+    }
+  },
+  {
+    "id": "F9-13",
+    "class": 9,
+    "unit_no": 6,
+    "unit_name": "Trigonometry",
+    "topic": "بنیادی مثلثاتی شناخت",
+    "title_ur": "sin²θ + cos²θ = 1",
+    "formula": "sin²θ + cos²θ = 1",
+    "symbols": [
+      {
+        "symbol": "θ",
+        "meaning_ur": "زاویہ"
+      },
+      {
+        "symbol": "sin θ",
+        "meaning_ur": "مقابل / وتر"
+      },
+      {
+        "symbol": "cos θ",
+        "meaning_ur": "ملحق / وتر"
+      }
+    ],
+    "explanation_ur": "کسی بھی زاویے کے sine اور cosine کے مربعوں کا مجموعہ ہمیشہ 1 ہوتا ہے۔",
+    "example": {
+      "question": "اگر sin θ = 3/5 ہو تو cos θ کیا ہے؟ (پہلا ربع)",
+      "answer": "cos θ = 4/5"
+    }
+  },
+  {
+    "id": "F9-14",
+    "class": 9,
+    "unit_no": 6,
+    "unit_name": "Trigonometry",
+    "topic": "tan کی تعریف",
+    "title_ur": "tan θ کی تعریف",
+    "formula": "tan θ = sin θ / cos θ",
+    "symbols": [
+      {
+        "symbol": "θ",
+        "meaning_ur": "زاویہ"
+      }
+    ],
+    "explanation_ur": "کسی زاویے کا tangent اس کے sine اور cosine کی نسبت کے برابر ہوتا ہے۔",
+    "example": {
+      "question": "اگر sin θ = 1/2 اور cos θ = √3/2 ہو تو tan θ کیا ہے؟",
+      "answer": "1/√3"
+    }
+  },
+  {
+    "id": "F9-15",
+    "class": 9,
+    "unit_no": 7,
+    "unit_name": "Coordinate Geometry",
+    "topic": "فاصلے کا فارمولا",
+    "title_ur": "دو نقطوں کے درمیان فاصلہ",
+    "formula": "d = √[(x₂ − x₁)² + (y₂ − y₁)²]",
+    "symbols": [
+      {
+        "symbol": "(x₁, y₁)",
+        "meaning_ur": "پہلا نقطہ"
+      },
+      {
+        "symbol": "(x₂, y₂)",
+        "meaning_ur": "دوسرا نقطہ"
+      },
+      {
+        "symbol": "d",
+        "meaning_ur": "فاصلہ"
+      }
+    ],
+    "explanation_ur": "مستوی میں دو نقطوں کے درمیان فاصلہ فیثاغورث کے نظریے سے نکالا جاتا ہے۔",
+    "example": {
+      "question": "(0, 0) اور (3, 4) کے درمیان فاصلہ کیا ہے؟",
+      "answer": "5"
+    }
+  },
+  {
+    "id": "F9-16",
+    "class": 9,
+    "unit_no": 7,
+    "unit_name": "Coordinate Geometry",
+    "topic": "ڈھلوان",
+    "title_ur": "خط کی ڈھلوان (slope)",
+    "formula": "m = (y₂ − y₁) / (x₂ − x₁)",
+    "symbols": [
+      {
+        "symbol": "m",
+        "meaning_ur": "ڈھلوان"
+      },
+      {
+        "symbol": "(x₁, y₁), (x₂, y₂)",
+        "meaning_ur": "خط پر دو نقطے"
+      }
+    ],
+    "explanation_ur": "ڈھلوان بتاتی ہے کہ x میں ایک اکائی اضافے پر y کتنا بدلتا ہے۔",
+    "example": {
+      "question": "(1, 2) اور (3, 6) سے گزرنے والے خط کی ڈھلوان کیا ہے؟",
+      "answer": "m = 4/2 = 2"
+    }
+  },
+  {
+    "id": "F9-17",
+    "class": 9,
+    "unit_no": 12,
+    "unit_name": "Information Handling",
+    "topic": "اوسط",
+    "title_ur": "حسابی اوسط (mean)",
+    "formula": "اوسط = (تمام قیمتوں کا مجموعہ) / (قیمتوں کی تعداد)",
+    "symbols": [
+      {
+        "symbol": "x̄",
+        "meaning_ur": "اوسط کی علامت"
+      }
+    ],
+    "explanation_ur": "اوسط نکالنے کے لیے تمام قیمتیں جمع کر کے ان کی تعداد سے تقسیم کرتے ہیں۔",
+    "example": {
+      "question": "4، 6، 8، 10 کا اوسط کیا ہے؟",
+      "answer": "(4 + 6 + 8 + 10) / 4 = 7"
+    }
+  },
+  {
+    "id": "F9-18",
+    "class": 9,
+    "unit_no": 13,
+    "unit_name": "Probability",
+    "topic": "احتمال",
+    "title_ur": "کسی واقعے کا احتمال",
+    "formula": "P(E) = (مطلوبہ نتائج کی تعداد) / (کل ممکنہ نتائج کی تعداد)",
+    "symbols": [
+      {
+        "symbol": "P(E)",
+        "meaning_ur": "واقعہ E کا احتمال"
+      },
+      {
+        "symbol": "E",
+        "meaning_ur": "واقعہ"
+      }
+    ],
+    "explanation_ur": "احتمال ہمیشہ 0 اور 1 کے درمیان ہوتا ہے۔ 0 کا مطلب ناممکن اور 1 کا مطلب یقینی ہے۔",
+    "example": {
+      "question": "ایک سکہ اچھالنے پر چت (head) آنے کا احتمال کیا ہے؟",
+      "answer": "1/2"
+    }
+  },
+  {
+    "id": "F10-01",
+    "class": 10,
+    "unit_no": 1,
+    "unit_name": "Complex Numbers",
+    "topic": "تخیلی اکائی",
+    "title_ur": "تخیلی اکائی i",
+    "formula": "i² = −1 اور i = √(−1)",
+    "symbols": [
+      {
+        "symbol": "i",
+        "meaning_ur": "تخیلی اکائی"
+      }
+    ],
+    "explanation_ur": "منفی عدد کا جزر حقیقی نہیں ہوتا، اس لیے تخیلی اکائی i استعمال کی جاتی ہے۔",
+    "example": {
+      "question": "i² کی قیمت کیا ہے؟",
+      "answer": "−1"
+    }
+  },
+  {
+    "id": "F10-02",
+    "class": 10,
+    "unit_no": 2,
+    "unit_name": "Quadratic Equations and Inequalities",
+    "topic": "دو درجی فارمولا",
+    "title_ur": "دو درجی مساوات کا فارمولا",
+    "formula": "x = (−b ± √(b² − 4ac)) / 2a",
+    "symbols": [
+      {
+        "symbol": "a",
+        "meaning_ur": "x² کا ضریب، a ≠ 0"
+      },
+      {
+        "symbol": "b",
+        "meaning_ur": "x کا ضریب"
+      },
+      {
+        "symbol": "c",
+        "meaning_ur": "مستقل رقم"
+      }
+    ],
+    "explanation_ur": "یہ فارمولا ہر دو درجی مساوات ax² + bx + c = 0 کا حل دیتا ہے۔",
+    "example": {
+      "question": "x² − 5x + 6 = 0 حل کریں۔",
+      "answer": "x = 2 یا x = 3"
+    }
+  },
+  {
+    "id": "F10-03",
+    "class": 10,
+    "unit_no": 2,
+    "unit_name": "Quadratic Equations and Inequalities",
+    "topic": "ممیز",
+    "title_ur": "ممیز (discriminant)",
+    "formula": "D = b² − 4ac",
+    "symbols": [
+      {
+        "symbol": "D",
+        "meaning_ur": "ممیز"
+      }
+    ],
+    "explanation_ur": "ممیز سے جڑوں کی نوعیت معلوم ہوتی ہے: D > 0 تو دو مختلف حقیقی جڑیں، D = 0 تو دو برابر جڑیں، D < 0 تو کوئی حقیقی جڑ نہیں۔",
+    "example": {
+      "question": "x² + 4x + 4 = 0 کے لیے D کیا ہے؟",
+      "answer": "D = 16 − 16 = 0، اس لیے دو برابر جڑیں"
+    }
+  },
+  {
+    "id": "F10-04",
+    "class": 10,
+    "unit_no": 2,
+    "unit_name": "Quadratic Equations and Inequalities",
+    "topic": "جڑوں کا مجموعہ و حاصل ضرب",
+    "title_ur": "جڑوں کا مجموعہ اور حاصل ضرب",
+    "formula": "جڑوں کا مجموعہ = −b/a ، جڑوں کا حاصل ضرب = c/a",
+    "symbols": [
+      {
+        "symbol": "a, b, c",
+        "meaning_ur": "مساوات ax² + bx + c = 0 کے ضریب"
+      }
+    ],
+    "explanation_ur": "جڑیں نکالے بغیر ان کا مجموعہ اور حاصل ضرب ان فارمولوں سے معلوم کیا جا سکتا ہے۔",
+    "example": {
+      "question": "x² − 7x + 12 = 0 کی جڑوں کا مجموعہ کیا ہے؟",
+      "answer": "7"
+    }
+  },
+  {
+    "id": "F10-05",
+    "class": 10,
+    "unit_no": 3,
+    "unit_name": "Matrices and Determinants",
+    "topic": "ڈیٹرمیننٹ",
+    "title_ur": "2×2 میٹرکس کا ڈیٹرمیننٹ",
+    "formula": "det [[a, b], [c, d]] = ad − bc",
+    "symbols": [
+      {
+        "symbol": "a, b, c, d",
+        "meaning_ur": "میٹرکس کے ارکان"
+      }
+    ],
+    "explanation_ur": "2×2 میٹرکس کا ڈیٹرمیننٹ قطری ارکان کے حاصل ضربوں کا فرق ہوتا ہے۔",
+    "example": {
+      "question": "[[2, 3], [1, 4]] کا ڈیٹرمیننٹ کیا ہے؟",
+      "answer": "2×4 − 3×1 = 5"
+    }
+  },
+  {
+    "id": "F10-06",
+    "class": 10,
+    "unit_no": 3,
+    "unit_name": "Matrices and Determinants",
+    "topic": "معکوس میٹرکس",
+    "title_ur": "2×2 میٹرکس کا معکوس",
+    "formula": "A⁻¹ = (1 / det A) × [[d, −b], [−c, a]]",
+    "symbols": [
+      {
+        "symbol": "A",
+        "meaning_ur": "2×2 میٹرکس [[a, b], [c, d]]"
+      },
+      {
+        "symbol": "det A",
+        "meaning_ur": "A کا ڈیٹرمیننٹ"
+      }
+    ],
+    "explanation_ur": "معکوس میٹرکس صرف اس وقت موجود ہوتا ہے جب ڈیٹرمیننٹ صفر نہ ہو۔",
+    "example": {
+      "question": "[[2, 0], [0, 2]] کا معکوس کیا ہے؟",
+      "answer": "[[1/2, 0], [0, 1/2]]"
+    }
+  },
+  {
+    "id": "F10-07",
+    "class": 10,
+    "unit_no": 3,
+    "unit_name": "Matrices and Determinants",
+    "topic": "میٹرکس ضرب کی خاصیت",
+    "title_ur": "حاصل ضرب کا معکوس",
+    "formula": "(AB)⁻¹ = B⁻¹A⁻¹",
+    "symbols": [
+      {
+        "symbol": "A, B",
+        "meaning_ur": "مربع میٹرکس"
+      },
+      {
+        "symbol": "⁻¹",
+        "meaning_ur": "معکوس کی علامت"
+      }
+    ],
+    "explanation_ur": "دو میٹرکس کے حاصل ضرب کا معکوس ان کے معکوسوں کا الٹی ترتیب سے حاصل ضرب ہوتا ہے۔",
+    "example": {
+      "question": "اگر A⁻¹ اور B⁻¹ معلوم ہوں تو (AB)⁻¹ کیسے نکلے گا؟",
+      "answer": "B⁻¹A⁻¹"
+    }
+  },
+  {
+    "id": "F10-08",
+    "class": 10,
+    "unit_no": 4,
+    "unit_name": "Functions and Graphs",
+    "topic": "خط کی مساوات",
+    "title_ur": "ڈھلوان اور y-قطع کی صورت",
+    "formula": "y = mx + c",
+    "symbols": [
+      {
+        "symbol": "m",
+        "meaning_ur": "ڈھلوان"
+      },
+      {
+        "symbol": "c",
+        "meaning_ur": "y-محور پر قطع (y-intercept)"
+      },
+      {
+        "symbol": "x, y",
+        "meaning_ur": "نقطے کے مختصات"
+      }
+    ],
+    "explanation_ur": "یہ خط کی سب سے عام صورت ہے: m ڈھلوان اور c وہ جگہ ہے جہاں خط y-محور کو کاٹتا ہے۔",
+    "example": {
+      "question": "y = 3x + 2 کی ڈھلوان اور y-قطع کیا ہیں؟",
+      "answer": "m = 3، c = 2"
+    }
+  },
+  {
+    "id": "F10-09",
+    "class": 10,
+    "unit_no": 6,
+    "unit_name": "Vectors in Plane",
+    "topic": "ویکٹر کی مقدار",
+    "title_ur": "ویکٹر کی لمبائی (magnitude)",
+    "formula": "|a| = √(x² + y²)",
+    "symbols": [
+      {
+        "symbol": "a",
+        "meaning_ur": "ویکٹر (x, y)"
+      },
+      {
+        "symbol": "|a|",
+        "meaning_ur": "ویکٹر کی مقدار"
+      }
+    ],
+    "explanation_ur": "ویکٹر کی مقدار اس کے اجزاء کے مربعوں کے مجموعے کا جزر ہوتی ہے۔",
+    "example": {
+      "question": "ویکٹر (3, 4) کی مقدار کیا ہے؟",
+      "answer": "5"
+    }
+  },
+  {
+    "id": "F10-10",
+    "class": 10,
+    "unit_no": 7,
+    "unit_name": "Trigonometry",
+    "topic": "سائن کا قاعدہ",
+    "title_ur": "سائن کا قاعدہ (sine rule)",
+    "formula": "a / sin A = b / sin B = c / sin C",
+    "symbols": [
+      {
+        "symbol": "a, b, c",
+        "meaning_ur": "مثلث کی ضلعیں"
+      },
+      {
+        "symbol": "A, B, C",
+        "meaning_ur": "ان کے مقابل زاویے"
+      }
+    ],
+    "explanation_ur": "کسی بھی مثلث میں ہر ضلع اور اس کے مقابل زاویے کے sine کی نسبت برابر ہوتی ہے۔",
+    "example": {
+      "question": "اگر a = 6، A = 30° ہو تو a / sin A کیا ہے؟",
+      "answer": "6 / 0.5 = 12"
+    }
+  },
+  {
+    "id": "F10-11",
+    "class": 10,
+    "unit_no": 7,
+    "unit_name": "Trigonometry",
+    "topic": "مثلث کا رقبہ",
+    "title_ur": "دو ضلعوں اور شامل زاویے سے رقبہ",
+    "formula": "رقبہ = (1/2) ab sin C",
+    "symbols": [
+      {
+        "symbol": "a, b",
+        "meaning_ur": "دو ضلعیں"
+      },
+      {
+        "symbol": "C",
+        "meaning_ur": "ان کے درمیان زاویہ"
+      }
+    ],
+    "explanation_ur": "جب مثلث کی دو ضلعیں اور ان کے درمیان زاویہ معلوم ہو تو رقبہ اس فارمولے سے نکلتا ہے۔",
+    "example": {
+      "question": "a = 4، b = 6، C = 90° ہو تو رقبہ کیا ہے؟",
+      "answer": "(1/2) × 4 × 6 × 1 = 12"
+    }
+  },
+  {
+    "id": "F10-12",
+    "class": 10,
+    "unit_no": 8,
+    "unit_name": "Chords and Arcs of a Circle",
+    "topic": "نیم دائرے کا زاویہ",
+    "title_ur": "نیم دائرے میں زاویہ",
+    "formula": "نیم دائرے میں بننے والا زاویہ = 90°",
+    "symbols": [
+      {
+        "symbol": "°",
+        "meaning_ur": "ڈگری"
+      }
+    ],
+    "explanation_ur": "دائرے کے قطر پر نیم دائرے میں بننے والا ہر زاویہ قائمہ زاویہ ہوتا ہے۔",
+    "example": {
+      "question": "اگر AB قطر ہو اور C دائرے پر کوئی نقطہ ہو تو ∠ACB کیا ہے؟",
+      "answer": "90°"
+    }
+  },
+  {
+    "id": "F10-13",
+    "class": 10,
+    "unit_no": 11,
+    "unit_name": "Information Handling",
+    "topic": "معیاری انحراف",
+    "title_ur": "معیاری انحراف (standard deviation)",
+    "formula": "σ = √[ Σ(x − x̄)² / n ]",
+    "symbols": [
+      {
+        "symbol": "σ",
+        "meaning_ur": "معیاری انحراف"
+      },
+      {
+        "symbol": "x̄",
+        "meaning_ur": "اوسط"
+      },
+      {
+        "symbol": "n",
+        "meaning_ur": "قیمتوں کی تعداد"
+      },
+      {
+        "symbol": "Σ",
+        "meaning_ur": "مجموعہ"
+      }
+    ],
+    "explanation_ur": "معیاری انحراف بتاتا ہے کہ قیمتیں اوسط سے اوسطاً کتنی دور ہیں۔",
+    "example": {
+      "question": "2، 4، 4، 4، 5، 5، 7، 9 کا معیاری انحراف کیا ہے؟ (اوسط 5)",
+      "answer": "σ = 2"
+    }
+  },
+  {
+    "id": "F10-14",
+    "class": 10,
+    "unit_no": 11,
+    "unit_name": "Information Handling",
+    "topic": "تغیر",
+    "title_ur": "تغیر (variance)",
+    "formula": "تغیر = σ² = Σ(x − x̄)² / n",
+    "symbols": [
+      {
+        "symbol": "σ²",
+        "meaning_ur": "تغیر"
+      },
+      {
+        "symbol": "x̄",
+        "meaning_ur": "اوسط"
+      }
+    ],
+    "explanation_ur": "تغیر معیاری انحراف کا مربع ہوتا ہے۔",
+    "example": {
+      "question": "اگر معیاری انحراف 2 ہو تو تغیر کیا ہے؟",
+      "answer": "4"
+    }
+  },
+  {
+    "id": "F10-15",
+    "class": 10,
+    "unit_no": 12,
+    "unit_name": "Probability",
+    "topic": "اتحاد کا احتمال",
+    "title_ur": "دو واقعات کے اتحاد کا احتمال",
+    "formula": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+    "symbols": [
+      {
+        "symbol": "P(A)",
+        "meaning_ur": "واقعہ A کا احتمال"
+      },
+      {
+        "symbol": "A ∩ B",
+        "meaning_ur": "دونوں واقعات کا ایک ساتھ ہونا"
+      }
+    ],
+    "explanation_ur": "دو واقعات میں سے کسی ایک کے ہونے کا احتمال ان کے احتمالوں کے مجموعے سے مشترک حصہ منفی کر کے نکلتا ہے۔",
+    "example": {
+      "question": "P(A) = 0.5، P(B) = 0.4، P(A ∩ B) = 0.2 ہو تو P(A ∪ B) کیا ہے؟",
+      "answer": "0.7"
+    }
+  },
+  {
+    "id": "F10-16",
+    "class": 10,
+    "unit_no": 12,
+    "unit_name": "Probability",
+    "topic": "آزاد واقعات",
+    "title_ur": "آزاد واقعات کا اشتراک",
+    "formula": "P(A ∩ B) = P(A) × P(B) (آزاد واقعات کے لیے)",
+    "symbols": [
+      {
+        "symbol": "A, B",
+        "meaning_ur": "آزاد واقعات"
+      }
+    ],
+    "explanation_ur": "آزاد واقعات میں ایک کا نتیجہ دوسرے پر اثر نہیں ڈالتا، اس لیے دونوں کے ایک ساتھ ہونے کا احتمال ان کے احتمالوں کا حاصل ضرب ہوتا ہے۔",
+    "example": {
+      "question": "دو سکے اچھالنے پر دونوں پر چت آنے کا احتمال کیا ہے؟",
+      "answer": "(1/2) × (1/2) = 1/4"
+    }
+  },
+  {
+    "id": "F11-01",
+    "class": 11,
+    "unit_no": 1,
+    "unit_name": "Complex Numbers",
+    "topic": "مختلط عدد کی مقدار",
+    "title_ur": "مختلط عدد کا modulus",
+    "formula": "|z| = √(x² + y²) ، جہاں z = x + iy",
+    "symbols": [
+      {
+        "symbol": "z",
+        "meaning_ur": "مختلط عدد"
+      },
+      {
+        "symbol": "x",
+        "meaning_ur": "حقیقی حصہ"
+      },
+      {
+        "symbol": "y",
+        "meaning_ur": "تخیلی حصہ"
+      }
+    ],
+    "explanation_ur": "مختلط عدد کی مقدار مختلط مستوی میں اصل (origin) سے اس کے فاصلے کے برابر ہوتی ہے۔",
+    "example": {
+      "question": "|3 + 4i| کیا ہے؟",
+      "answer": "5"
+    }
+  },
+  {
+    "id": "F11-02",
+    "class": 11,
+    "unit_no": 1,
+    "unit_name": "Complex Numbers",
+    "topic": "ڈی مواور کا نظریہ",
+    "title_ur": "ڈی مواور کا نظریہ (De Moivre)",
+    "formula": "(cos θ + i sin θ)ⁿ = cos nθ + i sin nθ",
+    "symbols": [
+      {
+        "symbol": "n",
+        "meaning_ur": "صحیح عدد"
+      },
+      {
+        "symbol": "θ",
+        "meaning_ur": "زاویہ"
+      }
+    ],
+    "explanation_ur": "یہ نظریہ مختلط عدد کی قوت اور جزر نکالنے میں استعمال ہوتا ہے۔",
+    "example": {
+      "question": "(cos 30° + i sin 30°)² کیا ہے؟",
+      "answer": "cos 60° + i sin 60°"
+    }
+  },
+  {
+    "id": "F11-03",
+    "class": 11,
+    "unit_no": 3,
+    "unit_name": "Theory of Quadratic Functions",
+    "topic": "جڑوں کی نوعیت",
+    "title_ur": "ممیز سے جڑوں کی نوعیت",
+    "formula": "b² − 4ac > 0: دو مختلف حقیقی جڑیں؛ = 0: دو برابر جڑیں؛ < 0: مختلط جڑیں",
+    "symbols": [
+      {
+        "symbol": "a, b, c",
+        "meaning_ur": "مساوات ax² + bx + c = 0 کے ضریب"
+      }
+    ],
+    "explanation_ur": "ممیز کی علامت سے معلوم ہوتا ہے کہ جڑیں حقیقی ہیں یا مختلط، اور برابر ہیں یا مختلف۔",
+    "example": {
+      "question": "x² + 2x + 5 = 0 کی جڑیں کیسی ہیں؟",
+      "answer": "b² − 4ac = 4 − 20 = −16 < 0، اس لیے مختلط جڑیں"
+    }
+  },
+  {
+    "id": "F11-04",
+    "class": 11,
+    "unit_no": 4,
+    "unit_name": "Matrices and Determinants",
+    "topic": "3×3 ڈیٹرمیننٹ",
+    "title_ur": "3×3 میٹرکس کا ڈیٹرمیننٹ (پہلی قطار سے پھیلاؤ)",
+    "formula": "det A = a(ei − fh) − b(di − fg) + c(dh − eg)",
+    "symbols": [
+      {
+        "symbol": "A",
+        "meaning_ur": "میٹرکس [[a,b,c],[d,e,f],[g,h,i]]"
+      }
+    ],
+    "explanation_ur": "3×3 میٹرکس کا ڈیٹرمیننٹ پہلی قطار کے ارکان اور ان کے معاون ڈیٹرمیننٹ سے نکالا جاتا ہے۔",
+    "example": {
+      "question": "واحد میٹرکس (identity matrix) کا ڈیٹرمیننٹ کیا ہے؟",
+      "answer": "1"
+    }
+  },
+  {
+    "id": "F11-05",
+    "class": 11,
+    "unit_no": 6,
+    "unit_name": "Sequences and Series",
+    "topic": "حسابی سلسلہ",
+    "title_ur": "حسابی سلسلے (AP) کی n ویں رقم",
+    "formula": "aₙ = a + (n − 1)d",
+    "symbols": [
+      {
+        "symbol": "a",
+        "meaning_ur": "پہلی رقم"
+      },
+      {
+        "symbol": "d",
+        "meaning_ur": "مشترک فرق"
+      },
+      {
+        "symbol": "n",
+        "meaning_ur": "رقم کا نمبر"
+      }
+    ],
+    "explanation_ur": "حسابی سلسلے میں ہر رقم پچھلی رقم میں مشترک فرق جمع کر کے بنتی ہے۔",
+    "example": {
+      "question": "سلسلہ 2، 5، 8، ... کی 10 ویں رقم کیا ہے؟",
+      "answer": "2 + 9×3 = 29"
+    }
+  },
+  {
+    "id": "F11-06",
+    "class": 11,
+    "unit_no": 6,
+    "unit_name": "Sequences and Series",
+    "topic": "حسابی سلسلے کا مجموعہ",
+    "title_ur": "حسابی سلسلے کے پہلے n ارکان کا مجموعہ",
+    "formula": "Sₙ = (n/2)[2a + (n − 1)d]",
+    "symbols": [
+      {
+        "symbol": "Sₙ",
+        "meaning_ur": "پہلے n ارکان کا مجموعہ"
+      },
+      {
+        "symbol": "a",
+        "meaning_ur": "پہلی رقم"
+      },
+      {
+        "symbol": "d",
+        "meaning_ur": "مشترک فرق"
+      }
+    ],
+    "explanation_ur": "یہ فارمولا حسابی سلسلے کے پہلے n ارکان کا مجموعہ دیتا ہے۔",
+    "example": {
+      "question": "1 سے 100 تک قدرتی اعداد کا مجموعہ کیا ہے؟",
+      "answer": "(100/2)(1 + 100) = 5050"
+    }
+  },
+  {
+    "id": "F11-07",
+    "class": 11,
+    "unit_no": 6,
+    "unit_name": "Sequences and Series",
+    "topic": "ہندسی سلسلہ",
+    "title_ur": "ہندسی سلسلے (GP) کی n ویں رقم",
+    "formula": "aₙ = a rⁿ⁻¹",
+    "symbols": [
+      {
+        "symbol": "a",
+        "meaning_ur": "پہلی رقم"
+      },
+      {
+        "symbol": "r",
+        "meaning_ur": "مشترک نسبت"
+      },
+      {
+        "symbol": "n",
+        "meaning_ur": "رقم کا نمبر"
+      }
+    ],
+    "explanation_ur": "ہندسی سلسلے میں ہر رقم پچھلی رقم کو مشترک نسبت سے ضرب دے کر بنتی ہے۔",
+    "example": {
+      "question": "سلسلہ 3، 6، 12، ... کی 5 ویں رقم کیا ہے؟",
+      "answer": "3 × 2⁴ = 48"
+    }
+  },
+  {
+    "id": "F11-08",
+    "class": 11,
+    "unit_no": 6,
+    "unit_name": "Sequences and Series",
+    "topic": "ہندسی سلسلے کا مجموعہ",
+    "title_ur": "ہندسی سلسلے کے پہلے n ارکان کا مجموعہ",
+    "formula": "Sₙ = a(rⁿ − 1) / (r − 1) ، جب r ≠ 1",
+    "symbols": [
+      {
+        "symbol": "a",
+        "meaning_ur": "پہلی رقم"
+      },
+      {
+        "symbol": "r",
+        "meaning_ur": "مشترک نسبت"
+      }
+    ],
+    "explanation_ur": "یہ فارمولا ہندسی سلسلے کے پہلے n ارکان کا مجموعہ دیتا ہے۔",
+    "example": {
+      "question": "1 + 2 + 4 + 8 (4 ارکان) کا مجموعہ کیا ہے؟",
+      "answer": "1×(16 − 1)/(2 − 1) = 15"
+    }
+  },
+  {
+    "id": "F11-09",
+    "class": 11,
+    "unit_no": 6,
+    "unit_name": "Sequences and Series",
+    "topic": "لامتناہی ہندسی سلسلہ",
+    "title_ur": "لامتناہی ہندسی سلسلے کا مجموعہ",
+    "formula": "S∞ = a / (1 − r) ، جب |r| < 1",
+    "symbols": [
+      {
+        "symbol": "a",
+        "meaning_ur": "پہلی رقم"
+      },
+      {
+        "symbol": "r",
+        "meaning_ur": "مشترک نسبت، |r| < 1"
+      }
+    ],
+    "explanation_ur": "جب مشترک نسبت 1 سے چھوٹی ہو تو لامتناہی ہندسی سلسلے کا مجموعہ ایک محدود قیمت ہوتا ہے۔",
+    "example": {
+      "question": "1 + 1/2 + 1/4 + ... کا مجموعہ کیا ہے؟",
+      "answer": "1 / (1 − 1/2) = 2"
+    }
+  },
+  {
+    "id": "F11-10",
+    "class": 11,
+    "unit_no": 6,
+    "unit_name": "Sequences and Series",
+    "topic": "حسابی اوسط",
+    "title_ur": "دو اعداد کا حسابی اوسط (AM)",
+    "formula": "AM = (a + b) / 2",
+    "symbols": [
+      {
+        "symbol": "a, b",
+        "meaning_ur": "دو اعداد"
+      }
+    ],
+    "explanation_ur": "حسابی اوسط دو اعداد کے مجموعے کا نصف ہوتا ہے۔",
+    "example": {
+      "question": "4 اور 10 کا حسابی اوسط کیا ہے؟",
+      "answer": "7"
+    }
+  },
+  {
+    "id": "F11-11",
+    "class": 11,
+    "unit_no": 7,
+    "unit_name": "Permutations and Combinations",
+    "topic": "ترتیب",
+    "title_ur": "ترتیب (permutation)",
+    "formula": "ⁿPᵣ = n! / (n − r)!",
+    "symbols": [
+      {
+        "symbol": "n",
+        "meaning_ur": "کل اشیاء"
+      },
+      {
+        "symbol": "r",
+        "meaning_ur": "منتخب اشیاء"
+      },
+      {
+        "symbol": "!",
+        "meaning_ur": "فیکٹوریل"
+      }
+    ],
+    "explanation_ur": "ترتیب میں اشیاء کی ترتیب اہم ہوتی ہے، اس لیے ⁿPᵣ استعمال ہوتا ہے۔",
+    "example": {
+      "question": "5 میں سے 3 اشیاء کی ترتیبیں کتنی ہیں؟",
+      "answer": "5! / 2! = 60"
+    }
+  },
+  {
+    "id": "F11-12",
+    "class": 11,
+    "unit_no": 7,
+    "unit_name": "Permutations and Combinations",
+    "topic": "ترکیب",
+    "title_ur": "ترکیب (combination)",
+    "formula": "ⁿCᵣ = n! / [r! (n − r)!]",
+    "symbols": [
+      {
+        "symbol": "n",
+        "meaning_ur": "کل اشیاء"
+      },
+      {
+        "symbol": "r",
+        "meaning_ur": "منتخب اشیاء"
+      }
+    ],
+    "explanation_ur": "ترکیب میں صرف انتخاب اہم ہوتا ہے، ترتیب نہیں، اس لیے ⁿCᵣ استعمال ہوتا ہے۔",
+    "example": {
+      "question": "5 میں سے 3 اشیاء کے انتخاب کتنے ہیں؟",
+      "answer": "10"
+    }
+  },
+  {
+    "id": "F11-13",
+    "class": 11,
+    "unit_no": 10,
+    "unit_name": "Trigonometric Identities",
+    "topic": "مجموعے کا sine",
+    "title_ur": "sin(A + B) کی شناخت",
+    "formula": "sin(A + B) = sin A cos B + cos A sin B",
+    "symbols": [
+      {
+        "symbol": "A, B",
+        "meaning_ur": "زاویے"
+      }
+    ],
+    "explanation_ur": "دو زاویوں کے مجموعے کا sine ان کی sine اور cosine کی مدد سے لکھا جاتا ہے۔",
+    "example": {
+      "question": "sin 75° = sin(45° + 30°) کی قیمت نکالنے کا پہلا قدم کیا ہے؟",
+      "answer": "sin 45° cos 30° + cos 45° sin 30°"
+    }
+  },
+  {
+    "id": "F11-14",
+    "class": 11,
+    "unit_no": 10,
+    "unit_name": "Trigonometric Identities",
+    "topic": "دوگنے زاویے کا cosine",
+    "title_ur": "cos 2A کی شناخت",
+    "formula": "cos 2A = cos²A − sin²A = 2cos²A − 1 = 1 − 2sin²A",
+    "symbols": [
+      {
+        "symbol": "A",
+        "meaning_ur": "زاویہ"
+      }
+    ],
+    "explanation_ur": "دوگنے زاویے کا cosine تین صورتوں میں لکھا جا سکتا ہے۔",
+    "example": {
+      "question": "اگر cos A = 3/5 ہو تو cos 2A کیا ہے؟",
+      "answer": "2×(9/25) − 1 = −7/25"
+    }
+  },
+  {
+    "id": "F11-15",
+    "class": 11,
+    "unit_no": 13,
+    "unit_name": "Differentiations",
+    "topic": "قوت کا قاعدہ",
+    "title_ur": "تفریق — قوت کا قاعدہ",
+    "formula": "d/dx (xⁿ) = n xⁿ⁻¹",
+    "symbols": [
+      {
+        "symbol": "n",
+        "meaning_ur": "قوت"
+      },
+      {
+        "symbol": "x",
+        "meaning_ur": "متغیر"
+      }
+    ],
+    "explanation_ur": "کسی قوت کی تفریق میں قوت سامنے آ جاتی ہے اور قوت ایک کم ہو جاتی ہے۔",
+    "example": {
+      "question": "d/dx (x⁵) کیا ہے؟",
+      "answer": "5x⁴"
+    }
+  },
+  {
+    "id": "F11-16",
+    "class": 11,
+    "unit_no": 13,
+    "unit_name": "Differentiations",
+    "topic": "حاصل ضرب کا قاعدہ",
+    "title_ur": "تفریق — حاصل ضرب کا قاعدہ",
+    "formula": "d/dx (uv) = u dv/dx + v du/dx",
+    "symbols": [
+      {
+        "symbol": "u, v",
+        "meaning_ur": "x کے تابع"
+      }
+    ],
+    "explanation_ur": "دو تابعوں کے حاصل ضرب کی تفریق میں پہلے کو دوسرے کی تفریق سے اور دوسرے کو پہلے کی تفریق سے ضرب دے کر جمع کرتے ہیں۔",
+    "example": {
+      "question": "d/dx (x sin x) کیا ہے؟",
+      "answer": "sin x + x cos x"
+    }
+  },
+  {
+    "id": "F11-17",
+    "class": 11,
+    "unit_no": 14,
+    "unit_name": "Vectors in Space",
+    "topic": "عددی حاصل ضرب",
+    "title_ur": "دو ویکٹروں کا عددی حاصل ضرب (dot product)",
+    "formula": "a · b = |a| |b| cos θ",
+    "symbols": [
+      {
+        "symbol": "a, b",
+        "meaning_ur": "ویکٹر"
+      },
+      {
+        "symbol": "θ",
+        "meaning_ur": "ان کے درمیان زاویہ"
+      },
+      {
+        "symbol": "|a|",
+        "meaning_ur": "ویکٹر کی مقدار"
+      }
+    ],
+    "explanation_ur": "عددی حاصل ضرب ایک عدد (scalar) ہوتا ہے اور ویکٹروں کے درمیان زاویہ معلوم کرنے میں مدد دیتا ہے۔",
+    "example": {
+      "question": "اگر |a| = 2، |b| = 3 اور θ = 60° ہو تو a · b کیا ہے؟",
+      "answer": "2 × 3 × 0.5 = 3"
+    }
+  },
+  {
+    "id": "F12-01",
+    "class": 12,
+    "unit_no": 2,
+    "unit_name": "Further Differentiation",
+    "topic": "sin کی تفریق",
+    "title_ur": "d/dx (sin x)",
+    "formula": "d/dx (sin x) = cos x",
+    "symbols": [
+      {
+        "symbol": "x",
+        "meaning_ur": "زاویہ (ریڈین میں)"
+      }
+    ],
+    "explanation_ur": "sine تابع کی تفریق cosine ہوتی ہے۔",
+    "example": {
+      "question": "d/dx (sin 2x) کیا ہے؟",
+      "answer": "2 cos 2x"
+    }
+  },
+  {
+    "id": "F12-02",
+    "class": 12,
+    "unit_no": 2,
+    "unit_name": "Further Differentiation",
+    "topic": "قدرتی لوگارتھم کی تفریق",
+    "title_ur": "d/dx (ln x)",
+    "formula": "d/dx (ln x) = 1/x",
+    "symbols": [
+      {
+        "symbol": "ln",
+        "meaning_ur": "قدرتی لوگارتھم، اساس e"
+      },
+      {
+        "symbol": "x",
+        "meaning_ur": "x > 0"
+      }
+    ],
+    "explanation_ur": "قدرتی لوگارتھم کی تفریق x کا معکوس ہوتی ہے۔",
+    "example": {
+      "question": "d/dx (ln 5x) کیا ہے؟",
+      "answer": "1/x"
+    }
+  },
+  {
+    "id": "F12-03",
+    "class": 12,
+    "unit_no": 2,
+    "unit_name": "Further Differentiation",
+    "topic": "زنجیر کا قاعدہ",
+    "title_ur": "تفریق — زنجیر کا قاعدہ (chain rule)",
+    "formula": "dy/dx = (dy/du) × (du/dx)",
+    "symbols": [
+      {
+        "symbol": "y",
+        "meaning_ur": "u کا تابع"
+      },
+      {
+        "symbol": "u",
+        "meaning_ur": "x کا تابع"
+      }
+    ],
+    "explanation_ur": "مرکب تابع کی تفریق میں باہر والے تابع کی تفریق کو اندر والے تابع کی تفریق سے ضرب دیتے ہیں۔",
+    "example": {
+      "question": "d/dx (sin x²) کیا ہے؟",
+      "answer": "2x cos x²"
+    }
+  },
+  {
+    "id": "F12-04",
+    "class": 12,
+    "unit_no": 3,
+    "unit_name": "Integration",
+    "topic": "قوت کا تکامل",
+    "title_ur": "∫xⁿ dx",
+    "formula": "∫xⁿ dx = xⁿ⁺¹ / (n + 1) + C ، جب n ≠ −1",
+    "symbols": [
+      {
+        "symbol": "n",
+        "meaning_ur": "قوت"
+      },
+      {
+        "symbol": "C",
+        "meaning_ur": "تکامل کا مستقل"
+      }
+    ],
+    "explanation_ur": "قوت کے تکامل میں قوت ایک بڑھ جاتی ہے اور نئی قوت سے تقسیم کیا جاتا ہے۔",
+    "example": {
+      "question": "∫x³ dx کیا ہے؟",
+      "answer": "x⁴/4 + C"
+    }
+  },
+  {
+    "id": "F12-05",
+    "class": 12,
+    "unit_no": 3,
+    "unit_name": "Integration",
+    "topic": "معکوس کا تکامل",
+    "title_ur": "∫(1/x) dx",
+    "formula": "∫(1/x) dx = ln|x| + C",
+    "symbols": [
+      {
+        "symbol": "C",
+        "meaning_ur": "تکامل کا مستقل"
+      }
+    ],
+    "explanation_ur": "1/x کا تکامل قدرتی لوگارتھم ہوتا ہے۔",
+    "example": {
+      "question": "∫(1/x) dx کیا ہے؟",
+      "answer": "ln|x| + C"
+    }
+  },
+  {
+    "id": "F12-06",
+    "class": 12,
+    "unit_no": 3,
+    "unit_name": "Integration",
+    "topic": "اجزاء سے تکامل",
+    "title_ur": "اجزاء سے تکامل (integration by parts)",
+    "formula": "∫u dv = uv − ∫v du",
+    "symbols": [
+      {
+        "symbol": "u, v",
+        "meaning_ur": "تابع"
+      },
+      {
+        "symbol": "du, dv",
+        "meaning_ur": "ان کی تفریقیں"
+      }
+    ],
+    "explanation_ur": "دو تابعوں کے حاصل ضرب کا تکامل اس فارمولے سے نکالا جاتا ہے۔ u وہ تابع چنا جاتا ہے جس کی تفریق آسان ہو۔",
+    "example": {
+      "question": "∫x eˣ dx کا پہلا قدم کیا ہے؟",
+      "answer": "u = x، dv = eˣ dx لے کر uv − ∫v du لگائیں"
+    }
+  },
+  {
+    "id": "F12-07",
+    "class": 12,
+    "unit_no": 3,
+    "unit_name": "Integration",
+    "topic": "معین تکامل اور رقبہ",
+    "title_ur": "منحنی کے نیچے رقبہ",
+    "formula": "رقبہ = ∫[a سے b] f(x) dx",
+    "symbols": [
+      {
+        "symbol": "f(x)",
+        "meaning_ur": "تابع"
+      },
+      {
+        "symbol": "a, b",
+        "meaning_ur": "حدود"
+      }
+    ],
+    "explanation_ur": "کسی منحنی اور x-محور کے درمیان رقبہ اس کے معین تکامل سے نکلتا ہے۔",
+    "example": {
+      "question": "y = x، x = 0 سے x = 2 تک رقبہ کیا ہے؟",
+      "answer": "∫₀² x dx = 2"
+    }
+  },
+  {
+    "id": "F12-08",
+    "class": 12,
+    "unit_no": 4,
+    "unit_name": "Differential Equations",
+    "topic": "خطی تفریقی مساوات",
+    "title_ur": "پہلے درجے کی خطی تفریقی مساوات",
+    "formula": "dy/dx + Py = Q ، تکاملی عامل = e^(∫P dx)",
+    "symbols": [
+      {
+        "symbol": "P, Q",
+        "meaning_ur": "x کے تابع"
+      },
+      {
+        "symbol": "y",
+        "meaning_ur": "نامعلوم تابع"
+      }
+    ],
+    "explanation_ur": "پہلے درجے کی خطی تفریقی مساوات تکاملی عامل (integrating factor) سے حل کی جاتی ہے۔",
+    "example": {
+      "question": "dy/dx + 2y = 0 کا تکاملی عامل کیا ہے؟",
+      "answer": "e^(∫2 dx) = e²ˣ"
+    }
+  },
+  {
+    "id": "F12-09",
+    "class": 12,
+    "unit_no": 5,
+    "unit_name": "Analytical Geometry",
+    "topic": "نقطے سے خط کا فاصلہ",
+    "title_ur": "نقطے سے خط کا عمودی فاصلہ",
+    "formula": "فاصلہ = |ax₁ + by₁ + c| / √(a² + b²)",
+    "symbols": [
+      {
+        "symbol": "(x₁, y₁)",
+        "meaning_ur": "نقطہ"
+      },
+      {
+        "symbol": "ax + by + c = 0",
+        "meaning_ur": "خط کی مساوات"
+      }
+    ],
+    "explanation_ur": "کسی نقطے سے خط کا سب سے کم فاصلہ عمودی فاصلہ ہوتا ہے۔",
+    "example": {
+      "question": "(0, 0) سے خط 3x + 4y − 5 = 0 کا فاصلہ کیا ہے؟",
+      "answer": "|−5| / 5 = 1"
+    }
+  },
+  {
+    "id": "F12-10",
+    "class": 12,
+    "unit_no": 5,
+    "unit_name": "Analytical Geometry",
+    "topic": "دائرے کی مساوات",
+    "title_ur": "مرکز اور رداس سے دائرے کی مساوات",
+    "formula": "(x − h)² + (y − k)² = r²",
+    "symbols": [
+      {
+        "symbol": "(h, k)",
+        "meaning_ur": "مرکز"
+      },
+      {
+        "symbol": "r",
+        "meaning_ur": "رداس"
+      }
+    ],
+    "explanation_ur": "دائرہ ان تمام نقطوں کا مجموعہ ہے جو مرکز سے رداس کے فاصلے پر ہوں۔",
+    "example": {
+      "question": "مرکز (0, 0) اور رداس 5 والے دائرے کی مساوات کیا ہے؟",
+      "answer": "x² + y² = 25"
+    }
+  },
+  {
+    "id": "F12-11",
+    "class": 12,
+    "unit_no": 6,
+    "unit_name": "Conics",
+    "topic": "پیرابولا",
+    "title_ur": "پیرابولا y² = 4ax",
+    "formula": "y² = 4ax (مرکز اصل پر، محور x-محور)",
+    "symbols": [
+      {
+        "symbol": "a",
+        "meaning_ur": "فوکس کا فاصلہ، فوکس (a, 0)"
+      },
+      {
+        "symbol": "x, y",
+        "meaning_ur": "پیرابولا پر نقطہ"
+      }
+    ],
+    "explanation_ur": "یہ پیرابولا دائیں طرف کھلتا ہے اور اس کا فوکس (a, 0) پر ہوتا ہے۔",
+    "example": {
+      "question": "y² = 8x کا فوکس کیا ہے؟",
+      "answer": "4a = 8 ⇒ a = 2، فوکس (2, 0)"
+    }
+  },
+  {
+    "id": "F12-12",
+    "class": 12,
+    "unit_no": 6,
+    "unit_name": "Conics",
+    "topic": "بیضوی شکل",
+    "title_ur": "بیضوی شکل (ellipse) کی معیاری مساوات",
+    "formula": "x²/a² + y²/b² = 1 (جب a > b)",
+    "symbols": [
+      {
+        "symbol": "a",
+        "meaning_ur": "نیم بڑا محور"
+      },
+      {
+        "symbol": "b",
+        "meaning_ur": "نیم چھوٹا محور"
+      }
+    ],
+    "explanation_ur": "بیضوی شکل میں a بڑا نیم محور اور b چھوٹا نیم محور ہوتا ہے۔",
+    "example": {
+      "question": "x²/25 + y²/9 = 1 کے نیم محور کیا ہیں؟",
+      "answer": "a = 5، b = 3"
+    }
+  },
+  {
+    "id": "F12-13",
+    "class": 12,
+    "unit_no": 7,
+    "unit_name": "Kinematics",
+    "topic": "رفتار",
+    "title_ur": "رفتار (velocity)",
+    "formula": "v = ds/dt",
+    "symbols": [
+      {
+        "symbol": "s",
+        "meaning_ur": "فاصلہ / مقام"
+      },
+      {
+        "symbol": "t",
+        "meaning_ur": "وقت"
+      },
+      {
+        "symbol": "v",
+        "meaning_ur": "رفتار"
+      }
+    ],
+    "explanation_ur": "رفتار مقام کی وقت کے لحاظ سے تبدیلی کی شرح ہوتی ہے۔",
+    "example": {
+      "question": "اگر s = 3t² ہو تو t = 2 پر رفتار کیا ہے؟",
+      "answer": "v = 6t = 12"
+    }
+  },
+  {
+    "id": "F12-14",
+    "class": 12,
+    "unit_no": 7,
+    "unit_name": "Kinematics",
+    "topic": "اسراع",
+    "title_ur": "اسراع (acceleration)",
+    "formula": "a = dv/dt = v dv/ds",
+    "symbols": [
+      {
+        "symbol": "v",
+        "meaning_ur": "رفتار"
+      },
+      {
+        "symbol": "a",
+        "meaning_ur": "اسراع"
+      },
+      {
+        "symbol": "s",
+        "meaning_ur": "فاصلہ"
+      }
+    ],
+    "explanation_ur": "اسراع رفتار کی وقت کے لحاظ سے تبدیلی کی شرح ہوتا ہے۔",
+    "example": {
+      "question": "اگر v = 2t ہو تو اسراع کیا ہے؟",
+      "answer": "a = 2"
+    }
+  },
+  {
+    "id": "F12-15",
+    "class": 12,
+    "unit_no": 8,
+    "unit_name": "Numerical Solutions of Nonlinear Equations",
+    "topic": "نیوٹن ریفسن طریقہ",
+    "title_ur": "نیوٹن ریفسن کا فارمولا",
+    "formula": "xₙ₊₁ = xₙ − f(xₙ) / f′(xₙ)",
+    "symbols": [
+      {
+        "symbol": "f(x)",
+        "meaning_ur": "مساوات کا تابع"
+      },
+      {
+        "symbol": "f′(x)",
+        "meaning_ur": "اس کی تفریق"
+      },
+      {
+        "symbol": "xₙ",
+        "meaning_ur": "n واں تخمینہ"
+      }
+    ],
+    "explanation_ur": "یہ طریقہ کسی مساوات کی جڑ کا تخمینہ بار بار بہتر کر کے نکالتا ہے۔",
+    "example": {
+      "question": "f(x) = x² − 2، x₀ = 1 ہو تو x₁ کیا ہے؟",
+      "answer": "x₁ = 1 − (−1)/2 = 1.5"
+    }
+  },
+  {
+    "id": "F12-16",
+    "class": 12,
+    "unit_no": 9,
+    "unit_name": "Inverse Trigonometric Functions and Their Graphs",
+    "topic": "معکوس مثلثاتی شناخت",
+    "title_ur": "sin⁻¹x + cos⁻¹x",
+    "formula": "sin⁻¹x + cos⁻¹x = π/2",
+    "symbols": [
+      {
+        "symbol": "x",
+        "meaning_ur": "−1 ≤ x ≤ 1"
+      },
+      {
+        "symbol": "π/2",
+        "meaning_ur": "90°"
+      }
+    ],
+    "explanation_ur": "کسی عدد کے معکوس sine اور معکوس cosine کا مجموعہ ہمیشہ π/2 ہوتا ہے۔",
+    "example": {
+      "question": "sin⁻¹(1/2) + cos⁻¹(1/2) کیا ہے؟",
+      "answer": "π/2"
+    }
+  },
+  {
+    "id": "F12-17",
+    "class": 12,
+    "unit_no": 10,
+    "unit_name": "Solution of Trigonometric Equations",
+    "topic": "sine مساوات کا عمومی حل",
+    "title_ur": "sin x = sin α کا عمومی حل",
+    "formula": "x = nπ + (−1)ⁿ α ، جہاں n = 0, ±1, ±2, ...",
+    "symbols": [
+      {
+        "symbol": "α",
+        "meaning_ur": "بنیادی حل"
+      },
+      {
+        "symbol": "n",
+        "meaning_ur": "صحیح عدد"
+      }
+    ],
+    "explanation_ur": "sine مساوات کے لامتناہی حل اس فارمولے سے ملتے ہیں۔",
+    "example": {
+      "question": "sin x = 1/2 کا ایک حل x = π/6 ہے؛ عمومی حل لکھیں۔",
+      "answer": "x = nπ + (−1)ⁿ (π/6)"
+    }
+  }
+]

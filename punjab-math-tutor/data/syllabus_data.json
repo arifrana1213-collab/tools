@@ -1,0 +1,906 @@
+{
+  "session": "2026-27",
+  "annual_exam": 2027,
+  "classes": {
+    "9": {
+      "units": [
+        {
+          "unit_no": 1,
+          "unit_name": "Real Numbers",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 2,
+          "unit_name": "Logarithms",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 3,
+          "unit_name": "Sets and Functions",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 4,
+          "unit_name": "Factorization and Algebraic Manipulation",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 5,
+          "unit_name": "Linear Equations and Inequalities",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 6,
+          "unit_name": "Trigonometry",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 7,
+          "unit_name": "Coordinate Geometry",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 8,
+          "unit_name": "Logic",
+          "exam_2027_status": "Entire unit excluded"
+        },
+        {
+          "unit_no": 9,
+          "unit_name": "Similar Figures",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 10,
+          "unit_name": "Graphs of Functions",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 11,
+          "unit_name": "Loci and Construction",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 12,
+          "unit_name": "Information Handling",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 13,
+          "unit_name": "Probability",
+          "exam_2027_status": "Partially excluded"
+        }
+      ],
+      "excluded": [
+        {
+          "unit_no": 1,
+          "content": "1.1 Introduction to Real Numbers",
+          "book_pages": "Pages 1–3",
+          "type": "Section"
+        },
+        {
+          "unit_no": 1,
+          "content": "1.3 Applications of Real Numbers in Daily Life",
+          "book_pages": "Pages 14–15",
+          "type": "Section"
+        },
+        {
+          "unit_no": 1,
+          "content": "1.3.1 Temperature Conversion; Example 10",
+          "book_pages": "Pages 15–16",
+          "type": "Example"
+        },
+        {
+          "unit_no": 1,
+          "content": "1.3.2 Profit and Loss; Examples 11–14",
+          "book_pages": "Pages 16–18",
+          "type": "Examples"
+        },
+        {
+          "unit_no": 1,
+          "content": "Exercise 1.3 — complete",
+          "book_pages": "Pages 18–19",
+          "type": "Exercise"
+        },
+        {
+          "unit_no": 1,
+          "content": "Review Exercise 1: Q3, Q8–Q10",
+          "book_pages": "Page 20 (revised)",
+          "type": "Review questions"
+        },
+        {
+          "unit_no": 2,
+          "content": "2.4 Laws of Logarithm; Examples 12–15",
+          "book_pages": "Pages 30–34",
+          "type": "Examples"
+        },
+        {
+          "unit_no": 2,
+          "content": "Exercise 2.4 — complete",
+          "book_pages": "Pages 34–35",
+          "type": "Exercise"
+        },
+        {
+          "unit_no": 2,
+          "content": "Review Exercise 2: Q1 (iv, ix, x); Q6 (ii, iii); Q7–Q10",
+          "book_pages": "Pages 35–36 (revised)",
+          "type": "Review questions"
+        },
+        {
+          "unit_no": 3,
+          "content": "Introduction",
+          "book_pages": "Page 37",
+          "type": "Section"
+        },
+        {
+          "unit_no": 3,
+          "content": "3.1 Mathematics as the Study of Patterns, Structures and Relationships (before basic definition of Set)",
+          "book_pages": "Pages 37–39",
+          "type": "Section"
+        },
+        {
+          "unit_no": 3,
+          "content": "Example 5",
+          "book_pages": "Page 51",
+          "type": "Example"
+        },
+        {
+          "unit_no": 3,
+          "content": "Exercise 3.2: Q9, Q11–Q13",
+          "book_pages": "Pages 54–55",
+          "type": "Exercise questions"
+        },
+        {
+          "unit_no": 3,
+          "content": "3.3 Binary Relations; Examples 7 and 8",
+          "book_pages": "Pages 55–56",
+          "type": "Section/examples"
+        },
+        {
+          "unit_no": 3,
+          "content": "3.3.1 Relation as Table, Ordered Pair and Graphs",
+          "book_pages": "Pages 56–57",
+          "type": "Section"
+        },
+        {
+          "unit_no": 3,
+          "content": "3.3.2 Functions and its Domain and Range; Example 9",
+          "book_pages": "Pages 57–59",
+          "type": "Section/example"
+        },
+        {
+          "unit_no": 3,
+          "content": "3.3.3 Notation of Function",
+          "book_pages": "Page 59",
+          "type": "Section"
+        },
+        {
+          "unit_no": 3,
+          "content": "3.3.4 Linear and Quadratic Functions; Examples 10 and 11",
+          "book_pages": "Pages 59–60",
+          "type": "Section/examples"
+        },
+        {
+          "unit_no": 3,
+          "content": "Exercise 3.3 — complete",
+          "book_pages": "Page 61",
+          "type": "Exercise"
+        },
+        {
+          "unit_no": 3,
+          "content": "Review Exercise 3: Q1 (vii–x), Q10–Q16",
+          "book_pages": "Pages 62–64",
+          "type": "Review questions"
+        },
+        {
+          "unit_no": 4,
+          "content": "4.4 Square Root of an Algebraic Expression; Examples 26 and 27",
+          "book_pages": "Pages 77–78",
+          "type": "Section/examples"
+        },
+        {
+          "unit_no": 4,
+          "content": "4.4.1 Real World Problems of Factorization; Examples 28–30",
+          "book_pages": "Pages 78–79",
+          "type": "Section/examples"
+        },
+        {
+          "unit_no": 4,
+          "content": "Exercise 4.4 — complete",
+          "book_pages": "Pages 79–80",
+          "type": "Exercise"
+        },
+        {
+          "unit_no": 4,
+          "content": "Review Exercise 4: Q1 (vi), Q4 and Q5",
+          "book_pages": "Page 81",
+          "type": "Review questions"
+        },
+        {
+          "unit_no": 5,
+          "content": "5.3 Feasible Solution; Example 6",
+          "book_pages": "Pages 91–92",
+          "type": "Section/example"
+        },
+        {
+          "unit_no": 5,
+          "content": "5.3.2 Maximum and Minimum Values of a Function in the Feasible Solution; Example 7",
+          "book_pages": "Pages 93–94",
+          "type": "Section/example"
+        },
+        {
+          "unit_no": 5,
+          "content": "Exercise 5.2 — complete",
+          "book_pages": "Pages 94–95",
+          "type": "Exercise"
+        },
+        {
+          "unit_no": 5,
+          "content": "Review Exercise 5: Q1 (vii, ix, x), Q3–Q5",
+          "book_pages": "Pages 95–96 (revised)",
+          "type": "Review questions"
+        },
+        {
+          "unit_no": 6,
+          "content": "Example 12",
+          "book_pages": "Page 109",
+          "type": "Example"
+        },
+        {
+          "unit_no": 6,
+          "content": "Exercise 6.3: Q10–Q12",
+          "book_pages": "Page 111",
+          "type": "Exercise questions"
+        },
+        {
+          "unit_no": 6,
+          "content": "Exercise 6.4: Q2 (vii, viii), Q3 (iii)",
+          "book_pages": "Page 113",
+          "type": "Exercise questions"
+        },
+        {
+          "unit_no": 6,
+          "content": "Exercise 6.5: Q5, Q6 and Q9",
+          "book_pages": "Pages 117–118",
+          "type": "Exercise questions"
+        },
+        {
+          "unit_no": 6,
+          "content": "6.6 Angle of Elevation and Angle of Depression; Examples 19 and 20",
+          "book_pages": "Pages 118–119",
+          "type": "Section/examples"
+        },
+        {
+          "unit_no": 6,
+          "content": "Exercise 6.6 — complete",
+          "book_pages": "Page 120",
+          "type": "Exercise"
+        },
+        {
+          "unit_no": 6,
+          "content": "Review Exercise 6: Q1 (iii), Q3 (iii–vi), Q5 and Q6",
+          "book_pages": "Pages 121–122 (revised)",
+          "type": "Review questions"
+        },
+        {
+          "unit_no": 7,
+          "content": "Exercise 7.1: Q6, Q9 and Q10",
+          "book_pages": "Page 128",
+          "type": "Exercise questions"
+        },
+        {
+          "unit_no": 7,
+          "content": "Exercise 7.2: Q2 (iii, iv), Q12 and Q13",
+          "book_pages": "Pages 140–141",
+          "type": "Exercise questions"
+        },
+        {
+          "unit_no": 7,
+          "content": "7.3 Applications of Coordinate Geometry in Real Life Situations; Examples 14–20",
+          "book_pages": "Pages 141–144",
+          "type": "Section/examples"
+        },
+        {
+          "unit_no": 7,
+          "content": "Exercise 7.3 — complete",
+          "book_pages": "Pages 144–145",
+          "type": "Exercise"
+        },
+        {
+          "unit_no": 7,
+          "content": "Review Exercise 7: Q4–Q10",
+          "book_pages": "Page 146",
+          "type": "Review questions"
+        },
+        {
+          "unit_no": 8,
+          "content": "Entire Unit 8 — Logic",
+          "book_pages": "Entire unit",
+          "type": "Entire unit"
+        },
+        {
+          "unit_no": 9,
+          "content": "Exercise 9.1: Q8 and Q9",
+          "book_pages": "Page 166",
+          "type": "Exercise questions"
+        },
+        {
+          "unit_no": 9,
+          "content": "Exercise 9.2: Q5 and Q8",
+          "book_pages": "Page 172",
+          "type": "Exercise questions"
+        },
+        {
+          "unit_no": 9,
+          "content": "9.4 Geometrical Properties of Polygon and its Applications",
+          "book_pages": "Page 177",
+          "type": "Section"
+        },
+        {
+          "unit_no": 9,
+          "content": "9.4.1 Geometrical Properties of Regular Polygon",
+          "book_pages": "Pages 177–178",
+          "type": "Section"
+        },
+        {
+          "unit_no": 9,
+          "content": "9.4.2 Geometrical Properties of Triangle",
+          "book_pages": "Page 178",
+          "type": "Section"
+        },
+        {
+          "unit_no": 9,
+          "content": "9.4.3 Geometrical Properties of Parallelogram; Example 13",
+          "book_pages": "Page 178",
+          "type": "Section/example"
+        },
+        {
+          "unit_no": 9,
+          "content": "9.4.4 Applications of Polygon; Examples 14–18",
+          "book_pages": "Pages 179–181",
+          "type": "Section/examples"
+        },
+        {
+          "unit_no": 9,
+          "content": "Exercise 9.4 — complete",
+          "book_pages": "Page 182",
+          "type": "Exercise"
+        },
+        {
+          "unit_no": 9,
+          "content": "Review Exercise 9: Q1 (iv, vi–x), Q2, Q4, Q7–Q9",
+          "book_pages": "Pages 183–184 (revised)",
+          "type": "Review questions"
+        },
+        {
+          "unit_no": 10,
+          "content": "10.2 Exponential Growth / Decay of a Practical Phenomenon through its Graph; Example 12",
+          "book_pages": "Pages 193–194",
+          "type": "Section/example"
+        },
+        {
+          "unit_no": 10,
+          "content": "10.2.1 Gradients of Curves by Drawing Tangents; Example 13",
+          "book_pages": "Page 194",
+          "type": "Section/example"
+        },
+        {
+          "unit_no": 10,
+          "content": "10.2.2 Applications of Graph in Real Life; Examples 14 and 15",
+          "book_pages": "Pages 195–196",
+          "type": "Section/examples"
+        },
+        {
+          "unit_no": 10,
+          "content": "Exercise 10.2 — complete",
+          "book_pages": "Page 197",
+          "type": "Exercise"
+        },
+        {
+          "unit_no": 10,
+          "content": "Review Exercise 10: Q3, Q5–Q7",
+          "book_pages": "Page 199",
+          "type": "Review questions"
+        },
+        {
+          "unit_no": 11,
+          "content": "11.5.2 Intersection of Loci; Examples 10–12",
+          "book_pages": "Pages 209–211",
+          "type": "Section/examples"
+        },
+        {
+          "unit_no": 11,
+          "content": "11.6 Real Life Application of Loci",
+          "book_pages": "Page 211",
+          "type": "Section"
+        },
+        {
+          "unit_no": 11,
+          "content": "Exercise 11.2 — complete",
+          "book_pages": "Pages 212–213",
+          "type": "Exercise"
+        },
+        {
+          "unit_no": 11,
+          "content": "Review Exercise 11: Q1 (x), Q2–Q8",
+          "book_pages": "Page 214 (revised)",
+          "type": "Review questions"
+        },
+        {
+          "unit_no": 12,
+          "content": "Exercise 12.1: Q8",
+          "book_pages": "Page 224",
+          "type": "Exercise question"
+        },
+        {
+          "unit_no": 12,
+          "content": "12.2.4 Weighted Mean; Examples 19 and 20",
+          "book_pages": "Pages 234–235",
+          "type": "Section/examples"
+        },
+        {
+          "unit_no": 12,
+          "content": "Exercise 12.2: Q11 (ii), Q13–Q20",
+          "book_pages": "Pages 238–239 (revised)",
+          "type": "Exercise questions"
+        },
+        {
+          "unit_no": 12,
+          "content": "Review Exercise 12: Q7 and Q12",
+          "book_pages": "Pages 241–242",
+          "type": "Review questions"
+        },
+        {
+          "unit_no": 13,
+          "content": "13.6 Expected Frequency; Example 11",
+          "book_pages": "Page 255",
+          "type": "Section/example"
+        },
+        {
+          "unit_no": 13,
+          "content": "13.7 Real Life Application on Expected Frequency; Examples 12 and 13",
+          "book_pages": "Pages 255–256",
+          "type": "Section/examples"
+        },
+        {
+          "unit_no": 13,
+          "content": "Exercise 13.2: Q5–Q8",
+          "book_pages": "Page 257",
+          "type": "Exercise questions"
+        },
+        {
+          "unit_no": 13,
+          "content": "Review Exercise 13: Q1 (v), Q2 (ii), Q3–Q7",
+          "book_pages": "Pages 258–259",
+          "type": "Review questions"
+        }
+      ],
+      "exam_pattern": [
+        {
+          "component": "Paper total",
+          "pattern": "75 marks"
+        },
+        {
+          "component": "Objective",
+          "pattern": "15 MCQs; 20 minutes"
+        },
+        {
+          "component": "Subjective total",
+          "pattern": "60 marks; 2 hours 10 minutes"
+        },
+        {
+          "component": "Q2",
+          "pattern": "Any 6 of 9 short questions; Chapters 1–5 distribution: two each from Ch. 1–4 and one from Ch. 5"
+        },
+        {
+          "component": "Q3",
+          "pattern": "Any 6 of 9 short questions; three each from Chapters 6, 7 and 9"
+        },
+        {
+          "component": "Q4",
+          "pattern": "Any 6 of 9 short questions; two each from Chapters 10, 11 and 13; three from Chapter 12"
+        },
+        {
+          "component": "Q5(a)/(b)",
+          "pattern": "Long parts from Chapters 1 and 2"
+        },
+        {
+          "component": "Q6(a)/(b)",
+          "pattern": "Long parts from Chapters 3 and 4"
+        },
+        {
+          "component": "Q7(a)/(b)",
+          "pattern": "Long parts from Chapters 5 and 6"
+        },
+        {
+          "component": "Q8(a)/(b)",
+          "pattern": "One part from Chapter 7 or 10; other from Chapter 9"
+        },
+        {
+          "component": "Q9(a)/(b)",
+          "pattern": "One part from Chapter 12; other from Chapter 11 or 13"
+        }
+      ]
+    },
+    "10": {
+      "units": [
+        {
+          "unit_no": 1,
+          "unit_name": "Complex Numbers",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 2,
+          "unit_name": "Quadratic Equations and Inequalities",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 3,
+          "unit_name": "Matrices and Determinants",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 4,
+          "unit_name": "Functions and Graphs",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 5,
+          "unit_name": "Algebraic Fractions",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 6,
+          "unit_name": "Vectors in Plane",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 7,
+          "unit_name": "Trigonometry",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 8,
+          "unit_name": "Chords and Arcs of a Circle",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 9,
+          "unit_name": "Tangent and Angles of a Circle",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 10,
+          "unit_name": "Practical Geometry of Circles",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 11,
+          "unit_name": "Information Handling",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 12,
+          "unit_name": "Probability",
+          "exam_2027_status": "Partially excluded"
+        }
+      ],
+      "excluded": [
+        {
+          "unit_no": 1,
+          "content": "Complex conjugate properties 1–4 with proofs; Examples 11–14 (pp. 11–13); modulus properties 1–3 with proofs; Examples 15–16 (pp. 14–16); Ex 1.3 Q2–4 (p.16); simultaneous linear equations with complex coefficients Example 21 (p.19); Ex 1.4 Q2 complete (p.20); Review 1 Q5,8 (p.21)."
+        },
+        {
+          "unit_no": 2,
+          "content": "Graphical solution of quadratic equations Example 5 (pp.27–28); Ex 2.1 Q5 (p.29); graphical intersections Example 8 (p.31); Ex 2.2 Q3 (p.32); Examples 12–13 (pp.35–36); Ex 2.3 Q4,8,9 (p.36); quadratic inequalities Examples 16–17 and Ex 2.5 complete (pp.39–41); real-world applications Examples 19–21 and Ex 2.7 complete (pp.43–45)."
+        },
+        {
+          "unit_no": 3,
+          "content": "Associative and distributive laws of matrix multiplication (pp.62–64); Ex 3.4 Q2(ii,iii,v) (p.65); inverse matrix challenge (AB)^−1=B^−1A^−1 (p.67); Ex 3.5 Q8 (p.70); real-world matrix applications Examples 12–13 and role of mathematics in scientific/technological advancement (pp.75–77); Ex 3.6 Q3–9 (pp.78–79); Review 3 Q3(iii,iv,v,viii), Q6–8 (p.80)."
+        },
+        {
+          "unit_no": 4,
+          "content": "Real-life function problems Examples 15–18 (pp.92–93); Ex 4.3 complete (p.94); Review 4 Q9–11 (p.96)."
+        },
+        {
+          "unit_no": 5,
+          "content": "Exponential equations, reciprocal equations and product-form equation types; Examples 11–13 (pp.103–106); Ex 5.4 Q1(iv–xii) (pp.106–107); real-world problems Examples 14–15 (pp.107–108); Ex 5.5 complete (pp.108–109); Review 5 Q1(vii,viii), Q4(iii–vii), Q5–7 (p.110)."
+        },
+        {
+          "unit_no": 6,
+          "content": "Translation by vector Example 9 (pp.119–120); geometric vector problems Examples 10–13 (pp.120–122); Ex 6.3 complete (pp.122–123); Review 6 Q1(vii), Q6–10 (p.124)."
+        },
+        {
+          "unit_no": 7,
+          "content": "3D trigonometric problems Examples 8–9 (pp.134–135); Ex 7.3 Q1–5 (pp.136–137); three-figure bearing Examples 12–14 (pp.138–139); Ex 7.4 complete (pp.139–140); Review 7 Q1(ix,x), Q4–7 (p.142)."
+        },
+        {
+          "unit_no": 8,
+          "content": "Congruent arcs, chords and central angles theorems (Sections 8.1.6–8.1.9), Examples 8–11 (pp.151–152); Ex 8.2 complete (p.153); Review 8 Q4–8 (p.154)."
+        },
+        {
+          "unit_no": 9,
+          "content": "Ex 9.1 Q4,5,9,10 (p.160); Ex 9.2 Q4–7 (p.165); Review 9 Q4–7 (pp.166–167)."
+        },
+        {
+          "unit_no": 10,
+          "content": "Constructing a circle without finding its centre when an arc is given (pp.170–171); Ex 10.1 Q4,7 (p.171); Ex 10.2 Q1–4 (p.174); Review 10 Q5,6 (p.175)."
+        },
+        {
+          "unit_no": 11,
+          "content": "Ogive/cumulative frequency polygon and construction steps (p.178); Examples 2–3 (pp.179–181); Ex 11.1 Q1,2,3,5,8,9 (pp.186–187); grouped-data variance and standard deviation Example 11 (p.191); Ex 11.2 Q6,7,10,13(ii,iii) (pp.193–194); Review 11 Q2,4,6,9 (pp.194–195)."
+        },
+        {
+          "unit_no": 12,
+          "content": "Addition law for non-mutually exclusive events Examples 8,10 (pp.205–207); Ex 12.2 Q1,2,7,9,13,14 (pp.207–208); multiplication law (independent/dependent/conditional probability) Examples 11–13 (pp.208–209); Ex 12.3 complete (p.210); Review 12 Q3–6 (p.211)."
+        }
+      ],
+      "exam_pattern": [
+        {
+          "Class": "10",
+          "Marks": 75,
+          "Time": "2 hours 30 minutes",
+          "Objective": "15 MCQs (20 min)",
+          "Subjective": "60 marks (2h10)",
+          "Pattern": "MCQs: one each Units 1–8,10; two each 9,11,12. Q2: 6/9 short from Units 1–4. Q3: 6/9 from Units 5–8. Q4: 6/9 from Units 9–12. Long-question pattern in official notification."
+        }
+      ]
+    },
+    "11": {
+      "units": [
+        {
+          "unit_no": 1,
+          "unit_name": "Complex Numbers",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 2,
+          "unit_name": "Functions and Graphs",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 3,
+          "unit_name": "Theory of Quadratic Functions",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 4,
+          "unit_name": "Matrices and Determinants",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 5,
+          "unit_name": "Partial Fractions",
+          "exam_2027_status": "Retained in full"
+        },
+        {
+          "unit_no": 6,
+          "unit_name": "Sequences and Series",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 7,
+          "unit_name": "Permutations and Combinations",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 8,
+          "unit_name": "Mathematical Induction and Binomial Theorem",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 9,
+          "unit_name": "Division of Polynomials",
+          "exam_2027_status": "Retained in full"
+        },
+        {
+          "unit_no": 10,
+          "unit_name": "Trigonometric Identities",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 11,
+          "unit_name": "Trigonometric Functions and their Graphs",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 12,
+          "unit_name": "Limit and Continuity",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 13,
+          "unit_name": "Differentiations",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 14,
+          "unit_name": "Vectors in Space",
+          "exam_2027_status": "Partially excluded"
+        }
+      ],
+      "excluded": [
+        {
+          "unit_no": 1,
+          "content": "Polar form and operations in polar form; Examples 12–16 (pp.15–18); real-world complex numbers Examples 17–18 (pp.19–20); Ex 1.5 Q2–22 (pp.20–21)."
+        },
+        {
+          "unit_no": 2,
+          "content": "Real-life applications Examples 12–13 (pp.31–32); Ex 2.2 Q4–5 (p.33)."
+        },
+        {
+          "unit_no": 3,
+          "content": "Real-world quadratic equations/inequalities Examples 9–10 (pp.41–42); Ex 3.2 Q2–7 (p.43)."
+        },
+        {
+          "unit_no": 4,
+          "content": "Elementary row operations (p.61); echelon/reduced echelon forms Examples 8–10 (pp.62–64); non-homogeneous systems Example 11 (pp.64–67); homogeneous systems Examples 14–15 (pp.71–74); real-world applications Examples 16–17 (pp.74–76); Ex 4.3 Q1,2,5–11 (pp.76–77)."
+        },
+        {
+          "unit_no": 5,
+          "content": "No deletions. Complete unit retained."
+        },
+        {
+          "unit_no": 6,
+          "content": "Ex 6.2 Q20–23 (p.94); Ex 6.3 Q6 (p.95); Ex 6.4 Q17–19 (p.99); Ex 6.5 Q7–10,14 (p.102); Ex 6.6 Q7–8 (p.104); Ex 6.7 Q6 (p.105); arithmetico-geometric progression 6.8 Examples 19–21 and Ex 6.8 complete (pp.106–110); Ex 6.9 Q13–18 (p.114); real-life applications 6.11 Examples 27–31 and Ex 6.11 complete (pp.117–122)."
+        },
+        {
+          "unit_no": 7,
+          "content": "Ex 7.2 Q6,9,11 (p.129); Ex 7.3 Q9–11 (p.132); Ex 7.4 Q4–6,17,18 (pp.138–139)."
+        },
+        {
+          "unit_no": 8,
+          "content": "Entire unit deleted/excluded."
+        },
+        {
+          "unit_no": 9,
+          "content": "No deletions. Complete unit retained."
+        },
+        {
+          "unit_no": 10,
+          "content": "Triple-angle identities 10.6 (pp.192–193); Ex 10.3 Q2(viii,ix,x,xii), Q5 (pp.194–195); Ex 10.4 Q6–10 (p.199)."
+        },
+        {
+          "unit_no": 11,
+          "content": "Graphs of trigonometric functions, sin x, cos x, tan x (pp.205–210); Ex 11.2 complete (p.211)."
+        },
+        {
+          "unit_no": 12,
+          "content": "Real-world applications of transcendental functions to limits/continuity 12.4 Examples 14–17 (pp.234–235); Ex 12.3 complete (pp.235–236)."
+        },
+        {
+          "unit_no": 13,
+          "content": "Applications of differentiation 13.7 Examples 12–15 (pp.255–256); Ex 13.3 complete (pp.256–257)."
+        },
+        {
+          "unit_no": 14,
+          "content": "Ex 14.1 Q9–10 (p.266); Ex 14.2 Q7,8,12 (p.274); scalar triple product 14.4 Examples 23–31 (pp.283–288); Ex 14.4 complete (pp.289–290)."
+        }
+      ],
+      "exam_pattern": [
+        {
+          "Class": "11",
+          "Marks": 100,
+          "Time": "3 hours",
+          "Objective": "20 MCQs (30 min)",
+          "Subjective": "80 marks (2h30)",
+          "Pattern": "MCQs from all textbook units except excluded Unit 8. Q2: 8/12 short Units 1–5. Q3: 8/12 short Units 6,7,9,10. Q4: 9/13 short Units 11–14. Five long questions; attempt any 3; each has two 5-mark parts."
+        }
+      ]
+    },
+    "12": {
+      "units": [
+        {
+          "unit_no": 1,
+          "unit_name": "Graphical Representation of Functions",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 2,
+          "unit_name": "Further Differentiation",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 3,
+          "unit_name": "Integration",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 4,
+          "unit_name": "Differential Equations",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 5,
+          "unit_name": "Analytical Geometry",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 6,
+          "unit_name": "Conics",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 7,
+          "unit_name": "Kinematics",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 8,
+          "unit_name": "Numerical Solutions of Nonlinear Equations",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 9,
+          "unit_name": "Inverse Trigonometric Functions and Their Graphs",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 10,
+          "unit_name": "Solution of Trigonometric Equations",
+          "exam_2027_status": "Partially excluded"
+        },
+        {
+          "unit_no": 11,
+          "unit_name": "Vector Valued Functions and their Derivatives",
+          "exam_2027_status": "Partially excluded"
+        }
+      ],
+      "excluded": [
+        {
+          "unit_no": 1,
+          "content": "Example 3 (p.3); Ex 1.1 Q1(v), Q2 (p.4); selected exponential-function monotonicity and horizontal-asymptote material, Examples 6–7 (pp.7–8); hyperbolic graphs (pp.10–12); Ex 1.2 Q1–4,6 (pp.14–15); logarithmic graph behaviour; Ex 1.3 Q1,3,5,7–9 (pp.23–24); Example 20 and Ex 1.4 Q1(iii,v), Q2(v,vi) (pp.27–28); real-life exponential/logarithmic applications Examples 21–27 and Ex 1.5 Q4,7,8,11,12 (pp.28–33)."
+        },
+        {
+          "unit_no": 2,
+          "content": "Ex 2.3 Q2,6 (pp.47–48); Ex 2.4 Q1(iv), Q2(iv,v), Q3,5 (pp.55–56); Ex 2.5 Q2(b), Q3(ii), Q4(i) (p.59); Ex 2.6 Q2(ii), Q3(i,iii), Q5 (p.64); Ex 2.7 Q1,4,5,7 (p.70)."
+        },
+        {
+          "unit_no": 3,
+          "content": "Examples 11–12 (pp.75–76); Ex 3.1 Q3(viii,ix,x,xii) (pp.76–77); Ex 3.2 Q1(iii,v,viii), Q2(v,ix,xi,xiii,xiv) (p.84); integration by parts Examples 35,38,39 (pp.86–89); Ex 3.3 Q11,15,16,20,23 (p.90); Ex 3.4 Q4–6,9,12–15 (p.94); definite integral Examples 49–56 (pp.98–101); Ex 3.5 selected questions (pp.101–103); Ex 3.6 Q2,3(iii,iv),11–15 (pp.114–115); Ex 3.7 Q1,2,7,10–12 (pp.121–123)."
+        },
+        {
+          "unit_no": 4,
+          "content": "Ex 4.1 Q1(v), Q2–6 from 4.2.4 Flow of Electricity in Series Circuits (pp.128–129); real-life first-order differential equation applications 4.5 Examples 8–12 (pp.138–142); Ex 4.3 Q5–10 (p.143)."
+        },
+        {
+          "unit_no": 5,
+          "content": "Ex 5.1 Q4,5,7(vi),8,11 (p.158); Ex 5.2 Q6,7,9 (p.162); Ex 5.3 Q11,12 (p.166)."
+        },
+        {
+          "unit_no": 6,
+          "content": "Circle Examples 8–9 (pp.175–176); Ex 6.1 Q4,8,10,12 (p.177); tangent and normal Example 14 (pp.183–184); Ex 6.2 Q5,6 (p.187); Ex 6.3 Q5–7 (pp.192–193); Ex 6.4 Q5–7,11–13 (pp.202–203); Ex 6.5 Q3,6,9,11,12,14,18–20 (pp.215–216); Ex 6.6 Q6–11 (pp.221–222)."
+        },
+        {
+          "unit_no": 7,
+          "content": "Ex 7 Q1–5 (p.235)."
+        },
+        {
+          "unit_no": 8,
+          "content": "Ex 8.2 Q1(i,iii), Q2(ii,iii), Q3(iv,v) (pp.248–249); Ex 8.3 Q1,2,7,8 (p.253); Ex 8.4 complete (p.258)."
+        },
+        {
+          "unit_no": 9,
+          "content": "Graphs of inverse trigonometric functions, Figures 9.1–9.15 (pp.259–269); Ex 9.2 Q11–13,17,18,20,21 (pp.277–278)."
+        },
+        {
+          "unit_no": 10,
+          "content": "Ex 10.1 Q14,19–24 (p.283); Ex 10.2 Q1–5 (p.288)."
+        },
+        {
+          "unit_no": 11,
+          "content": "Ex 11.3 complete (pp.297–298)."
+        }
+      ],
+      "exam_pattern": [
+        {
+          "Class": "12",
+          "Marks": 100,
+          "Time": "3 hours",
+          "Objective": "20 MCQs",
+          "Subjective": "80 marks",
+          "Pattern": "MCQs distribution: U1=2,U2=3,U3=3,U4=1,U5=2,U6=2,U7=2,U8=1,U9=1,U10=2,U11=1. Three short-question sections and five long questions; attempt any three."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,770 @@
+[
+  {
+    "id": "M9-01",
+    "class": 9,
+    "unit_no": 1,
+    "topic": "مربع کا فارمولا",
+    "question": "(2 + 3)² کی قیمت کیا ہے؟",
+    "options": [
+      "25",
+      "13",
+      "10",
+      "19"
+    ],
+    "answer": 0,
+    "explanation_ur": "(2 + 3)² = 5² = 25۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M9-02",
+    "class": 9,
+    "unit_no": 2,
+    "topic": "لوگارتھم",
+    "question": "log 1000 کی قیمت کیا ہے؟",
+    "options": [
+      "10",
+      "2",
+      "3",
+      "100"
+    ],
+    "answer": 2,
+    "explanation_ur": "10³ = 1000، اس لیے log 1000 = 3۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M9-03",
+    "class": 9,
+    "unit_no": 2,
+    "topic": "لوگارتھم کے قوانین",
+    "question": "log 2 + log 5 کی قیمت کیا ہے؟",
+    "options": [
+      "3",
+      "1",
+      "7",
+      "10"
+    ],
+    "answer": 1,
+    "explanation_ur": "log 2 + log 5 = log(2 × 5) = log 10 = 1۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M9-04",
+    "class": 9,
+    "unit_no": 3,
+    "topic": "سیٹ",
+    "question": "اگر n(A) = 6، n(B) = 5 اور n(A ∩ B) = 2 ہو تو n(A ∪ B) کیا ہے؟",
+    "options": [
+      "4",
+      "9",
+      "11",
+      "13"
+    ],
+    "answer": 1,
+    "explanation_ur": "n(A ∪ B) = 6 + 5 − 2 = 9۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M9-05",
+    "class": 9,
+    "unit_no": 4,
+    "topic": "تجزیہ",
+    "question": "x² − 9 کی تجزیہ کیا ہے؟",
+    "options": [
+      "(x − 9)(x + 1)",
+      "(x − 3)²",
+      "(x − 3)(x + 3)",
+      "(x + 3)²"
+    ],
+    "answer": 2,
+    "explanation_ur": "x² − 9 = x² − 3² = (x − 3)(x + 3)۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M9-06",
+    "class": 9,
+    "unit_no": 5,
+    "topic": "خطی مساوات",
+    "question": "3x − 7 = 8 حل کریں۔ x کی قیمت کیا ہے؟",
+    "options": [
+      "1",
+      "5",
+      "3",
+      "15"
+    ],
+    "answer": 1,
+    "explanation_ur": "3x = 15، اس لیے x = 5۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M9-07",
+    "class": 9,
+    "unit_no": 6,
+    "topic": "مثلثاتی نسبتیں",
+    "question": "sin 30° کی قیمت کیا ہے؟",
+    "options": [
+      "√3/2",
+      "1",
+      "1/2",
+      "√3"
+    ],
+    "answer": 2,
+    "explanation_ur": "sin 30° = 1/2۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M9-08",
+    "class": 9,
+    "unit_no": 6,
+    "topic": "فیثاغورث کا نظریہ",
+    "question": "قائمہ زاویہ مثلث کی ضلعیں 6 اور 8 ہوں تو وتر کیا ہے؟",
+    "options": [
+      "14",
+      "12",
+      "8",
+      "10"
+    ],
+    "answer": 3,
+    "explanation_ur": "وتر = √(36 + 64) = √100 = 10۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M9-09",
+    "class": 9,
+    "unit_no": 7,
+    "topic": "ڈھلوان",
+    "question": "نقطوں (2, 3) اور (6, 11) سے گزرنے والے خط کی ڈھلوان کیا ہے؟",
+    "options": [
+      "2",
+      "1/2",
+      "4",
+      "8"
+    ],
+    "answer": 0,
+    "explanation_ur": "m = (11 − 3)/(6 − 2) = 8/4 = 2۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M9-10",
+    "class": 9,
+    "unit_no": 7,
+    "topic": "فاصلہ",
+    "question": "نقطوں (0, 0) اور (6, 8) کے درمیان فاصلہ کیا ہے؟",
+    "options": [
+      "14",
+      "12",
+      "48",
+      "10"
+    ],
+    "answer": 3,
+    "explanation_ur": "فاصلہ = √(36 + 64) = √100 = 10۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M9-11",
+    "class": 9,
+    "unit_no": 12,
+    "topic": "اوسط",
+    "question": "اعداد 5، 10، 15 کا حسابی اوسط کیا ہے؟",
+    "options": [
+      "15",
+      "5",
+      "30",
+      "10"
+    ],
+    "answer": 3,
+    "explanation_ur": "اوسط = (5 + 10 + 15)/3 = 30/3 = 10۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M9-12",
+    "class": 9,
+    "unit_no": 13,
+    "topic": "احتمال",
+    "question": "ایک پاسہ پھینکنے پر جفت عدد آنے کا احتمال کیا ہے؟",
+    "options": [
+      "1/3",
+      "1/6",
+      "2/3",
+      "1/2"
+    ],
+    "answer": 3,
+    "explanation_ur": "جفت اعداد 2، 4، 6 ہیں، یعنی 3 میں سے 6 نتائج، اس لیے احتمال 3/6 = 1/2۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M10-01",
+    "class": 10,
+    "unit_no": 1,
+    "topic": "تخیلی اعداد",
+    "question": "i³ کی قیمت کیا ہے؟",
+    "options": [
+      "i",
+      "−i",
+      "1",
+      "−1"
+    ],
+    "answer": 1,
+    "explanation_ur": "i³ = i² × i = (−1) × i = −i۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M10-02",
+    "class": 10,
+    "unit_no": 2,
+    "topic": "دو درجی مساوات",
+    "question": "مساوات x² − 3x + 2 = 0 کی جڑیں کیا ہیں؟",
+    "options": [
+      "1 اور −2",
+      "2 اور 3",
+      "1 اور 2",
+      "−1 اور −2"
+    ],
+    "answer": 2,
+    "explanation_ur": "x² − 3x + 2 = (x − 1)(x − 2)، اس لیے جڑیں 1 اور 2 ہیں۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M10-03",
+    "class": 10,
+    "unit_no": 2,
+    "topic": "ممیز",
+    "question": "مساوات x² + 6x + 9 = 0 کا ممیز کیا ہے؟",
+    "options": [
+      "36",
+      "−36",
+      "0",
+      "12"
+    ],
+    "answer": 2,
+    "explanation_ur": "D = 36 − 4×1×9 = 36 − 36 = 0۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M10-04",
+    "class": 10,
+    "unit_no": 3,
+    "topic": "ڈیٹرمیننٹ",
+    "question": "میٹرکس [[3, 1], [2, 4]] کا ڈیٹرمیننٹ کیا ہے؟",
+    "options": [
+      "12",
+      "14",
+      "10",
+      "2"
+    ],
+    "answer": 2,
+    "explanation_ur": "det = 3×4 − 1×2 = 12 − 2 = 10۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M10-05",
+    "class": 10,
+    "unit_no": 3,
+    "topic": "معکوس میٹرکس",
+    "question": "اگر کسی مربع میٹرکس کا ڈیٹرمیننٹ صفر ہو تو اس کے معکوس کے بارے میں کیا درست ہے؟",
+    "options": [
+      "معکوس خود میٹرکس ہوتا ہے",
+      "معکوس موجود نہیں ہوتا",
+      "معکوس صفر میٹرکس ہوتا ہے",
+      "معکوس ہمیشہ موجود ہوتا ہے"
+    ],
+    "answer": 1,
+    "explanation_ur": "معکوس صرف اس وقت موجود ہوتا ہے جب ڈیٹرمیننٹ صفر نہ ہو۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M10-06",
+    "class": 10,
+    "unit_no": 4,
+    "topic": "خط کی مساوات",
+    "question": "خط y = 2x + 1 کی ڈھلوان کیا ہے؟",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "1/2"
+    ],
+    "answer": 1,
+    "explanation_ur": "y = mx + c میں m ڈھلوان ہے، یہاں m = 2۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M10-07",
+    "class": 10,
+    "unit_no": 6,
+    "topic": "ویکٹر",
+    "question": "ویکٹر (6, 8) کی مقدار کیا ہے؟",
+    "options": [
+      "10",
+      "14",
+      "48",
+      "2"
+    ],
+    "answer": 0,
+    "explanation_ur": "|a| = √(36 + 64) = 10۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M10-08",
+    "class": 10,
+    "unit_no": 7,
+    "topic": "مثلث کا رقبہ",
+    "question": "مثلث کی دو ضلعیں 5 اور 6 ہوں اور ان کے درمیان زاویہ 90° ہو تو رقبہ کیا ہے؟",
+    "options": [
+      "7.5",
+      "15",
+      "30",
+      "11"
+    ],
+    "answer": 1,
+    "explanation_ur": "رقبہ = (1/2) × 5 × 6 × sin 90° = 15۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M10-09",
+    "class": 10,
+    "unit_no": 11,
+    "topic": "تغیر",
+    "question": "اگر معیاری انحراف 3 ہو تو تغیر (variance) کیا ہے؟",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "√3"
+    ],
+    "answer": 2,
+    "explanation_ur": "تغیر = (معیاری انحراف)² = 3² = 9۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M10-10",
+    "class": 10,
+    "unit_no": 12,
+    "topic": "آزاد واقعات",
+    "question": "دو آزاد واقعات A اور B کے لیے P(A) = 0.3 اور P(B) = 0.5 ہو تو P(A ∩ B) کیا ہے؟",
+    "options": [
+      "0.8",
+      "0.15",
+      "0.2",
+      "0.35"
+    ],
+    "answer": 1,
+    "explanation_ur": "آزاد واقعات کے لیے P(A ∩ B) = 0.3 × 0.5 = 0.15۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M10-11",
+    "class": 10,
+    "unit_no": 2,
+    "topic": "جڑوں کا مجموعہ",
+    "question": "مساوات x² − 5x + 6 = 0 کی جڑوں کا مجموعہ کیا ہے؟",
+    "options": [
+      "−5",
+      "6",
+      "5",
+      "−6"
+    ],
+    "answer": 2,
+    "explanation_ur": "جڑوں کا مجموعہ = −b/a = 5۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M10-12",
+    "class": 10,
+    "unit_no": 5,
+    "topic": "کسر الجبرا",
+    "question": "(x² − 1) / (x − 1) کو سادہ کریں (جب x ≠ 1)۔",
+    "options": [
+      "1",
+      "x + 1",
+      "x − 1",
+      "x² + 1"
+    ],
+    "answer": 1,
+    "explanation_ur": "(x² − 1) = (x − 1)(x + 1)، اس لیے (x − 1) کٹ کر x + 1 بچتا ہے۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M11-01",
+    "class": 11,
+    "unit_no": 1,
+    "topic": "مختلط عدد",
+    "question": "|5 − 12i| کی قیمت کیا ہے؟",
+    "options": [
+      "17",
+      "7",
+      "12",
+      "13"
+    ],
+    "answer": 3,
+    "explanation_ur": "|5 − 12i| = √(25 + 144) = √169 = 13۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M11-02",
+    "class": 11,
+    "unit_no": 6,
+    "topic": "حسابی سلسلہ",
+    "question": "حسابی سلسلہ 3، 7، 11، ... کی 10 ویں رقم کیا ہے؟",
+    "options": [
+      "43",
+      "35",
+      "31",
+      "39"
+    ],
+    "answer": 3,
+    "explanation_ur": "a₁₀ = 3 + 9×4 = 39۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M11-03",
+    "class": 11,
+    "unit_no": 6,
+    "topic": "ہندسی سلسلہ",
+    "question": "ہندسی سلسلہ 2، 6، 18، ... کی چوتھی رقم کیا ہے؟",
+    "options": [
+      "27",
+      "54",
+      "36",
+      "162"
+    ],
+    "answer": 1,
+    "explanation_ur": "a₄ = 2 × 3³ = 2 × 27 = 54۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M11-04",
+    "class": 11,
+    "unit_no": 6,
+    "topic": "حسابی سلسلے کا مجموعہ",
+    "question": "1 سے 20 تک قدرتی اعداد کا مجموعہ کیا ہے؟",
+    "options": [
+      "220",
+      "210",
+      "200",
+      "190"
+    ],
+    "answer": 1,
+    "explanation_ur": "S = (20/2)(1 + 20) = 10 × 21 = 210۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M11-05",
+    "class": 11,
+    "unit_no": 7,
+    "topic": "ترکیب",
+    "question": "⁵C₂ کی قیمت کیا ہے؟",
+    "options": [
+      "20",
+      "5",
+      "15",
+      "10"
+    ],
+    "answer": 3,
+    "explanation_ur": "⁵C₂ = 5!/(2!×3!) = 10۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M11-06",
+    "class": 11,
+    "unit_no": 7,
+    "topic": "ترتیب",
+    "question": "⁴P₂ کی قیمت کیا ہے؟",
+    "options": [
+      "24",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": 3,
+    "explanation_ur": "⁴P₂ = 4!/(4−2)! = 24/2 = 12۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M11-07",
+    "class": 11,
+    "unit_no": 10,
+    "topic": "مثلثاتی شناختیں",
+    "question": "sin 90° کی قیمت کیا ہے؟ (sin(30° + 60°) سے چیک کریں)",
+    "options": [
+      "0",
+      "1/2",
+      "√3/2",
+      "1"
+    ],
+    "answer": 3,
+    "explanation_ur": "sin(30° + 60°) = sin 90° = 1۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M11-08",
+    "class": 11,
+    "unit_no": 10,
+    "topic": "دوگنا زاویہ",
+    "question": "cos 90° کی قیمت کیا ہے؟ (cos 2×45° سے چیک کریں)",
+    "options": [
+      "1",
+      "−1",
+      "1/2",
+      "0"
+    ],
+    "answer": 3,
+    "explanation_ur": "cos 2A جب A = 45° ہو تو cos 90° = 0۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M11-09",
+    "class": 11,
+    "unit_no": 13,
+    "topic": "تفریق",
+    "question": "d/dx (x³) کیا ہے؟",
+    "options": [
+      "x²",
+      "3x",
+      "x³",
+      "3x²"
+    ],
+    "answer": 3,
+    "explanation_ur": "قوت کے قاعدے سے d/dx (x³) = 3x²۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M11-10",
+    "class": 11,
+    "unit_no": 13,
+    "topic": "تفریق",
+    "question": "d/dx (x² + 3x) کیا ہے؟",
+    "options": [
+      "2x",
+      "x + 3",
+      "2x² + 3",
+      "2x + 3"
+    ],
+    "answer": 3,
+    "explanation_ur": "d/dx (x²) = 2x اور d/dx (3x) = 3، اس لیے جواب 2x + 3۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M11-11",
+    "class": 11,
+    "unit_no": 3,
+    "topic": "جڑوں کی نوعیت",
+    "question": "مساوات x² − 4x + 3 = 0 کی جڑیں کیسی ہیں؟",
+    "options": [
+      "دو برابر جڑیں",
+      "مختلط جڑیں",
+      "کوئی حقیقی جڑ نہیں",
+      "دو مختلف حقیقی جڑیں"
+    ],
+    "answer": 3,
+    "explanation_ur": "ممیز = 16 − 12 = 4 > 0، اس لیے دو مختلف حقیقی جڑیں ہیں۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M11-12",
+    "class": 11,
+    "unit_no": 14,
+    "topic": "عددی حاصل ضرب",
+    "question": "ویکٹروں (1, 2) اور (3, 4) کا عددی حاصل ضرب (dot product) کیا ہے؟",
+    "options": [
+      "25",
+      "11",
+      "10",
+      "14"
+    ],
+    "answer": 1,
+    "explanation_ur": "(1×3) + (2×4) = 3 + 8 = 11۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M12-01",
+    "class": 12,
+    "unit_no": 2,
+    "topic": "تفریق",
+    "question": "d/dx (cos x) کیا ہے؟",
+    "options": [
+      "cos x",
+      "−sin x",
+      "sin x",
+      "−cos x"
+    ],
+    "answer": 1,
+    "explanation_ur": "cosine کی تفریق −sin x ہوتی ہے۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M12-02",
+    "class": 12,
+    "unit_no": 3,
+    "topic": "تکامل",
+    "question": "∫2x dx کیا ہے؟",
+    "options": [
+      "x² + C",
+      "2x² + C",
+      "x + C",
+      "2 + C"
+    ],
+    "answer": 0,
+    "explanation_ur": "∫2x dx = 2 × (x²/2) + C = x² + C۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M12-03",
+    "class": 12,
+    "unit_no": 3,
+    "topic": "معین تکامل",
+    "question": "∫₀¹ x dx کی قیمت کیا ہے؟",
+    "options": [
+      "1/2",
+      "1",
+      "2",
+      "0"
+    ],
+    "answer": 0,
+    "explanation_ur": "∫₀¹ x dx = [x²/2]₀¹ = 1/2۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M12-04",
+    "class": 12,
+    "unit_no": 3,
+    "topic": "تکامل",
+    "question": "∫eˣ dx کیا ہے؟",
+    "options": [
+      "eˣ + C",
+      "eˣ/x",
+      "x eˣ",
+      "ln x"
+    ],
+    "answer": 0,
+    "explanation_ur": "eˣ کا تکامل خود eˣ ہوتا ہے۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M12-05",
+    "class": 12,
+    "unit_no": 5,
+    "topic": "دائرہ",
+    "question": "دائرہ x² + y² = 16 کا رداس کیا ہے؟",
+    "options": [
+      "8",
+      "2",
+      "4",
+      "16"
+    ],
+    "answer": 2,
+    "explanation_ur": "r² = 16، اس لیے r = 4۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M12-06",
+    "class": 12,
+    "unit_no": 6,
+    "topic": "پیرابولا",
+    "question": "پیرابولا y² = 12x کا فوکس کیا ہے؟",
+    "options": [
+      "(3, 0)",
+      "(12, 0)",
+      "(0, 3)",
+      "(6, 0)"
+    ],
+    "answer": 0,
+    "explanation_ur": "4a = 12 ⇒ a = 3، اس لیے فوکس (3, 0) ہے۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M12-07",
+    "class": 12,
+    "unit_no": 7,
+    "topic": "حرکیات",
+    "question": "اگر مقام s = t² ہو تو t = 3 پر رفتار کیا ہے؟",
+    "options": [
+      "6",
+      "9",
+      "3",
+      "12"
+    ],
+    "answer": 0,
+    "explanation_ur": "v = ds/dt = 2t، t = 3 پر v = 6۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M12-08",
+    "class": 12,
+    "unit_no": 9,
+    "topic": "معکوس مثلثاتی تابع",
+    "question": "sin⁻¹(0) کی قیمت کیا ہے؟",
+    "options": [
+      "0",
+      "π/2",
+      "π",
+      "1"
+    ],
+    "answer": 0,
+    "explanation_ur": "sin 0 = 0، اس لیے sin⁻¹(0) = 0۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M12-09",
+    "class": 12,
+    "unit_no": 10,
+    "topic": "مثلثاتی مساوات",
+    "question": "sin x = 0 کا عمومی حل کیا ہے؟",
+    "options": [
+      "x = nπ",
+      "x = 2nπ",
+      "x = nπ + π/2",
+      "x = π/2"
+    ],
+    "answer": 0,
+    "explanation_ur": "sin x = 0 جب x = 0، π، 2π، ... ہو، یعنی x = nπ۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M12-10",
+    "class": 12,
+    "unit_no": 2,
+    "topic": "تفریق",
+    "question": "d/dx (ln x) کیا ہے؟",
+    "options": [
+      "1/x",
+      "x",
+      "ln x",
+      "eˣ"
+    ],
+    "answer": 0,
+    "explanation_ur": "قدرتی لوگارتھم کی تفریق 1/x ہوتی ہے۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M12-11",
+    "class": 12,
+    "unit_no": 8,
+    "topic": "نیوٹن ریفسن طریقہ",
+    "question": "f(x) = x² − 2 اور x₀ = 1 ہو تو نیوٹن ریفسن سے x₁ کیا ہے؟",
+    "options": [
+      "1.5",
+      "2",
+      "1.25",
+      "1"
+    ],
+    "answer": 0,
+    "explanation_ur": "x₁ = 1 − f(1)/f′(1) = 1 − (−1)/2 = 1.5۔",
+    "source": "generated-practice"
+  },
+  {
+    "id": "M12-12",
+    "class": 12,
+    "unit_no": 4,
+    "topic": "تفریقی مساوات",
+    "question": "تفریقی مساوات d²y/dx² + y = 0 کا درجہ (order) کیا ہے؟",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "3"
+    ],
+    "answer": 0,
+    "explanation_ur": "سب سے اونچی تفریق دوسرے درجے کی ہے، اس لیے مساوات کا درجہ 2 ہے۔",
+    "source": "generated-practice"
+  }
+]
