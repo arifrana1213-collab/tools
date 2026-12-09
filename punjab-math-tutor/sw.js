@@ -1,9 +1,10 @@
-const CACHE = 'punjab-math-tutor-v4';
+const CACHE = 'punjab-math-tutor-v5';
 const CORE = [
   './', './index.html', './styles.css', './app.js', './solver.js', './matcher.js',
   './manifest.webmanifest',
   './data/syllabus_data.json', './data/formulas.json', './data/mcqs.json',
-  './data/exercises.json', './data/solved-questions-9.json'
+  './data/exercises.json', './data/solved-questions-9.json',
+  './data/solved-questions-11b.json', './data/solved-questions-12.json'
 ];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(CORE); }).catch(function () {}));

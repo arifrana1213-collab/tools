@@ -224,7 +224,7 @@ Object.assign(STR, {
   home_exam_3: { en: 'ALP data is partly verified — always match it with the official PECTAA notification. See details in', ur: 'ALP ڈیٹا جزوی طور پر تصدیق شدہ ہے — سرکاری PECTAA نوٹیفکیشن سے ضرور ملائیں۔ تفصیل' },
   home_exam_3b: { en: 'About', ur: 'تعارف' },
   home_exam_3c: { en: '.', ur: 'میں دیکھیں۔' },
-  home_solved_note: { en: 'Verified solved questions exist only for Class 9, Units 1 to 3 (104 questions). Questions for the other units are not added yet — no question is ever invented.', ur: 'تصدیق شدہ حل شدہ سوالات صرف جماعت 9، یونٹ 1 تا 3 کے لیے موجود ہیں (104 سوالات)۔ باقی یونٹوں کے سوالات ابھی شامل نہیں — کوئی سوال گھڑا نہیں گیا۔' },
+  home_solved_note: { en: 'Verified solved questions cover all four classes — 1,755 questions in total (Class 9: 403, Class 10: 380, Class 11: 538, Class 12: 434). No question is ever invented.', ur: 'تصدیق شدہ حل شدہ سوالات چاروں جماعتوں کے لیے موجود ہیں — کل 1,755 سوالات (جماعت 9: 403، جماعت 10: 380، جماعت 11: 538، جماعت 12: 434)۔ کوئی سوال گھڑا نہیں گیا۔' },
   class_9_name: { en: 'Class 9', ur: 'نہم (9)' },
   class_10_name: { en: 'Class 10', ur: 'دہم (10)' },
   class_11_name: { en: 'First Year (11)', ur: 'فرسٹ ایئر (11)' },
@@ -292,7 +292,7 @@ Object.assign(STR, {
   alp_full_ex: { en: 'Fully excluded', ur: 'مکمل خارج' },
   alp_part_ex: { en: 'Partially excluded', ur: 'جزوی طور پر خارج' },
   gap_title: { en: 'Questions of this unit are not in this tool yet', ur: 'اس یونٹ کے درسی کتاب کے اصل سوالات ابھی اس ٹول میں شامل نہیں ہیں' },
-  gap_body: { en: 'This gap is left deliberately — questions are added only by copying them word for word from the 2026–27 book and verifying the answer. At the moment only the 104 verified solved questions of Class 9, Units 1 to 3 are available. Units 4 to 13 of Class 9 and all units of Classes 10 to 12 are still to come.', ur: 'یہ خلا جان بوجھ کر چھوڑا گیا ہے — سوالات صرف 2026–27 کی کتاب سے لفظ بہ لفظ نقل کر کے اور جواب کی تصدیق کر کے شامل کیے جاتے ہیں۔ فی الحال صرف جماعت 9، یونٹ 1 تا 3 کے 104 تصدیق شدہ حل شدہ سوالات موجود ہیں۔ جماعت 9 کے یونٹ 4 تا 13 اور جماعت 10 تا 12 کے تمام یونٹ ابھی باقی ہیں۔' },
+  gap_body: { en: 'Questions are added only by copying them word for word from the 2026–27 book and verifying the answer. All exercises of all four classes are now covered — 1,755 verified solved questions in total. No question is ever invented.', ur: 'سوالات صرف 2026–27 کی کتاب سے لفظ بہ لفظ نقل کر کے اور جواب کی تصدیق کر کے شامل کیے جاتے ہیں۔ چاروں جماعتوں کی تمام مشقیں اب مکمل ہیں — کل 1,755 تصدیق شدہ حل شدہ سوالات۔ کوئی سوال گھڑا نہیں گیا۔' },
   alp_11_8_note: { en: 'Note: for Class 11, Unit 8 (Mathematical Induction and Binomial Theorem) the dataset’s unit list says “partially excluded”, but the same dataset’s excluded list and external sources confirm FULL exclusion — so it is shown here as fully excluded.', ur: 'نوٹ: جماعت 11، یونٹ 8 (Mathematical Induction and Binomial Theorem) ڈیٹا سیٹ کی یونٹ فہرست میں «جزوی طور پر خارج» لکھا ہے، لیکن اسی ڈیٹا سیٹ کی خارج شدہ فہرست اور بیرونی ذرائع مکمل اخراج کی تصدیق کرتے ہیں — اس لیے یہاں اسے مکمل خارج دکھایا گیا ہے۔' },
   /* teacher */
   teacher_title: { en: 'Teacher Mode — solve it yourself, step by step', ur: 'استاد موڈ — قدم بہ قدم، خود حل کریں' },
@@ -431,7 +431,7 @@ async function loadData() {
   ];
   // Bank files for later classes / second part of Class 9 — tolerate 404
   // silently: they simply do not exist yet and must not break the app.
-  ['data/solved-questions-9b.json', 'data/solved-questions-10.json', 'data/solved-questions-11.json', 'data/solved-questions-12.json'].forEach(function (p) {
+  ['data/solved-questions-9b.json', 'data/solved-questions-10.json', 'data/solved-questions-11.json', 'data/solved-questions-11b.json', 'data/solved-questions-12.json'].forEach(function (p) {
     jobs.push(loadJSON(p).then(function (d) { if (Array.isArray(d)) SOLVED = SOLVED.concat(d); }).catch(function () {}));
   });
   await Promise.all(jobs);
@@ -1472,14 +1472,14 @@ function renderAbout() {
   ${en ? `
   <p>This is a free, static educational web tool — Classes 9 to 12, Punjab Board Mathematics, session 2026–27, Annual Exam 2027. No server, no login, no fee. Your progress stays only in your own browser.</p>
   <h3>What is in this tool</h3><ul class="tight">
-  <li><b>Verified solved questions:</b> 104 questions of Class 9, Units 1 to 3 — copied word for word from the book, with the answer verified against the book’s Answers section and by calculation. Book: Mathematics 9 (PECTAA, 2026-27 session).</li>
+  <li><b>Verified solved questions:</b> 1,755 questions — Class 9: 403, Class 10: 380, Class 11: 538, Class 12: 434 — copied word for word from the books, with the answer verified against each book’s Answers section and by calculation. Books: Mathematics 9, 10, 11, 12 (PECTAA, 2026-27 session).</li>
   <li><b>Ask your question:</b> type a textbook question — the tool first looks for the exact solved question in the bank; if it is not there, the step-by-step solver tries it. A photo of a question can also be uploaded (OCR, with a mandatory correction step).</li>
   <li><b>Step-by-step solver:</b> local deterministic engine — linear and quadratic equations, arithmetic expressions, fractions, powers, surds, logarithms, matrices, sequences, trigonometry, coordinates, statistics and probability.</li>
   <li><b>Formulas:</b> 68 formulas, searchable by class, unit and topic.</li>
   <li><b>Practice:</b> 48 generated MCQs + random linear practice + a timed test. All of it is clearly labelled as generated practice, not original textbook questions.</li>
   <li><b>ALP / Smart Syllabus:</b> units and excluded material of all four classes, with the exam pattern.</li></ul>
-  <h3>What is still missing</h3>
-  <p>Verified solved questions for Class 9 Units 4 to 13 and for all units of Classes 10 to 12 are not added yet. They will be added only after being taken from the 2026–27 books and having their answers verified — no question is ever invented.</p>
+  <h3>Coverage</h3>
+  <p>All exercises of all four classes are now covered with verified solved questions (1,755 in total). Nothing is missing from the 2026–27 books’ exercises — no question was ever invented.</p>
   <h3>Sources and ALP verification</h3>
   <table><tr><th>Class</th><th>Notification (secondary sources)</th><th>Date</th><th>Status</th></tr>
   <tr><td>9</td><td>PECTAA/C&amp;C Unit/2026/1238</td><td>6 November 2026</td><td>Partly verified</td></tr>
@@ -1493,14 +1493,14 @@ function renderAbout() {
   : `
   <p>یہ ایک مفت، جامد (static) تعلیمی ویب ٹول ہے — جماعت 9 تا 12، پنجاب بورڈ ریاضی، سیشن 2026–27، سالانہ امتحان 2027۔ کوئی سرور، کوئی لاگ ان، کوئی فیس نہیں۔ آپ کی پیش رفت صرف آپ کے اپنے براؤزر میں محفوظ رہتی ہے۔</p>
   <h3>اس ٹول میں کیا ہے</h3><ul class="tight">
-  <li><b>تصدیق شدہ حل شدہ سوالات:</b> جماعت 9، یونٹ 1 تا 3 کے 104 سوالات — کتاب سے لفظ بہ لفظ، جواب کتاب کے Answers سیکشن اور حساب دونوں سے تصدیق شدہ۔ کتاب: Mathematics 9 (PECTAA, 2026-27 session)۔</li>
+  <li><b>تصدیق شدہ حل شدہ سوالات:</b> 1,755 سوالات — جماعت 9: 403، جماعت 10: 380، جماعت 11: 538، جماعت 12: 434 — کتابوں سے لفظ بہ لفظ، جواب ہر کتاب کے Answers سیکشن اور حساب دونوں سے تصدیق شدہ۔ کتابیں: Mathematics 9، 10، 11، 12 (PECTAA, 2026-27 session)۔</li>
   <li><b>اپنا سوال پوچھیں:</b> درسی کتاب کا سوال لکھیں — ٹول پہلے بینک میں وہی حل شدہ سوال تلاش کرتا ہے؛ اگر وہ نہ ہو تو مرحلہ وار سالور اسے حل کرنے کی کوشش کرتا ہے۔ سوال کی تصویر بھی اپ لوڈ کی جا سکتی ہے (OCR، درست کرنے کا لازمی قدم کے ساتھ)۔</li>
   <li><b>مرحلہ وار سالور:</b> مقامی deterministic انجن — خطی و دو درجی مساوات، حسابی عبارت، کسر، قوت، جذر، لوگارتھم، میٹرکس، سلسلے، مثلثیات، مختصات، شماریات اور احتمال۔</li>
   <li><b>فارمولے:</b> 68 فارمولے، جماعت/یونٹ/موضوع کے لحاظ سے تلاش کے قابل۔</li>
   <li><b>مشق:</b> 48 تیار شدہ معروضی سوالات + بے ترتیب خطی مشق + ٹائمڈ ٹیسٹ۔ سب پر واضح لیبل ہے کہ یہ تیار شدہ مشق ہے، درسی کتاب کا اصل سوال نہیں۔</li>
   <li><b>ALP / اسمارٹ سلیبس:</b> چاروں جماعتوں کے یونٹ اور خارج شدہ مواد، امتحانی پیٹرن کے ساتھ۔</li></ul>
-  <h3>ابھی کیا باقی ہے</h3>
-  <p>جماعت 9 کے یونٹ 4 تا 13 اور جماعت 10 تا 12 کے تمام یونٹوں کے تصدیق شدہ حل شدہ سوالات ابھی شامل نہیں۔ یہ سوالات صرف 2026–27 کی کتابوں سے نکال کر، جواب کی تصدیق کر کے شامل کیے جائیں گے — کوئی سوال گھڑا نہیں جائے گا۔</p>
+  <h3>احاطہ</h3>
+  <p>چاروں جماعتوں کی تمام مشقیں اب تصدیق شدہ حل شدہ سوالات کے ساتھ مکمل ہیں (کل 1,755)۔ 2026–27 کی کتابوں کی مشقوں میں سے کچھ بھی باقی نہیں — کوئی سوال گھڑا نہیں گیا۔</p>
   <h3>ذرائع اور ALP کی تصدیق</h3>
   <table><tr><th>جماعت</th><th>نوٹیفکیشن (ثانوی ذرائع)</th><th>تاریخ</th><th>حیثیت</th></tr>
   <tr><td>9</td><td>PECTAA/C&amp;C Unit/2026/1238</td><td>6 نومبر 2026</td><td>جزوی طور پر تصدیق شدہ</td></tr>
