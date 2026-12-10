@@ -13,11 +13,23 @@
        2. reference — "Exercise 1.1 Q1" / "Ex 1.1 Q1" style reference.
        3. substring — the whole normalized question appears inside a bank
                      question's normalized text (or vice versa).
-       4. token     — token-overlap (recall over the question's content
+       4. part      — (Phase 4.3) the input carries a part marker "(i)",
+                     "(ii)", … and matches ONE part of a multi-part bank
+                     question (stem words + that part's words/numbers).
+                     Only runs when the input has a part marker, so a
+                     bare-equation MCQ option such as "x^2-5x+6=0" can
+                     never match a part; needs at least 2 shared tokens,
+                     recall >= 0.6, and at least 1 shared token with the
+                     part itself.
+       5. token     — token-overlap (recall over the question's content
                      tokens) with a threshold; needs at least 2 shared
                      tokens and at least one content token (a number or a
                      word of 4+ letters).
-       5. none      — nothing matched; the caller must say so plainly and
+       6. fuzzy     — (Phase 4.3) same token-overlap, but a token also
+                     counts when it is one edit away (OCR misread, e.g.
+                     "rationaiize" for "rationalize"). Only runs when the
+                     exact token pass found nothing.
+       7. none      — nothing matched; the caller must say so plainly and
                      fall back to the symbolic solver, never invent a match.
 
    LENGTH GUARD (Phase 4.1): steps 3 and 4 never fire when the bank
@@ -107,6 +119,83 @@ function referenceMatch(normalized, bank) {
   return hit ? { method: 'reference', score: 0.98, question: hit } : null;
 }
 
+/* Part markers "(i)", "(ii)", … in the RAW input text. */
+const PART_MARKER_RE = /\(\s*(i|ii|iii|iv|v|vi|vii|viii|ix|x)\s*\)/g;
+
+function inputPartLabels(rawText) {
+  const labels = [];
+  let m;
+  PART_MARKER_RE.lastIndex = 0;
+  while ((m = PART_MARKER_RE.exec(String(rawText || ''))) !== null) {
+    if (!labels.includes(m[1])) labels.push(m[1]);
+  }
+  return labels;
+}
+
+/* Split a bank question into its numbered parts, or null when it has
+   fewer than two parts. The stem is the text before the first marker. */
+function splitBankParts(questionText) {
+  const text = String(questionText || '');
+  const marks = [];
+  let m;
+  PART_MARKER_RE.lastIndex = 0;
+  while ((m = PART_MARKER_RE.exec(text)) !== null) {
+    marks.push({ label: m[1], start: m.index, end: m.index + m[0].length });
+  }
+  if (marks.length < 2) return null;
+  const stem = text.slice(0, marks[0].start).trim();
+  const parts = marks.map((p, i) => ({
+    label: p.label,
+    text: text.slice(p.end, i + 1 < marks.length ? marks[i + 1].start : text.length).trim(),
+  }));
+  return { stem, parts };
+}
+
+/* True when two tokens are at most one edit apart (one wrong, missing or
+   extra letter — the usual OCR misread). Only used for tokens of 5+
+   letters, so short words and numbers never fuzzy-match. */
+function editDistanceAtMostOne(a, b) {
+  if (a === b) return true;
+  const la = a.length;
+  const lb = b.length;
+  if (Math.abs(la - lb) > 1) return false;
+  if (la === lb) {
+    let diff = 0;
+    for (let i = 0; i < la; i++) {
+      if (a[i] !== b[i]) { diff++; if (diff > 1) return false; }
+    }
+    return true;
+  }
+  const longer = la > lb ? a : b;
+  const shorter = la > lb ? b : a;
+  let i = 0;
+  let j = 0;
+  let skipped = false;
+  while (i < longer.length && j < shorter.length) {
+    if (longer[i] === shorter[j]) { i++; j++; }
+    else if (!skipped) { skipped = true; i++; }
+    else return false;
+  }
+  return true;
+}
+
+/* Overlap that also counts near-miss tokens (one edit away, 5+ letters).
+   Only pure-letter words fuzzy-match: tokens with digits or operators
+   (equations such as "x+y=10" vs "x+y=1") are one edit apart but are
+   DIFFERENT questions, so they must never fuzzy-match. */
+function fuzzyOverlap(inputTokens, bankTokens) {
+  let n = 0;
+  let content = 0;
+  for (const t of inputTokens) {
+    if (bankTokens.has(t)) { n++; if (isContentToken(t)) content++; continue; }
+    if (!/^[a-z]{5,}$/.test(t)) continue;
+    for (const b of bankTokens) {
+      if (/^[a-z]{5,}$/.test(b) && editDistanceAtMostOne(t, b)) { n++; if (isContentToken(t)) content++; break; }
+    }
+  }
+  return { n, content };
+}
+
 function matchQuestion(text, bank) {
   const none = { method: 'none', score: 0, question: null };
   const list = Array.isArray(bank) ? bank : [];
@@ -144,7 +233,69 @@ function matchQuestion(text, bank) {
     if (best) return { method: 'substring', score: 0.95, question: best.q };
   }
 
-  // 4. token-overlap scoring (recall over the student's content tokens)
+  // 4. part match (Phase 4.3) — the input carries a part marker "(i)",
+  // "(ii)", … and matches ONE part of a multi-part bank question.
+  // The input's words are compared against the stem words plus that
+  // part's words, so "stem + part (i)" finds its question even when the
+  // whole question is far longer. Guards (Phase 4.1 kept):
+  //   * only runs when the input has a part marker — a bare equation
+  //     such as "x^2-5x+6=0" has none, so it can never part-match an
+  //     MCQ option that merely lists that equation;
+  //   * at least 2 shared tokens, recall >= 0.6 over the input, and at
+  //     least 1 shared token with the part itself (not just the stem —
+  //     otherwise any question with the same stem would match);
+  //   * the substring shortcut only fires when BOTH sides are long
+  //     (>= 20 chars) — a short part such as "sqrt 3" sitting inside a
+  //     long input proves nothing;
+  //   * when the input names exactly one part label, only parts with
+  //     that label are considered.
+  const labels = inputPartLabels(text);
+  if (labels.length > 0) {
+    const pqt = contentTokens(nq);
+    if (pqt.size > 0) {
+      let best = null;
+      for (const q of list) {
+        if (!q || !q.question_text) continue;
+        const split = splitBankParts(q.question_text);
+        if (!split) continue;
+        const stemTokens = contentTokens(normalizeQuestion(split.stem));
+        for (const part of split.parts) {
+          if (labels.length === 1 && part.label !== labels[0]) continue;
+          const npart = normalizeQuestion(part.text);
+          if (!npart) continue;
+          const pt = contentTokens(npart);
+          if (pt.size === 0) continue;
+          // the part's text inside the input (or the input inside the part)
+          if (nq.length >= 20 && npart.length >= 20 && (npart.includes(nq) || nq.includes(npart))) {
+            if (!best || 0.9 > best.score || (0.9 === best.score && pt.size > best.partShared)) {
+              best = { score: 0.9, partShared: pt.size, combinedSize: stemTokens.size + pt.size, question: q };
+            }
+            continue;
+          }
+          const combined = new Set([...stemTokens, ...pt]);
+          const ov = overlap(pqt, combined);
+          if (ov.n < 2 || ov.content < 1) continue;
+          const recall = ov.n / pqt.size;
+          if (recall < 0.6) continue;
+          const partShared = overlap(pqt, pt).n;
+          if (partShared < 1) continue;
+          const score = Math.round(recall * 100) / 100;
+          // tie-break: same recall → the question whose PART shares more
+          // tokens wins (the part is what makes this question specific),
+          // then the more specific (shorter) question.
+          if (!best || score > best.score ||
+              (score === best.score && partShared > best.partShared) ||
+              (score === best.score && partShared === best.partShared &&
+                stemTokens.size + pt.size < best.combinedSize)) {
+            best = { score, partShared, combinedSize: stemTokens.size + pt.size, question: q };
+          }
+        }
+      }
+      if (best) return { method: 'part', score: best.score, question: best.question };
+    }
+  }
+
+  // 5. token-overlap scoring (recall over the student's content tokens)
   // Length guard: the shared tokens must also cover a real share of
   // the bank question's content tokens, or a two-word phrase could
   // "match" a whole MCQ that merely mentions those words once.
@@ -167,6 +318,26 @@ function matchQuestion(text, bank) {
     }
   }
   if (best) return { method: 'token', score: Math.round(best.score * 100) / 100, question: best.question };
+
+  // 6. fuzzy token-overlap (Phase 4.3) — same thresholds, but a token
+  // also counts when it is one edit away from a bank token (OCR misread).
+  // Only runs when the exact token pass found nothing.
+  let fuzzyBest = null;
+  for (const q of list) {
+    if (!q || !q.question_text) continue;
+    const bt = contentTokens(normalizeQuestion(q.question_text));
+    if (bt.size === 0) continue;
+    const ov = fuzzyOverlap(qt, bt);
+    if (ov.n < 2 || ov.content < 1) continue;
+    const score = ov.n / qt.size;
+    if (score < 0.6) continue;
+    if (ov.n / bt.size < 0.1) continue;
+    if (!fuzzyBest || score > fuzzyBest.score ||
+        (score === fuzzyBest.score && bt.size < fuzzyBest.bankTokens)) {
+      fuzzyBest = { score, question: q, bankTokens: bt.size };
+    }
+  }
+  if (fuzzyBest) return { method: 'fuzzy', score: Math.round(fuzzyBest.score * 100) / 100, question: fuzzyBest.question };
 
   return none;
 }

@@ -269,13 +269,18 @@ async function ocrImage(file, angle, objectUrl) {
     await worker.terminate();
   }
 }
-/* Wire one photo-upload block. ids: file, preview, run, rotate, status,
-   text, solve (runs onText), clear. onText receives the corrected
-   text when the user presses Solve. */
+/* Wire one photo-upload block. ids: fileIds (array of file-input ids —
+   e.g. camera + gallery upload — each feeding the same flow), preview,
+   run, rotate, status, text, solve (runs onText), clear. onText receives
+   the corrected text when the user presses Solve. */
 function setupPhotoUpload(ids) {
   let photo = null, angle = 0, objectUrl = '';
   const st = function (msg) { const el = $(ids.statusId); if (el) el.textContent = msg; };
-  $(ids.fileId).addEventListener('change', function (e) {
+  const fileIds = ids.fileIds || [ids.fileId];
+  fileIds.forEach(function (fileId) {
+    const fileInput = $(fileId);
+    if (!fileInput) return;
+    fileInput.addEventListener('change', function (e) {
     const f = e.target.files[0]; if (!f) return;
     if (!f.type.startsWith('image/')) { st('Please choose an image file.'); return; }
     photo = f; angle = 0;
@@ -284,6 +289,7 @@ function setupPhotoUpload(ids) {
     const img = $(ids.previewId); img.src = objectUrl; img.style.transform = 'rotate(0deg)'; img.classList.remove('hidden');
     $(ids.runId).disabled = false; $(ids.rotateId).disabled = false;
     st('Photo selected. Press the button to start OCR.');
+    });
   });
   $(ids.rotateId).addEventListener('click', function () {
     angle = (angle + 90) % 360;
@@ -310,7 +316,7 @@ function setupPhotoUpload(ids) {
     if (ids.onText) ids.onText(txt);
   });
   if (ids.clearId) $(ids.clearId).addEventListener('click', function () {
-    photo = null; angle = 0; $(ids.fileId).value = ''; $(ids.textId).value = '';
+    photo = null; angle = 0; fileIds.forEach(function (fileId) { const fi = $(fileId); if (fi) fi.value = ''; }); $(ids.textId).value = '';
     $(ids.previewId).classList.add('hidden'); $(ids.runId).disabled = true; $(ids.rotateId).disabled = true;
     st('Photo removed.');
   });
@@ -407,7 +413,10 @@ function renderSymbolicResult(res, box) {
 }
 function renderNoMatch(res, box) {
   const examples = listSupported().slice(0, 4);
-  box.innerHTML = '<div class="notice danger"><b>I cannot solve this yet.</b> This question could not be solved — it is not in the solved-question bank, and the step-by-step solver does not support this form yet. I will not guess a solution.</div>' +
+  const msg = res ? (explLang === 'ur' ? (res.message_ur || res.message_en) : (res.message_en || res.message_ur)) : '';
+  const hasGuidance = !!msg && (msg.indexOf('تصویر') !== -1 || msg.indexOf('photo') !== -1);
+  const next = hasGuidance ? '' : '<p>' + esc(explLang === 'ur' ? 'سوال دوبارہ لکھیں، یا تصویر والا آپشن استعمال کریں، یا باب سے سوال چنیں۔' : 'Type the question again, use the photo option, or pick the question from the chapter.') + '</p>';
+  box.innerHTML = '<div class="notice danger"><b>I cannot solve this yet.</b> ' + esc(msg || (explLang === 'ur' ? 'یہ سوال ابھی حل نہیں ہو سکا۔' : 'This question could not be solved yet.')) + '</div>' + next +
     (examples.length ? '<h3>Try one of these — I can solve them:</h3><ul class="tight">' + examples.map(function (s) { return '<li><span class="ltr">' + esc(s.example || '') + '</span>' + (s.description_en ? ' — ' + esc(s.description_en) : '') + '</li>'; }).join('') + '</ul>' : '') +
     '<p class="muted">Or browse the verified solved questions by class and unit. <a href="#/classes">Browse classes</a></p>';
 }
@@ -461,6 +470,8 @@ function renderHome() {
   <p class="muted">Photograph the question from your book — the text is read on your phone, you correct it, then solve it.</p>
   <label class="photobtn" for="homePhoto">Take a photo of your question</label>
   <input type="file" id="homePhoto" accept="image/*" capture="environment" class="visually-hidden">
+  <label class="photobtn" for="homeUploadPhoto">Upload a Photo</label>
+  <input type="file" id="homeUploadPhoto" accept="image/*" class="visually-hidden">
   <div><img id="homePreview" alt="Photo of the question" class="preview hidden"></div>
   <div class="row" style="margin-top:10px">
     <button id="homeRunOCR" disabled>Read the question from the photo (OCR)</button>
@@ -484,7 +495,7 @@ function renderHome() {
   $('homeAsk').addEventListener('keydown', function (e) { if (e.key === 'Enter') doAsk(); });
   $('homeVoice').addEventListener('click', function () { voiceInput($('homeAsk'), $('homeVoiceStatus')); });
   setupPhotoUpload({
-    fileId: 'homePhoto', previewId: 'homePreview', runId: 'homeRunOCR', rotateId: 'homeRotateBtn',
+    fileIds: ['homePhoto', 'homeUploadPhoto'], previewId: 'homePreview', runId: 'homeRunOCR', rotateId: 'homeRotateBtn',
     statusId: 'homeOcrStatus', textId: 'homeOcrText',
     onText: function (txt) { $('homeAsk').value = txt.replace(/\n/g, ' '); runAsk($('homeAsk').value, $('homeAnswer')); window.scrollTo(0, 0); },
     solveId: 'homeSolvePhoto', clearId: 'homeClearPhoto'

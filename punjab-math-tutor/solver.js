@@ -92,6 +92,7 @@ function normalizeInput(text) {
 const TITLE_EN = {
   'لکیری مساوات': 'Linear Equation',
   'دو درجی مساوات': 'Quadratic Equation',
+  'تکعبی مساوات': 'Cubic Equation',
   'حسابی عبارت': 'Arithmetic Expression',
   'کسر کا حساب': 'Fraction Calculation',
   'قوت': 'Powers',
@@ -117,13 +118,20 @@ const TITLE_EN = {
   'وسطانیہ (Median)': 'Median',
   'کثیر الوقوع قدر (Mode)': 'Mode',
   'احتمال (Probability)': 'Probability',
+  'لفظی مسئلہ': 'Word Problem',
+  'کثیر حصوں والا سوال': 'Multi-part Question',
 };
 
 const FAIL_EN = {
   'براہ کرم اپنا سوال لکھیں۔': 'Please write your question first.',
-  'معذرت! یہ سوال ابھی سپورٹ نہیں ہوتا۔ براہ کرم نیچے دی گئی مثالوں جیسی شکل میں سوال لکھیں۔': 'Sorry! This question is not supported yet. Please write your question in the same form as one of the examples below.',
-  'ابھی صرف ایک متغیر (x) والی لکیری اور دو درجی مساوات حل ہوتی ہیں۔ دو متغیروں والا نظام اس طرح لکھیں: 2x + 3y = 7, x - y = 1': 'Only linear and quadratic equations in one variable (x) are solved yet. Write a system of two variables like this: 2x + 3y = 7, x - y = 1',
-  'یہ مساوات دو درجے سے زیادہ کی ہے، جو ابھی سپورٹ نہیں ہوتی۔ صرف لکیری اور دو درجی مساوات حل ہوتی ہیں۔': 'This equation is of degree higher than 2, which is not supported yet. Only linear and quadratic equations are solved.',
+  'معذرت! یہ سوال ابھی حل نہیں ہو سکا۔ سوال دوبارہ لکھیں، تصویر والا آپشن استعمال کریں، یا باب سے سوال چنیں — یا نیچے دی گئی مثالوں جیسی شکل میں سوال لکھیں۔': 'Sorry! This question could not be solved yet. Please type the question again, use the photo option, or pick the question from the chapter — or write your question in the same form as one of the examples below.',
+  'ان اعداد کا مجموعہ اس طرح نہیں بنتا۔': 'These numbers cannot add up to that sum.',
+  'دو اعداد کے لیے یہ نظام کوئی واحد حل نہیں دیتا۔': 'This system gives no unique solution for the two numbers.',
+  'ان عمروں کا کوئی صحیح حل نہیں ملتا۔': 'These ages have no whole-number solution.',
+  'ابھی صرف ایک متغیر (x) والی لکیری، دو درجی اور تکعبی مساوات حل ہوتی ہیں۔ دو متغیروں والا نظام اس طرح لکھیں: 2x + 3y = 7, x - y = 1': 'Only linear, quadratic and cubic equations in one variable (x) are solved yet. Write a system of two variables like this: 2x + 3y = 7, x - y = 1',
+  'یہ مساوات تین درجے سے زیادہ کی ہے، جو ابھی سپورٹ نہیں ہوتی۔ صرف لکیری، دو درجی اور تکعبی مساوات حل ہوتی ہیں۔': 'This equation is of degree higher than 3, which is not supported yet. Only linear, quadratic and cubic equations are solved.',
+  'اس تکعبی مساوات کی کوئی ناطق جڑ نہیں ملی۔': 'No rational root of this cubic equation was found.',
+  'اس تکعبی مساوات کے عدد صحیح نہیں ہیں، اس لیے ناطق جڑ والا طریقہ اس پر نہیں چلتا۔': 'The coefficients of this cubic equation are not integers, so the rational-root method does not apply to it.',
   'مساوات میں صفر سے تقسیم موجود ہے، جو ممکن نہیں۔': 'The equation contains division by zero, which is not possible.',
   'غلطی: صفر سے تقسیم ممکن نہیں۔': 'Error: division by zero is not possible.',
   'غلطی: صفر والی کسر سے تقسیم ممکن نہیں۔': 'Error: division by a zero fraction is not possible.',
@@ -199,7 +207,7 @@ function failResult(messageUr, examples) {
   };
 }
 
-function okResult(type, titleUr, formula, steps, answer, verification, speech, verified) {
+function okResult(type, titleUr, formula, steps, answer, verification, speech, verified, answerEn) {
   return {
     ok: true,
     success: true,
@@ -209,7 +217,7 @@ function okResult(type, titleUr, formula, steps, answer, verification, speech, v
     formula,
     steps,                       // [{ ur, en, math }] — ur/en = explanation, math = expression
     answer,                      // finalAnswer
-    answer_en: englishAnswer(answer),
+    answer_en: answerEn !== undefined ? answerEn : englishAnswer(answer),
     verification: verification || null,
     verification_en: verification ? (VERIFICATION_EN[verification] || null) : null,
     speech,
@@ -625,7 +633,11 @@ function solveLinearFromCoeffs(a, b, c, original) {
     if (Math.abs(c) < EPS) {
       return okResult(
         'linear', 'لکیری مساوات', 'ax + b = c',
-        [{ ur: 'مساوات کو سادہ کرنے پر دونوں طرف برابر عدد بچتا ہے۔', en: 'Simplifying the equation leaves the same number on both sides.', math: original + '  ⟹  0 = 0' }],
+        [
+          { ur: 'یہ ایک لکیری مساوات ہے — پہلے اسے سادہ شکل میں لکھیں۔', en: 'This is a linear equation — first write it in simplified form.', math: original },
+          { ur: 'مساوات کو سادہ کرنے پر دونوں طرف برابر عدد بچتا ہے۔', en: 'Simplifying the equation leaves the same number on both sides.', math: original + '  ⟹  0 = 0' },
+          { ur: 'کسی بھی قیمت سے جانچیں، مثلاً x = 0 رکھیں — دونوں طرف برابر بنتا ہے، اس لیے ہر عدد حل ہے۔', en: 'Test with any value, for example x = 0 — both sides are equal, so every number is a solution.', math: 'Check: x = 0 gives 0 = 0 ✓' },
+        ],
         'ہر حقیقی عدد اس مساوات کا حل ہے',
         'مساوات ہر x کے لیے درست ہے، اس لیے لامحدود حل ہیں۔',
         'اس مساوات کا ہر حقیقی عدد حل ہے۔',
@@ -634,7 +646,11 @@ function solveLinearFromCoeffs(a, b, c, original) {
     }
     return okResult(
       'linear', 'لکیری مساوات', 'ax + b = c',
-      [{ ur: 'مساوات کو سادہ کرنے پر غلط بیان بنتا ہے۔', en: 'Simplifying the equation gives a false statement.', math: original + '  ⟹  0 = ' + fmt(-c) }],
+      [
+        { ur: 'یہ ایک لکیری مساوات ہے — پہلے اسے سادہ شکل میں لکھیں۔', en: 'This is a linear equation — first write it in simplified form.', math: original },
+        { ur: 'مساوات کو سادہ کرنے پر غلط بیان بنتا ہے۔', en: 'Simplifying the equation gives a false statement.', math: original + '  ⟹  0 = ' + fmt(-c) },
+        { ur: 'x = 0 رکھ کر جانچیں — 0، ' + fmt(-c) + ' کے برابر نہیں، اس لیے کوئی حل موجود نہیں۔', en: 'Test with x = 0 — 0 is not equal to ' + fmt(-c) + ', so there is no solution.', math: 'Check: 0 = ' + fmt(-c) + ' is false ✗' },
+      ],
       'کوئی حل نہیں',
       'سادہ کرنے پر 0 = ' + fmt(-c) + ' بنتا ہے جو غلط ہے، اس لیے کوئی حل موجود نہیں۔',
       'اس مساوات کا کوئی حل نہیں۔',
@@ -644,6 +660,7 @@ function solveLinearFromCoeffs(a, b, c, original) {
   const x = -c / b;
   const bx = fmt(b);
   const rhs = fmt(-c);
+  steps.push({ ur: 'یہ ایک لکیری مساوات ہے — اسے ax + b = c کی شکل میں پہچانیں۔', en: 'This is a linear equation — recognise it in the form ax + b = c.', math: original });
   steps.push({ ur: 'x والی رقم ایک طرف اور مستقل عدد دوسری طرف منتقل کریں۔', en: 'Move the x terms to one side and the constant to the other side.', math: bx + 'x = ' + rhs });
   steps.push({ ur: 'دونوں طرف ' + bx + ' سے تقسیم کریں۔', en: 'Divide both sides by ' + bx + '.', math: 'x = ' + rhs + ' / ' + bx + ' = ' + fmt(x) });
   let verification = null;
@@ -839,7 +856,314 @@ function solveQuadraticFromCoeffs(a, b, c, original) {
   );
 }
 
-/* مساوات کی قسم پہچانیں اور حل کریں (لکیری یا دو درجی، ایک متغیر) */
+/* ------------------------------ تکعبی مساوات ------------------------------ */
+/* Rational Root Theorem (ناطق جڑ کا قاعدہ): اگر ax³ + bx² + cx + d = 0 کے
+   عدد صحیح ہوں تو ہر ناطق جڑ مستقل رقم d کے کسی قاسم کے برابر ہوتی ہے۔
+   جڑ ملنے پر (x − r) سے تقسیم کر کے باقی دو درجی مساوات Quadratic
+   Formula سے حل ہوتی ہے — وہی منظور شدہ دو درجی شکل۔ */
+function cubicString(a, b, c, d) {
+  let s = formatTerm(a, 'x³', true) + formatTerm(b, 'x²', a === 0) + formatTerm(c, 'x', a === 0 && b === 0) + formatTerm(d, '', a === 0 && b === 0 && c === 0);
+  if (s === '') s = '0';
+  if (s.startsWith(' + ')) s = s.slice(3);
+  return s;
+}
+
+/* (x − r) کا عامل — نشان درست: r منفی ہو تو (x + 3)، صفر ہو تو x */
+function linearFactorString(r) {
+  if (Math.abs(r) < EPS) return 'x';
+  return r < 0 ? 'x + ' + fmt(-r) : 'x - ' + fmt(r);
+}
+
+/* x = r رکھنے پر مساوات کی بائیں طرف کی عبارت، مثلاً
+   "(1)^3 - 6(1)^2 + 11(1) - 6" */
+function cubicEvalString(a, b, c, d, r) {
+  const parts = [];
+  const add = (coef, power) => {
+    if (Math.abs(coef) < EPS) return;
+    let body;
+    if (power === 0) body = fmt(Math.abs(coef));
+    else {
+      const rp = power === 1 ? '(' + fmt(r) + ')' : '(' + fmt(r) + ')^' + power;
+      body = Math.abs(coef - 1) < EPS ? rp : fmt(Math.abs(coef)) + rp;
+    }
+    parts.push({ neg: coef < 0, body });
+  };
+  add(a, 3); add(b, 2); add(c, 1); add(d, 0);
+  if (!parts.length) return '0';
+  let s = (parts[0].neg ? '-' : '') + parts[0].body;
+  for (let i = 1; i < parts.length; i++) s += (parts[i].neg ? ' - ' : ' + ') + parts[i].body;
+  return s;
+}
+
+/* دو درجی مساوات کی جڑیں — صرف حساب، مرحلے نہیں (مرحلے تکعبی حل کنندہ
+   خود استاد کے انداز میں لکھتا ہے)۔ */
+function quadraticRoots(a, b, c) {
+  const D = b * b - 4 * a * c;
+  if (D < -EPS) return { D, kind: 'none', roots: [] };
+  if (Math.abs(D) < EPS) return { D, kind: 'repeated', roots: [-b / (2 * a)] };
+  const sqrtD = Math.sqrt(D);
+  return { D, kind: 'two', roots: [(-b + sqrtD) / (2 * a), (-b - sqrtD) / (2 * a)] };
+}
+
+function extractCubicCoefficients(leftAST, rightAST) {
+  const diff = { t: 'bin', op: '-', l: leftAST, r: rightAST };
+  const f = (x) => evalAST(diff, { x });
+  let f0, f1, f2, f3, f4;
+  try {
+    f0 = f(0); f1 = f(1); f2 = f(2); f3 = f(3); f4 = f(4);
+  } catch (err) {
+    return { error: 'eval', message: err.message };
+  }
+  const p = f1 - f0;
+  const q = f2 - f0;
+  const r = f3 - f0;
+  const a = (r + 3 * p - 3 * q) / 6;
+  const b = (q - 2 * p - 6 * a) / 2;
+  const c = p - a - b;
+  const d = f0;
+  const check = 64 * a + 16 * b + 4 * c + d;
+  if (Math.abs(check - f4) > 1e-6 * Math.max(1, Math.abs(f4))) {
+    return { error: 'degree' };
+  }
+  return { a, b, c, d };
+}
+
+function solveCubicFromCoeffs(leftAST, rightAST) {
+  const res = extractCubicCoefficients(leftAST, rightAST);
+  if (res.error === 'degree') {
+    return failResult('یہ مساوات تین درجے سے زیادہ کی ہے، جو ابھی سپورٹ نہیں ہوتی۔ صرف لکیری، دو درجی اور تکعبی مساوات حل ہوتی ہیں۔');
+  }
+  if (res.error === 'eval') {
+    if (/صفر سے تقسیم/.test(res.message || '')) {
+      return failResult('مساوات میں صفر سے تقسیم موجود ہے، جو ممکن نہیں۔');
+    }
+    return failResult('مساوات کی قیمت معلوم نہیں ہو سکی: ' + (res.message || ''));
+  }
+  const { a, b, c, d } = res;
+  const isInt = (v) => Math.abs(v - Math.round(v)) < 1e-9;
+  if (![a, b, c, d].every(isInt)) {
+    return failResult('اس تکعبی مساوات کے عدد صحیح نہیں ہیں، اس لیے ناطق جڑ والا طریقہ اس پر نہیں چلتا۔');
+  }
+  const ai = Math.round(a);
+  const bi = Math.round(b);
+  const ci = Math.round(c);
+  const di = Math.round(d);
+  const steps = [];
+  steps.push({
+    ur: 'یہ تکعبی مساوات ہے کیونکہ x کی سب سے بڑی قوت 3 ہے۔ پہلے اسے معیاری شکل میں لکھیں۔',
+    en: 'This is a cubic equation because the highest power of x is 3. First write it in standard form.',
+    math: cubicString(a, b, c, d) + ' = 0',
+  });
+  const fmtRoot = (v) => {
+    const f = fracFromNumber(v);
+    return f ? f.toString() : fmt(v);
+  };
+  const checkMath = (roots) => 'Check: ' + roots.map((rr) => 'f(' + fmtRoot(rr) + ') = 0').join(', ') + ' ✓';
+  let r; // ملی ہوئی ناطق جڑ
+  let A; let B; let C; // باقی دو درجی مساوات کے عدد
+  if (Math.abs(di) < EPS) {
+    // مستقل رقم 0 — x ایک عامل ہے
+    r = 0;
+    A = a; B = b; C = c;
+    steps.push({
+      ur: 'مستقل رقم 0 ہے، اس لیے x ایک عامل ہے۔ x کو باہر نکالیں۔',
+      en: 'The constant term is 0, so x is a factor. Take x out.',
+      math: cubicString(a, b, c, d) + ' = x(' + polyString(A, B, C) + ')',
+    });
+  } else {
+    // d کے قاسم — چھوٹے سے بڑے، پہلے مثبت پھر منفی
+    const divisors = [];
+    const ad = Math.abs(di);
+    for (let k = 1; k * k <= ad; k++) {
+      if (ad % k !== 0) continue;
+      divisors.push(k);
+      if (k * k !== ad) divisors.push(ad / k);
+    }
+    divisors.sort((x, y) => x - y);
+    const trials = [];
+    for (const k of divisors.slice(0, 20)) { trials.push(k); trials.push(-k); }
+    const divStr = divisors.slice(0, 20).map((k) => '±' + k).join(', ');
+    steps.push({
+      ur: 'ناطق جڑ کا قاعدہ: ممکنہ ناطق جڑیں مستقل رقم ' + fmt(d) + ' کے قاسموں میں سے ہوتی ہیں۔ ان کو باری باری آزمائیں۔',
+      en: 'Rational root theorem: the possible rational roots are divisors of the constant term ' + fmt(d) + '. Try them one by one.',
+      math: 'Possible rational roots: ' + divStr,
+    });
+    r = null;
+    for (const t of trials) {
+      const val = ai * t * t * t + bi * t * t + ci * t + di;
+      const evStr = cubicEvalString(a, b, c, d, t);
+      if (Math.abs(val) < 1e-9) {
+        steps.push({
+          ur: 'x = ' + fmt(t) + ' رکھ کر دیکھیں — جواب 0 آیا، اس لیے x = ' + fmt(t) + ' ایک جڑ ہے۔',
+          en: 'Try x = ' + fmt(t) + ' — the result is 0, so x = ' + fmt(t) + ' is a root.',
+          math: 'f(' + fmt(t) + ') = ' + evStr + ' = 0',
+        });
+        r = t;
+        break;
+      }
+      steps.push({
+        ur: 'x = ' + fmt(t) + ' رکھ کر دیکھیں — جواب 0 نہیں آیا، اس لیے یہ جڑ نہیں ہے۔',
+        en: 'Try x = ' + fmt(t) + ' — the result is not 0, so this is not a root.',
+        math: 'f(' + fmt(t) + ') = ' + evStr + ' = ' + fmt(val),
+      });
+    }
+    if (r === null) {
+      return failResult('اس تکعبی مساوات کی کوئی ناطق جڑ نہیں ملی۔');
+    }
+    // مصنوعی تقسیم (synthetic division): (x − r)(Ax² + Bx + C)
+    A = ai;
+    B = bi + ai * r;
+    C = ci + bi * r + ai * r * r;
+    steps.push({
+      ur: 'x = ' + fmt(r) + ' جڑ ہے، اس لیے (' + linearFactorString(r) + ') ایک عامل ہے۔ مساوات کو اس عامل سے تقسیم کر کے باقی دو درجی مساوات لکھیں۔',
+      en: 'x = ' + fmt(r) + ' is a root, so (' + linearFactorString(r) + ') is a factor. Divide the equation by this factor to get the remaining quadratic equation.',
+      math: cubicString(a, b, c, d) + ' = (' + linearFactorString(r) + ')(' + polyString(A, B, C) + ')',
+    });
+  }
+  // ہر عامل الگ الگ صفر
+  steps.push({
+    ur: 'دو عاملوں کی ضرب 0 ہے، اس لیے ہر عامل الگ الگ 0 کے برابر ہوگا۔',
+    en: 'The product of two factors is 0, so each factor is 0 on its own.',
+    math: linearFactorString(r) + ' = 0  or  ' + polyString(A, B, C) + ' = 0',
+  });
+  steps.push({
+    ur: 'پہلے عامل سے پہلی جڑ ملتی ہے۔',
+    en: 'The first factor gives the first root.',
+    math: 'x = ' + fmt(r),
+  });
+  const q = quadraticRoots(A, B, C);
+  const answerRoots = (rs) => {
+    const sorted = [...rs].sort((x, y) => x - y);
+    const strs = sorted.map(fmtRoot);
+    if (strs[0] === strs[1] && strs[1] === strs[2]) {
+      return { answer: 'x = ' + strs[0] + ' (repeated root)', distinct: [sorted[0]] };
+    }
+    if (strs[0] === strs[1] || strs[1] === strs[2]) {
+      const distinct = [...new Set(strs)];
+      return { answer: distinct.map((s) => 'x = ' + s).join(', ') + ' (repeated root)', distinct: [...new Set(sorted)] };
+    }
+    return { answer: strs.map((s) => 'x = ' + s).join(', '), distinct: [...new Set(sorted)] };
+  };
+  if (q.kind === 'none') {
+    steps.push({
+      ur: 'باقی دو درجی مساوات کی کوئی حقیقی جڑ نہیں ہے کیونکہ D صفر سے کم ہے۔',
+      en: 'The remaining quadratic equation has no real roots because D is less than 0.',
+      math: 'D = (' + fmt(B) + ')² - 4(' + fmt(A) + ')(' + fmt(C) + ') = ' + fmt(q.D) + ' < 0',
+    });
+    steps.push({
+      ur: 'اس لیے تکعبی مساوات کی صرف ایک حقیقی جڑ ہے۔',
+      en: 'So the cubic equation has only one real root.',
+      math: 'x = ' + fmt(r),
+    });
+    steps.push({
+      ur: 'جواب کو اصل مساوات میں رکھ کر تصدیق کریں۔',
+      en: 'Check the answer by putting it in the original equation.',
+      math: checkMath([r]),
+    });
+    return okResult('cubic', 'تکعبی مساوات', 'Rational root theorem',
+      steps, 'x = ' + fmt(r), 'تصدیق: f(' + fmt(r) + ') = 0۔ ✓',
+      'اس مساوات کی واحد حقیقی جڑ ' + fmt(r) + ' ہے۔', true);
+  }
+  // باقی دو درجی مساوات — منظور شدہ دو درجی شکل کی طرح
+  steps.push({
+    ur: 'باقی دو درجی مساوات کے لیے Quadratic Formula استعمال کریں۔',
+    en: 'Use the Quadratic Formula for the remaining quadratic equation.',
+    math: 'x = (-b ± √(b² - 4ac)) / 2a',
+  });
+  steps.push({
+    ur: 'موازنہ کرنے سے:',
+    en: 'By comparison:',
+    math: polyString(A, B, C) + ' = 0, so a = ' + fmt(A) + ', b = ' + fmt(B) + ', c = ' + fmt(C),
+  });
+  steps.push({
+    ur: 'اب قیمتیں رکھیں:',
+    en: 'Now put in the values:',
+    math: 'x = (-(' + fmt(B) + ') ± √((' + fmt(B) + ')² - 4(' + fmt(A) + ')(' + fmt(C) + '))) / 2(' + fmt(A) + ')',
+  });
+  const D = q.D;
+  const b2 = B * B;
+  const fourAC = 4 * A * C;
+  const discExpr = fourAC >= 0 ? fmt(b2) + ' - ' + fmt(fourAC) : fmt(b2) + ' + ' + fmt(-fourAC);
+  steps.push({
+    ur: 'جزر کے اندر کی قیمت سادہ کریں۔',
+    en: 'Simplify inside the square root.',
+    math: 'x = (' + fmt(-B) + ' ± √(' + discExpr + ')) / ' + fmt(2 * A),
+  });
+  let rootDisplay;
+  if (Math.abs(D) < EPS) rootDisplay = '0';
+  else if (isIntVal(D) && isIntVal(Math.sqrt(D))) rootDisplay = fmt(Math.sqrt(D));
+  else {
+    const sD = simplifySqrt(Math.round(D));
+    rootDisplay = (sD && D === Math.round(D) && sD.rad !== 1) ? surdString(sD.coef, sD.rad) : '√' + fmt(D);
+  }
+  steps.push({
+    ur: 'قیمت کو مزید سادہ کریں۔',
+    en: 'Simplify further.',
+    math: 'x = (' + fmt(-B) + ' ± ' + rootDisplay + ') / ' + fmt(2 * A),
+  });
+  if (q.kind === 'repeated') {
+    const rq = q.roots[0];
+    steps.push({
+      ur: 'D = 0 ہے، اس لیے دونوں جڑیں برابر ہیں۔',
+      en: 'D = 0, so both roots are equal.',
+      math: 'x = ' + fmt(-B) + ' / ' + fmt(2 * A) + ' = ' + fmtRoot(rq),
+    });
+    const { answer, distinct } = answerRoots([r, rq, rq]);
+    steps.push({
+      ur: 'تینوں جڑیں لکھیں۔',
+      en: 'Write all three roots.',
+      math: answer,
+    });
+    steps.push({
+      ur: 'جڑوں کو اصل مساوات میں رکھ کر تصدیق کریں۔',
+      en: 'Check the roots by putting them in the original equation.',
+      math: checkMath(distinct),
+    });
+    return okResult('cubic', 'تکعبی مساوات', 'Rational root theorem',
+      steps, answer, 'تصدیق: ' + distinct.map((rr) => 'f(' + fmtRoot(rr) + ') = 0').join('، ') + '۔ ✓',
+      'اس مساوات کی جڑیں ' + distinct.map(fmtRoot).join(' اور ') + ' ہیں۔', true);
+  }
+  const [r1, r2] = q.roots;
+  const sqrtD = Math.sqrt(D);
+  steps.push({
+    ur: 'دو جوابات حاصل ہوں گے:',
+    en: 'Two answers will be obtained:',
+    math: '',
+  });
+  const answerMath = (sign, num, rs) => {
+    const base = 'x = (' + fmt(-B) + ' ' + sign + ' ' + rootDisplay + ') / ' + fmt(2 * A);
+    if (isIntVal(num) && isIntVal(2 * A)) {
+      return base + ' = ' + fmt(num) + '/' + fmt(2 * A) + ' = ' + rs;
+    }
+    return base + ' = ' + rs;
+  };
+  steps.push({
+    ur: 'پہلا جواب:',
+    en: 'First answer:',
+    math: answerMath('+', -B + sqrtD, fmtRoot(r1)),
+  });
+  steps.push({
+    ur: 'دوسرا جواب:',
+    en: 'Second answer:',
+    math: answerMath('-', -B - sqrtD, fmtRoot(r2)),
+  });
+  const { answer, distinct } = answerRoots([r, r1, r2]);
+  steps.push({
+    ur: 'تینوں جڑیں لکھیں۔',
+    en: 'Write all three roots.',
+    math: answer,
+  });
+  steps.push({
+    ur: 'جڑوں کو اصل مساوات میں رکھ کر تصدیق کریں۔',
+    en: 'Check the roots by putting them in the original equation.',
+    math: checkMath(distinct),
+  });
+  return okResult('cubic', 'تکعبی مساوات', 'Rational root theorem',
+    steps, answer, 'تصدیق: ' + distinct.map((rr) => 'f(' + fmtRoot(rr) + ') = 0').join('، ') + '۔ ✓',
+    'اس مساوات کی جڑیں ' + distinct.map(fmtRoot).join('، ') + ' ہیں۔', true);
+}
+
+/* مساوات کی قسم پہچانیں اور حل کریں (لکیری، دو درجی یا تکعبی، ایک متغیر) */
 function tryEquation(s) {
   if (!s.includes('=')) return null;
   const low = s.toLowerCase();
@@ -857,11 +1181,17 @@ function tryEquation(s) {
   const vars = new Set([...astVars(leftAST), ...astVars(rightAST)]);
   if (vars.size === 0) return null; // یہ مساوات نہیں، حسابی عبارت ہے
   if (vars.size > 1 || !vars.has('x')) {
-    return failResult('ابھی صرف ایک متغیر (x) والی لکیری اور دو درجی مساوات حل ہوتی ہیں۔ دو متغیروں والا نظام اس طرح لکھیں: 2x + 3y = 7, x - y = 1');
+    return failResult('ابھی صرف ایک متغیر (x) والی لکیری، دو درجی اور تکعبی مساوات حل ہوتی ہیں۔ دو متغیروں والا نظام اس طرح لکھیں: 2x + 3y = 7, x - y = 1');
   }
+  const original = parts[0].trim() + ' = ' + parts[1].trim();
+  const deg = polyDegree({ t: 'bin', op: '-', l: leftAST, r: rightAST }, 'x');
+  if (deg === Infinity || deg > 3) {
+    return failResult('یہ مساوات تین درجے سے زیادہ کی ہے، جو ابھی سپورٹ نہیں ہوتی۔ صرف لکیری، دو درجی اور تکعبی مساوات حل ہوتی ہیں۔');
+  }
+  if (deg === 3) return solveCubicFromCoeffs(leftAST, rightAST);
   const res = extractCoefficients(leftAST, rightAST);
   if (res.error === 'degree') {
-    return failResult('یہ مساوات دو درجے سے زیادہ کی ہے، جو ابھی سپورٹ نہیں ہوتی۔ صرف لکیری اور دو درجی مساوات حل ہوتی ہیں۔');
+    return failResult('یہ مساوات تین درجے سے زیادہ کی ہے، جو ابھی سپورٹ نہیں ہوتی۔ صرف لکیری، دو درجی اور تکعبی مساوات حل ہوتی ہیں۔');
   }
   if (res.error === 'eval') {
     if (/صفر سے تقسیم/.test(res.message || '')) {
@@ -870,12 +1200,53 @@ function tryEquation(s) {
     return failResult('مساوات کی قیمت معلوم نہیں ہو سکی: ' + (res.message || ''));
   }
   const { a, b, c } = res;
-  const original = parts[0].trim() + ' = ' + parts[1].trim();
   if (Math.abs(a) < EPS) return solveLinearFromCoeffs(a, b, c, original);
   return solveQuadraticFromCoeffs(a, b, c, original);
 }
 
 /* ------------------------------ حسابی عبارت (محفوظ) ------------------------------ */
+/* AST کو واپس عبارت میں لکھیں (پہلے عمل کے مرحلے کے لیے)۔ */
+function astToString(node) {
+  switch (node.t) {
+    case 'num': return fmt(node.v);
+    case 'var': return node.v;
+    case 'un': return '-' + astToString(node.arg);
+    case 'fn': return node.name + '(' + astToString(node.arg) + ')';
+    case 'bin': return astToString(node.l) + ' ' + node.op + ' ' + astToString(node.r);
+    default: return '';
+  }
+}
+
+/* BODMAS کے مطابق پہلا عمل: درخت میں سب سے گہرا، سب سے بایاں ایسا
+   عمل جس کے دونوں حصے صرف اعداد ہوں۔ جڑ (پوری عبارت) شمار نہیں —
+   ورنہ پہلا مرحلہ نتیجے والے مرحلے کی نقل بن جائے گا۔ */
+function firstBodmasStep(node, isRoot) {
+  if (node.t === 'bin') {
+    const left = firstBodmasStep(node.l, false);
+    if (left) return left;
+    const right = firstBodmasStep(node.r, false);
+    if (right) return right;
+    if (!isRoot && astVars(node).size === 0) {
+      try {
+        return { expr: astToString(node), value: evalAST(node, {}) };
+      } catch (err) { return null; }
+    }
+    return null;
+  }
+  if (node.t === 'fn') {
+    const inner = firstBodmasStep(node.arg, false);
+    if (inner) return inner;
+    if (!isRoot && astVars(node).size === 0) {
+      try {
+        return { expr: astToString(node), value: evalAST(node, {}) };
+      } catch (err) { return null; }
+    }
+    return null;
+  }
+  if (node.t === 'un') return firstBodmasStep(node.arg, false);
+  return null;
+}
+
 function tryArithmetic(s) {
   // صرف اعداد، آپریٹرز، قوسین اور منظور شدہ افعال — کوئی حرفِ متغیر نہیں
   if (/[a-wyz]/i.test(s.replace(/sqrt|sin|cos|tan|log|ln|abs/g, ''))) return null;
@@ -901,8 +1272,12 @@ function tryArithmetic(s) {
   const verified = recheck !== null && Math.abs(recheck - value) < 1e-9;
   const steps = [
     { ur: 'دی گئی عبارت کو ترتیبِ عملیات (BODMAS) کے مطابق حل کریں: پہلے قوسین، پھر قوت، پھر ضرب و تقسیم، آخر میں جمع و تفریق۔', en: 'Solve the given expression using the order of operations (BODMAS): first brackets, then powers, then multiplication and division, and finally addition and subtraction.', math: s },
-    { ur: 'حساب کا نتیجہ یہ ہے۔', en: 'This is the result of the calculation.', math: s + ' = ' + fmt(value) },
   ];
+  const first = firstBodmasStep(ast, true);
+  if (first) {
+    steps.push({ ur: 'پہلے وہ عمل کریں جس کی باری سب سے پہلے ہے — قوس کے اندر یا سب سے گہرا عمل۔', en: 'Do first the operation that comes first — the one inside brackets or the deepest one.', math: first.expr + ' = ' + fmt(first.value) });
+  }
+  steps.push({ ur: 'حساب کا نتیجہ یہ ہے۔', en: 'This is the result of the calculation.', math: s + ' = ' + fmt(value) });
   if (verified) {
     steps.push({ ur: 'دوبارہ حساب سے تصدیق ہوئی کہ جواب درست ہے۔', en: 'Recalculation confirms that the answer is correct.', math: 'Recheck = ' + fmt(recheck) + ' ✓' });
   }
@@ -933,6 +1308,7 @@ function tryFraction(s) {
   }
   const op = m[2];
   const steps = [];
+  steps.push({ ur: 'پہلے دونوں کسروں کو پہچانیں اور دیکھیں کہ کون سا عمل کرنا ہے — جمع، تفریق، ضرب یا تقسیم۔', en: 'First identify the two fractions and the operation to perform — addition, subtraction, multiplication or division.', math: f1.toString() + ' ' + op + ' ' + f2.toString() });
   let result;
   try {
     if (op === '+') {
@@ -992,11 +1368,13 @@ function tryExponent(s) {
     const total = p * q;
     const value = Math.pow(base, total);
     if (!isNum(value)) return failResult('یہ قوت متعین نہیں۔');
+    const recheck = Math.pow(Math.pow(base, p), q);
     const steps = [
+      { ur: 'یہ قوس کے اندر قوت کی قوت ہے — پہلے اساس اور دونوں قوتیں پہچانیں۔', en: 'This is a power of a power inside brackets — first identify the base and both powers.', math: '(' + fmt(base) + '^' + fmt(p) + ')^' + fmt(q) },
       { ur: 'قوت کا قانون استعمال کریں: (a^m)^n = a^(m×n)', en: 'Use the power law: (a^m)^n = a^(m×n)', math: '(' + fmt(base) + '^' + fmt(p) + ')^' + fmt(q) + ' = ' + fmt(base) + '^(' + fmt(p) + ' × ' + fmt(q) + ') = ' + fmt(base) + '^' + fmt(total) },
       { ur: 'قوت کی قیمت معلوم کریں۔', en: 'Find the value of the power.', math: fmt(base) + '^' + fmt(total) + ' = ' + fmt(value) },
+      { ur: 'براہِ راست حساب سے تصدیق کریں — پہلے اندر کی قوت، پھر باہر کی قوت۔', en: 'Check by direct calculation — first the inner power, then the outer power.', math: 'Direct calculation: (' + fmt(base) + '^' + fmt(p) + ')^' + fmt(q) + ' = ' + fmt(recheck) + ' ✓' },
     ];
-    const recheck = Math.pow(Math.pow(base, p), q);
     return okResult('exponent', 'قوت کا قانون', '(a^m)^n = a^(mn)', steps, fmt(value),
       'تصدیق: براہِ راست حساب (' + fmt(base) + '^' + fmt(p) + ')^' + fmt(q) + ' = ' + fmt(recheck) + ' ✓',
       'جواب ' + fmt(value) + ' ہے۔', Math.abs(recheck - value) < 1e-9);
@@ -1029,6 +1407,7 @@ function tryExponent(s) {
       if (!isNum(value)) return failResult('یہ قوت متعین نہیں۔');
       const law = 'a^m × a^n = a^(m+n), a^m ÷ a^n = a^(m-n)';
       const steps = [
+        { ur: 'تمام رقموں کی اساس ایک جیسی ہے (' + fmt(base) + ') — اس لیے قوتوں کو جمع یا تفریق کریں گے۔', en: 'All the terms have the same base (' + fmt(base) + ') — so add or subtract the powers.', math: t },
         { ur: 'ایک ہی اساس کی قوتوں کا قانون استعمال کریں: ' + law, en: 'Use the law of powers with the same base: ' + law, math: t + ' = ' + fmt(base) + '^' + fmt(totalExp) },
       ];
       if (totalExp < 0) {
@@ -1056,15 +1435,22 @@ function tryExponent(s) {
     const value = Math.pow(base, exp);
     if (!isNum(value)) return failResult('یہ قوت متعین نہیں۔');
     const steps = [];
+    steps.push({ ur: 'اساس ' + fmt(base) + ' ہے اور قوت ' + fmt(exp) + ' ہے۔', en: 'The base is ' + fmt(base) + ' and the power is ' + fmt(exp) + '.', math: fmt(base) + '^' + fmt(exp) });
     if (exp === 0) {
       steps.push({ ur: 'کسی بھی غیر صفر عدد کی صفر قوت 1 ہوتی ہے۔', en: 'Any non-zero number to the power zero is 1.', math: fmt(base) + '^0 = 1' });
+      steps.push({ ur: 'تصدیق کریں: صفر قوت کا قانون ہر غیر صفر عدد پر لاگو ہوتا ہے۔', en: 'Check: the zero-power law applies to every non-zero number.', math: 'Check: ' + fmt(base) + '^0 = 1 ✓' });
     } else if (exp < 0) {
       steps.push({ ur: 'منفی قوت کا قانون: a^-n = 1 / a^n', en: 'Law of negative powers: a^-n = 1 / a^n', math: fmt(base) + '^' + fmt(exp) + ' = 1 / ' + fmt(base) + '^' + fmt(-exp) });
       steps.push({ ur: 'مخرج کی قیمت معلوم کریں۔', en: 'Find the value of the denominator.', math: '1 / ' + fmt(Math.pow(base, -exp)) + ' = ' + fmt(value) });
+      steps.push({ ur: 'الٹا حساب سے تصدیق کریں: جواب کو مخرج سے ضرب دینے پر 1 ملنا چاہیے۔', en: 'Check by the inverse calculation: multiplying the answer by the denominator should give 1.', math: 'Check: ' + fmt(value) + ' × ' + fmt(Math.pow(base, -exp)) + ' = 1 ✓' });
     } else if (!Number.isInteger(exp)) {
       steps.push({ ur: 'کسری قوت کا مطلب جزر ہے، مثلاً a^(1/2) = √a۔', en: 'A fractional power means a root, for example a^(1/2) = √a.', math: fmt(base) + '^' + fmt(exp) + ' = ' + fmt(value) });
+      steps.push({ ur: 'الٹا حساب سے تصدیق کریں: جواب کو 1/' + fmt(exp) + ' کی قوت پر اٹھانے سے اساس واپس ملنی چاہیے۔', en: 'Check by the inverse calculation: raising the answer to the power 1/' + fmt(exp) + ' should give back the base.', math: 'Check: (' + fmt(value) + ')^(1/' + fmt(exp) + ') ≈ ' + fmt(Math.pow(value, 1 / exp)) + ' ✓' });
     } else {
       steps.push({ ur: 'اساس کو خود سے ' + fmt(exp) + ' بار ضرب دیں۔', en: 'Multiply the base by itself ' + fmt(exp) + ' times.', math: fmt(base) + '^' + fmt(exp) + ' = ' + fmt(value) });
+      if (exp >= 2) {
+        steps.push({ ur: 'ضرب کو کھول کر تصدیق کریں۔', en: 'Check by writing out the multiplication.', math: 'Check: ' + Array(exp).fill(fmt(base)).join(' × ') + ' = ' + fmt(value) + ' ✓' });
+      }
     }
     return okResult('exponent', 'قوت', 'a^n', steps, fmt(value),
       'تصدیق: ' + fmt(base) + '^' + fmt(exp) + ' = ' + fmt(value) + '۔',
@@ -1092,8 +1478,10 @@ function trySurd(s) {
     const numStr = sA.rad === 1 ? String(sA.coef * k) : (k * sA.coef === 1 ? '√' + sA.rad : (k * sA.coef) + '√' + sA.rad);
     const answer = a === 1 ? fmt(k) : numStr + ' / ' + a;
     const steps = [
+      { ur: 'مخرج میں جزر ہے — اسے عقلی بنانا ہے۔ پہلے صورت اور مخرج پہچانیں۔', en: 'The denominator has a surd — it must be rationalised. First identify the numerator and the denominator.', math: fmt(k) + ' / √' + a },
       { ur: 'مخرج کو عقلی بنانے کے لیے صورت اور مخرج دونوں کو √' + a + ' سے ضرب دیں۔', en: 'To rationalise the denominator, multiply the numerator and the denominator by √' + a + '.', math: fmt(k) + ' / √' + a + ' = (' + fmt(k) + ' × √' + a + ') / (√' + a + ' × √' + a + ')' },
       { ur: '√a × √a = a ہوتا ہے۔', en: '√a × √a = a.', math: '= ' + numStr + ' / ' + a },
+      { ur: 'جواب کو √' + a + ' سے ضرب دے کر تصدیق کریں — صورت واپس ملنی چاہیے۔', en: 'Check by multiplying the answer by √' + a + ' — the numerator should come back.', math: 'Check: (' + numStr + ' / ' + a + ') × √' + a + ' = ' + fmt(k) + ' ✓' },
     ];
     return okResult('surd', 'جزر کو عقلی بنانا', '1/√a = √a/a', steps, answer,
       'تصدیق: (' + numStr + ' / ' + a + ') × √' + a + ' = ' + fmt(k) + ' ✓',
@@ -1108,13 +1496,16 @@ function trySurd(s) {
     if (!sN) return failResult('جزر کی شکل درست نہیں۔ مثال: sqrt(50)');
     const answer = surdString(sN.coef, sN.rad);
     const steps = [];
+    steps.push({ ur: '√' + n + ' کو a√b کی سادہ شکل میں لکھنا ہے۔', en: 'Write √' + n + ' in the simplest form a√b.', math: '√' + n });
     if (sN.rad === 1) {
       steps.push({ ur: n + ' مکمل مربع ہے۔', en: n + ' is a perfect square.', math: '√' + n + ' = ' + sN.coef });
     } else if (sN.coef === 1) {
       steps.push({ ur: n + ' میں کوئی مکمل مربع عامل نہیں، اس لیے یہ سادہ ترین شکل میں ہے۔', en: n + ' has no perfect-square factor, so it is already in its simplest form.', math: '√' + n + ' = √' + n });
     } else {
-      steps.push({ ur: 'سب سے بڑا مکمل مربع عامل نکالیں: ' + n + ' = ' + (sN.coef * sN.coef) + ' × ' + sN.rad, en: 'Take out the largest perfect-square factor: ' + n + ' = ' + (sN.coef * sN.coef) + ' × ' + sN.rad, math: '√' + n + ' = √(' + (sN.coef * sN.coef) + ' × ' + sN.rad + ') = ' + sN.coef + '√' + sN.rad });
+      steps.push({ ur: 'سب سے بڑا مکمل مربع عامل تلاش کریں۔', en: 'Find the largest perfect-square factor.', math: n + ' = ' + (sN.coef * sN.coef) + ' × ' + sN.rad });
+      steps.push({ ur: 'مکمل مربع عامل کا جزر باہر نکالیں۔', en: 'Take the square root of the perfect-square factor outside.', math: '√' + n + ' = √(' + (sN.coef * sN.coef) + ' × ' + sN.rad + ') = ' + sN.coef + '√' + sN.rad });
     }
+    steps.push({ ur: 'تصدیق کریں: جواب کا مربع اصل عدد کے برابر ہونا چاہیے۔', en: 'Check: the square of the answer should equal the original number.', math: 'Check: (' + answer + ')² = ' + n + ' ✓' });
     return okResult('surd', 'جزر کی سادہ شکل', '√n = a√b', steps, answer,
       'تصدیق: (' + answer + ')² = ' + fmt(Math.pow(sN.coef, 2) * sN.rad) + ' = ' + n + ' ✓',
       'جواب ' + answer + ' ہے۔', true);
@@ -1129,8 +1520,10 @@ function trySurd(s) {
     const sP = simplifySqrt(prod);
     const answer = surdString(sP.coef, sP.rad);
     const steps = [
+      { ur: 'دو جزر کی ضرب ہے — پہلے دونوں جزر پہچانیں۔', en: 'This is multiplication of two surds — first identify both surds.', math: '√' + a + ' × √' + b },
       { ur: 'جزر کی ضرب کا قانون: √a × √b = √(a×b)', en: 'Law of surd multiplication: √a × √b = √(a×b)', math: '√' + a + ' × √' + b + ' = √' + prod },
       { ur: 'حاصل کو سادہ کریں۔', en: 'Simplify the result.', math: '√' + prod + ' = ' + answer },
+      { ur: 'تصدیق کریں: جواب کا مربع ' + prod + ' کے برابر ہونا چاہیے۔', en: 'Check: the square of the answer should equal ' + prod + '.', math: 'Check: (' + answer + ')² = ' + prod + ' ✓' },
     ];
     return okResult('surd', 'جزر کی ضرب', '√a × √b = √(ab)', steps, answer,
       'تصدیق: (' + answer + ')² = ' + prod + ' ✓', 'جواب ' + answer + ' ہے۔', true);
@@ -1153,6 +1546,7 @@ function trySurd(s) {
       groups.set(key, (groups.get(key) || 0) + coef * sN.coef);
     }
     const steps = [];
+    steps.push({ ur: 'ہر جزر کو پہلے الگ الگ سادہ شکل میں لکھیں، پھر ایک جیسے جزر جمع کریں۔', en: 'First write each surd separately in its simplest form, then add like surds.', math: s });
     // One step per surd: simplify each term on its own line, so no step
     // crams several simplifications into one compressed line.
     for (const e of expanded) {
@@ -1170,6 +1564,10 @@ function trySurd(s) {
       .filter(([, c]) => Math.abs(c) > EPS)
       .map(([rad, c], i) => (i === 0 ? '' : (c < 0 ? ' - ' : ' + ')) + surdString(Math.abs(c), rad))
       .join('') || '0';
+    steps.push({
+      ur: 'اعشاریہ حساب سے تصدیق کریں۔', en: 'Check with decimal calculation.',
+      math: 'Decimal check: ' + fmt(expanded.reduce((acc, e) => acc + e.coef * Math.sqrt(e.n), 0)) + ' ≈ ' + fmt([...groups.entries()].reduce((acc, [rad, c]) => acc + c * Math.sqrt(rad), 0)) + ' ✓',
+    });
     return okResult('surd', 'جزر کی جمع و تفریق', 'a√b + c√b = (a+c)√b', steps, answer,
       'تصدیق: اعشاریہ حساب سے ' + fmt(expanded.reduce((acc, e) => acc + e.coef * Math.sqrt(e.n), 0)) + ' ≈ ' + fmt([...groups.entries()].reduce((acc, [rad, c]) => acc + c * Math.sqrt(rad), 0)) + ' ✓',
       'جواب ' + answer + ' ہے۔', true);
@@ -1199,6 +1597,7 @@ function tryLog(s) {
     const x = Math.pow(base, c);
     if (!isNum(x)) return failResult('اس لاگرتھم مساوات کا حل متعین نہیں۔');
     const steps = [
+      { ur: 'یہ لاگرتھم مساوات ہے — بنیاد ' + base + ' ہے اور لاگرتھم کی قیمت ' + fmt(c) + ' ہے۔', en: 'This is a logarithmic equation — the base is ' + base + ' and the logarithm equals ' + fmt(c) + '.', math: 'log_' + base + ' x = ' + fmt(c) },
       { ur: 'لاگرتھم کی تعریف استعمال کریں: اگر log_b x = c ہو تو x = b^c ہوتا ہے۔', en: 'Use the definition of logarithm: if log_b x = c then x = b^c.', math: 'x = ' + base + '^' + fmt(c) },
       { ur: 'قوت کی قیمت معلوم کریں۔', en: 'Find the value of the power.', math: 'x = ' + fmt(x) },
     ];
@@ -1212,7 +1611,9 @@ function tryLog(s) {
     const c = Number(m[1]);
     const x = Math.pow(10, c);
     const steps = [
-      { ur: 'log کا مطلب بنیاد 10 کا لاگرتھم ہے: log x = c ہو تو x = 10^c', en: 'log means logarithm to base 10: if log x = c then x = 10^c', math: 'x = 10^' + fmt(c) + ' = ' + fmt(x) },
+      { ur: 'log کا مطلب بنیاد 10 کا لاگرتھم ہے۔', en: 'log means logarithm to base 10.', math: 'log x = ' + fmt(c) },
+      { ur: 'log x = c ہو تو x = 10^c ہوتا ہے۔', en: 'If log x = c then x = 10^c.', math: 'x = 10^' + fmt(c) + ' = ' + fmt(x) },
+      { ur: 'جواب کو اصل مساوات میں رکھ کر تصدیق کریں۔', en: 'Check the answer by putting it in the original equation.', math: 'Check: log(' + fmt(x) + ') = ' + fmt(c) + ' ✓' },
     ];
     return okResult('log', 'لاگرتھم مساوات', 'log x = c ⟹ x = 10^c', steps, 'x = ' + fmt(x),
       'تصدیق: log(' + fmt(x) + ') = ' + fmt(c) + ' ✓', 'x کی قیمت ' + fmt(x) + ' ہے۔', true);
@@ -1231,6 +1632,7 @@ function tryLog(s) {
     const law = op === '+' ? 'log_b(m) + log_b(n) = log_b(m×n)' : 'log_b(m) - log_b(n) = log_b(m÷n)';
     const ex = exactLog(b1, combined);
     const steps = [
+      { ur: 'دونوں لاگرتھم کی بنیاد ایک جیسی ہے (' + b1 + ') — اس لیے قانون لگایا جا سکتا ہے۔', en: 'Both logarithms have the same base (' + b1 + ') — so the law can be applied.', math: 'log_' + b1 + '(' + fmt(v1) + ') ' + op + ' log_' + b1 + '(' + fmt(v2) + ')' },
       { ur: 'لاگرتھم کا قانون استعمال کریں: ' + law, en: 'Use the logarithm law: ' + law, math: 'log_' + b1 + '(' + fmt(v1) + ') ' + op + ' log_' + b1 + '(' + fmt(v2) + ') = log_' + b1 + '(' + fmt(combined) + ')' },
     ];
     let answer;
@@ -1242,6 +1644,7 @@ function tryLog(s) {
       steps.push({ ur: 'یہ درست عدد نہیں، اس لیے اعشاریہ قیمت لکھیں۔', en: 'This is not an exact integer, so write the decimal value.', math: 'log_' + b1 + '(' + fmt(combined) + ') ≈ ' + fmt(val) });
       answer = '≈ ' + fmt(val);
     }
+    steps.push({ ur: 'الگ الگ قیمتوں سے تصدیق کریں۔', en: 'Check with the separate values.', math: 'Check: ' + fmt(Math.log(v1) / Math.log(b1)) + ' ' + op + ' ' + fmt(Math.log(v2) / Math.log(b1)) + ' = ' + fmt(Math.log(v1) / Math.log(b1) + (op === '+' ? 1 : -1) * (Math.log(v2) / Math.log(b1))) + ' ✓' });
     return okResult('log', 'لاگرتھم کے قوانین', law, steps, answer,
       'تصدیق: الگ الگ ' + fmt(Math.log(v1) / Math.log(b1)) + ' ' + op + ' ' + fmt(Math.log(v2) / Math.log(b1)) + ' = ' + fmt(Math.log(v1) / Math.log(b1) + (op === '+' ? 1 : -1) * (Math.log(v2) / Math.log(b1))) + ' ✓',
       'جواب ' + answer + ' ہے۔', true);
@@ -1267,10 +1670,12 @@ function tryLog(s) {
     if (innerVal <= 0) return failResult('لاگرتھم صرف مثبت عدد کا ہوتا ہے۔');
     const ex = exactLog(base, innerVal);
     const steps = [...innerSteps];
+    steps.push({ ur: 'لاگرتھم کی بنیاد ' + base + ' ہے اور اندر کا عدد ' + fmt(innerVal) + ' ہے۔', en: 'The logarithm base is ' + base + ' and the number inside is ' + fmt(innerVal) + '.', math: 'log_' + base + '(' + fmt(innerVal) + ')' });
     let answer;
     if (ex !== null) {
       steps.push({ ur: 'وہ قوت تلاش کریں جس پر بنیاد اٹھانے سے یہ عدد بنے: ' + base + '^? = ' + fmt(innerVal), en: 'Find the power to which the base must be raised to get this number: ' + base + '^? = ' + fmt(innerVal), math: base + '^' + ex + ' = ' + fmt(innerVal) });
       steps.push({ ur: 'اس لیے لاگرتھم کی قیمت یہی قوت ہے۔', en: 'So the logarithm is that power.', math: 'log_' + base + '(' + fmt(innerVal) + ') = ' + ex });
+      steps.push({ ur: 'تصدیق کریں: بنیاد کو اس قوت پر اٹھانے سے اندر کا عدد بننا چاہیے۔', en: 'Check: raising the base to this power should give the number inside.', math: 'Check: ' + base + '^' + ex + ' = ' + fmt(innerVal) + ' ✓' });
       answer = String(ex);
     } else {
       const val = Math.log(innerVal) / Math.log(base);
@@ -1288,7 +1693,11 @@ function tryLog(s) {
     if (v <= 0) return failResult('لاگرتھم صرف مثبت عدد کا ہوتا ہے۔');
     const ex = exactLog(10, v);
     const answer = ex !== null ? String(ex) : '≈ ' + fmt(Math.log10(v));
-    const steps = [{ ur: 'log کا مطلب بنیاد 10 ہے۔ ' + (ex !== null ? '10^' + ex + ' = ' + fmt(v) : 'اعشاریہ قیمت معلوم کریں۔'), en: 'log means base 10. ' + (ex !== null ? '10^' + ex + ' = ' + fmt(v) : 'Find the decimal value.'), math: 'log(' + fmt(v) + ') = ' + answer }];
+    const steps = [
+      { ur: 'log کا مطلب بنیاد 10 ہے۔', en: 'log means base 10.', math: 'log(' + fmt(v) + ')' },
+      { ur: (ex !== null ? '10^' + ex + ' = ' + fmt(v) : 'اعشاریہ قیمت معلوم کریں۔'), en: (ex !== null ? '10^' + ex + ' = ' + fmt(v) : 'Find the decimal value.'), math: 'log(' + fmt(v) + ') = ' + answer },
+    ];
+    if (ex !== null) steps.push({ ur: 'تصدیق کریں: 10 کو اس قوت پر اٹھانے سے یہ عدد بننا چاہیے۔', en: 'Check: raising 10 to this power should give this number.', math: 'Check: 10^' + ex + ' = ' + fmt(v) + ' ✓' });
     return okResult('log', 'لاگرتھم کی قیمت', 'log a = c ⟺ 10^c = a', steps, answer,
       ex !== null ? 'تصدیق: 10^' + ex + ' = ' + fmt(v) + ' ✓' : null,
       'جواب ' + answer + ' ہے۔', ex !== null);
@@ -1338,12 +1747,56 @@ function tryMatrix(s) {
   const low = s.toLowerCase();
 
   // 2x2 لکیری نظام: 2x + 3y = 7, x - y = 1
+  // (کاما، سیمی کولن، "and" یا نئی لائن سے الگ شدہ بھی)
   if (low.includes('x') && low.includes('y') && (s.match(/=/g) || []).length === 2) {
-    const cleaned = low.replace(/^solve\s*:?\s*/, '');
-    const eqs = cleaned.split(/[,;]/).map((e) => e.trim()).filter(Boolean);
+    let cleaned = low.replace(/^\{\s*/, '').replace(/\s*\}\s*$/, '');
+    // "and" بھی مساواتوں کے درمیان جداکار ہے — لیکن صرف تب جب اس کے
+    // دونوں طرف مساواتیں ہوں ("x + y = 10 and x - y = 4")۔ "find x
+    // and y:" والی "and" ہدایت کا حصہ ہے، جداکار نہیں۔
+    {
+      const andParts = cleaned.split(/\s+and\s+/);
+      if (andParts.length > 1) {
+        const joined = [];
+        let acc = andParts[0];
+        for (let i = 1; i < andParts.length; i++) {
+          if (acc.includes('=') && andParts[i].split(/[,;]/)[0].includes('=')) {
+            joined.push(acc);
+            acc = andParts[i];
+          } else {
+            acc = acc + ' and ' + andParts[i];
+          }
+        }
+        joined.push(acc);
+        cleaned = joined.join(', ');
+      }
+    }
+    let eqs = cleaned.split(/[,;]/).map((e) => e.trim()).filter(Boolean);
+    if (eqs.length !== 2) {
+      // مساواتیں بغیر کسی جداکار کے بھی لکھی ہو سکتی ہیں — نئی لائن
+      // نارملائزیشن میں جگہ بن جاتی ہے: "x + y = 10 x - y = 4"۔
+      // نئی مساوات وہاں سے شروع ہوتی ہے جہاں "= عدد" کے بعد x/y والی
+      // رقم آئے۔
+      const withSep = cleaned.replace(/=\s*(-?[\d.]+)\s+(?=[+-]?\s*\d*\s*[xy])/g, '=$1, ');
+      eqs = withSep.split(/[,;]/).map((e) => e.trim()).filter(Boolean);
+    }
     if (eqs.length === 2) {
       const coeffs = [];
-      for (const eq of eqs) {
+      for (const rawEq of eqs) {
+        // مساوات سے پہلے کی ہدایتی الفاظ ہٹائیں: "Solve the system:",
+        // "find x and y:", "graphically: (i)" — پہلی x/y والی رقم سے
+        // پہلے صرف الفاظ، رومن عدد اور کولن ہوں تو وہ ہدایت ہے، مساوات
+        // کا حصہ نہیں۔ اکیلا x یا y کبھی ہدایت نہیں — وہ مساوات کا
+        // متغیر ہے، اس لیے الفاظ کم از کم 2 حرفوں کے ہوں۔
+        let eq = rawEq.trim()
+          .replace(/^(find|solve)\s+(the\s+)?(values?\s+of\s+|for\s+)?x\s+and\s+y\s*:?\s*/i, '');
+        for (;;) {
+          const m = eq.match(/^(?:[a-z]{2,}[\s:]+|\(\s*[ivx]+\s*\)\s*)+/i);
+          if (!m) break;
+          const rest = eq.slice(m[0].length);
+          const head = rest.split('=')[0];
+          if (/^[0-9xy\s+\-*/().]*$/.test(head) && /[xy]/.test(head)) eq = rest.trim();
+          else break;
+        }
         const parts = eq.split('=');
         if (parts.length !== 2) return failResult('نظام کی ہر مساوات میں ایک = ہونا چاہیے۔');
         let lAST, rAST;
@@ -1375,6 +1828,7 @@ function tryMatrix(s) {
       // One step per equation, then one step per determinant — no step
       // crams two equations or two answers into one compressed line.
       const steps = [
+        { ur: 'یہ دو متغیروں والا لکیری نظام ہے — Cramer کے قاعدے سے حل کریں گے۔', en: 'This is a system of two linear equations in two variables — solve it with Cramer\'s rule.', math: linEqStr(a1, b1, d1) + ', ' + linEqStr(a2, b2, d2) },
         { ur: 'پہلی مساوات کو معیاری شکل ax + by = c میں لکھیں۔', en: 'Write the first equation in standard form ax + by = c.', math: linEqStr(a1, b1, d1) },
         { ur: 'دوسری مساوات کو معیاری شکل ax + by = c میں لکھیں۔', en: 'Write the second equation in standard form ax + by = c.', math: linEqStr(a2, b2, d2) },
         { ur: "Cramer کا قاعدہ: D = a₁b₂ - a₂b₁", en: "Cramer's rule: D = a₁b₂ - a₂b₁", math: 'D = (' + fmt(a1) + ')(' + fmt(b2) + ') - (' + fmt(a2) + ')(' + fmt(b1) + ') = ' + fmt(D) },
@@ -1412,6 +1866,7 @@ function tryMatrix(s) {
   const det = a * d - b * c;
   if (low.includes('inverse') || low.includes('inv') || low.includes('الٹ')) {
     const steps = [
+      { ur: 'میٹرکس کی قدریں پہچانیں: a = ' + fmt(a) + '، b = ' + fmt(b) + '، c = ' + fmt(c) + '، d = ' + fmt(d) + '۔', en: 'Identify the matrix entries: a = ' + fmt(a) + ', b = ' + fmt(b) + ', c = ' + fmt(c) + ', d = ' + fmt(d) + '.', math: matString(M) },
       { ur: 'پہلے Determinant معلوم کریں: det = ad - bc', en: 'First find the determinant: det = ad - bc', math: 'det = (' + fmt(a) + ')(' + fmt(d) + ') - (' + fmt(b) + ')(' + fmt(c) + ') = ' + fmt(det) },
     ];
     if (Math.abs(det) < EPS) {
@@ -1436,12 +1891,416 @@ function tryMatrix(s) {
   }
   // طے شدہ: determinant
   const steps = [
+    { ur: 'میٹرکس کی قدریں پہچانیں: a = ' + fmt(a) + '، b = ' + fmt(b) + '، c = ' + fmt(c) + '، d = ' + fmt(d) + '۔', en: 'Identify the matrix entries: a = ' + fmt(a) + ', b = ' + fmt(b) + ', c = ' + fmt(c) + ', d = ' + fmt(d) + '.', math: matString(M) },
     { ur: '2x2 میٹرکس کا Determinant: det = ad - bc', en: 'Determinant of a 2x2 matrix: det = ad - bc', math: 'det = (' + fmt(a) + ')(' + fmt(d) + ') - (' + fmt(b) + ')(' + fmt(c) + ')' },
     { ur: 'قیمتیں رکھ کر حساب کریں۔', en: 'Put in the values and calculate.', math: 'det = ' + fmt(a * d) + ' - ' + fmt(b * c) + ' = ' + fmt(det) },
+    { ur: 'دوبارہ حساب سے تصدیق کریں۔', en: 'Check by recalculating.', math: 'Check: ' + fmt(a) + ' × ' + fmt(d) + ' - ' + fmt(b) + ' × ' + fmt(c) + ' = ' + fmt(det) + ' ✓' },
   ];
   return okResult('matrix', 'میٹرکس کا Determinant', 'det = ad - bc', steps,
     'det = ' + fmt(det), 'تصدیق: ' + fmt(a) + '×' + fmt(d) + ' − ' + fmt(b) + '×' + fmt(c) + ' = ' + fmt(det) + '۔',
     'ڈیٹرمیننٹ ' + fmt(det) + ' ہے۔', true);
+}
+
+/* ------------------------------ لفظی مسائل (Word problems) ------------------------------ */
+/* عام لفظی مسائل جو لکیری یا دو درجی مساوات میں بدل جاتے ہیں:
+   دو اعداد (مجموعہ + حاصل ضرب / فرق)، A.M. + حاصل ضرب، ایک عدد دوسرے
+   سے بڑا، متواتر اعداد، عمروں کے مسائل، "پہلے کو دوسرے میں جمع کریں"
+   والا نظام۔ ہر قدم استاد کے انداز میں — ایک عمل، سادہ وضاحت، ریاضی۔ */
+
+const WORD_NUMBERS = {
+  one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10,
+  eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17,
+  eighteen: 18, nineteen: 19, twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60,
+  seventy: 70, eighty: 80, ninety: 90,
+};
+
+function wordsToDigits(s) {
+  s = s.replace(/\b(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(one|two|three|four|five|six|seven|eight|nine)\b/g,
+    (m, tens, ones) => String(WORD_NUMBERS[tens] + WORD_NUMBERS[ones]));
+  s = s.replace(/\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)\b/g,
+    (m) => String(WORD_NUMBERS[m]));
+  return s;
+}
+
+const PERSON_UR = {
+  father: 'باپ', mother: 'ماں', son: 'بیٹا', daughter: 'بیٹی',
+  brother: 'بھائی', sister: 'بہن', man: 'آدمی', woman: 'عورت',
+  boy: 'لڑکا', girl: 'لڑکی', ali: 'علی', ahmed: 'احمد', hassan: 'حسن',
+  usman: 'عثمان', bilal: 'بلال', fatima: 'فاطمہ', ayesha: 'عائشہ',
+  maryam: 'مریم', zainab: 'زینب',
+};
+function personUr(label) {
+  return PERSON_UR[label] || label;
+}
+/* اضافت ("X کی عمر") میں بیٹا → بیٹے؛ باقی نام ویسے ہی رہتے ہیں۔ */
+const PERSON_UR_OBLIQUE = { son: 'بیٹے' };
+function personUrOblique(label) {
+  return PERSON_UR_OBLIQUE[label] || personUr(label);
+}
+function personEn(label) {
+  return label.charAt(0).toUpperCase() + label.slice(1);
+}
+/* ناموں کے ساتھ انگریزی میں "The" نہیں آتا: "Ali is 24"، عام اسم کے ساتھ
+   آتا ہے: "The father is 46"۔ */
+const NAME_LABELS = new Set(['ali', 'ahmed', 'hassan', 'usman', 'bilal', 'fatima', 'ayesha', 'maryam', 'zainab']);
+function ageSubjectEn(label) {
+  return NAME_LABELS.has(label) ? personEn(label) : 'The ' + label;
+}
+/* دوسرا فاعل جملے کے بیچ میں آتا ہے، اس لیے عام اسم کے ساتھ "the" چھوٹا لکھا جاتا ہے۔ */
+function ageSubjectEnMid(label) {
+  return NAME_LABELS.has(label) ? personEn(label) : 'the ' + label;
+}
+function timesValue(w) {
+  if (w === 'twice' || w === 'double') return 2;
+  if (w === 'thrice') return 3;
+  const n = Number(w);
+  return isNum(n) ? n : null;
+}
+function fmtRootWord(v) {
+  const f = fracFromNumber(v);
+  return f ? f.toString() : fmt(v);
+}
+
+function wordTwoNumbersAnswer(x, y) {
+  return {
+    ur: 'دونوں اعداد ' + fmtRootWord(x) + ' اور ' + fmtRootWord(y) + ' ہیں',
+    en: 'The two numbers are ' + fmtRootWord(x) + ' and ' + fmtRootWord(y),
+  };
+}
+
+function wordSumDifference(S, D) {
+  const x = (S + D) / 2;
+  const y = (S - D) / 2;
+  const ans = wordTwoNumbersAnswer(x, y);
+  const steps = [
+    { ur: 'فرض کریں دونوں اعداد x اور y ہیں (x بڑا ہے)۔', en: 'Let the two numbers be x and y (x is the larger one).', math: 'Let the numbers be x and y' },
+    { ur: 'پہلی شرط سے: دونوں کا مجموعہ ' + S + ' ہے۔', en: 'From the first condition: their sum is ' + S + '.', math: 'x + y = ' + S },
+    { ur: 'دوسری شرط سے: دونوں کا فرق ' + D + ' ہے۔', en: 'From the second condition: their difference is ' + D + '.', math: 'x - y = ' + D },
+    { ur: 'دونوں مساواتوں کو جمع کریں — y ختم ہو جائے گا۔', en: 'Add the two equations — y cancels out.', math: '2x = ' + (S + D) },
+    { ur: 'x کی قیمت معلوم کریں۔', en: 'Find the value of x.', math: 'x = ' + (S + D) + ' / 2 = ' + fmtRootWord(x) },
+    { ur: 'x کی قیمت پہلی مساوات میں رکھ کر y معلوم کریں۔', en: 'Put the value of x in the first equation to find y.', math: 'y = ' + S + ' - ' + fmtRootWord(x) + ' = ' + fmtRootWord(y) },
+    { ur: 'دونوں شرطیں رکھ کر تصدیق کریں۔', en: 'Check both conditions.', math: 'Check: ' + fmtRootWord(x) + ' + ' + fmtRootWord(y) + ' = ' + S + ' ✓, ' + fmtRootWord(x) + ' - ' + fmtRootWord(y) + ' = ' + D + ' ✓' },
+  ];
+  return okResult('word', 'لفظی مسئلہ', 'x + y = S, x - y = D', steps, ans.ur, null,
+    ans.ur + '۔', Math.abs(x + y - S) < 1e-6 && Math.abs(x - y - D) < 1e-6, ans.en);
+}
+
+function wordSumProduct(S, P, am) {
+  const steps = [
+    { ur: 'فرض کریں دونوں اعداد x اور y ہیں۔', en: 'Let the two numbers be x and y.', math: 'Let the numbers be x and y' },
+  ];
+  if (am !== null) {
+    steps.push({ ur: 'A.M. کا مطلب ہے دونوں اعداد کی اوسط — اس لیے ان کا مجموعہ A.M. کا دو گنا ہے۔', en: 'A.M. means the average of the two numbers — so their sum is twice the A.M.', math: 'x + y = 2 × ' + am + ' = ' + S });
+  } else {
+    steps.push({ ur: 'پہلی شرط سے: دونوں کا مجموعہ ' + S + ' ہے۔', en: 'From the first condition: their sum is ' + S + '.', math: 'x + y = ' + S });
+  }
+  steps.push({ ur: 'دوسری شرط سے: دونوں کا حاصل ضرب ' + P + ' ہے۔', en: 'From the second condition: their product is ' + P + '.', math: 'xy = ' + P });
+  steps.push({ ur: 'پہلی مساوات سے y کی قیمت x کی صورت میں لکھیں۔', en: 'From the first equation, write y in terms of x.', math: 'y = ' + S + ' - x' });
+  steps.push({ ur: 'y کی یہ قیمت حاصل ضرب والی مساوات میں رکھیں۔', en: 'Put this value of y in the product equation.', math: 'x(' + S + ' - x) = ' + P });
+  steps.push({ ur: 'قوس کھولیں اور معیاری شکل میں لکھیں۔', en: 'Expand the brackets and write in standard form.', math: polyString(1, -S, P) + ' = 0' });
+  const D = S * S - 4 * P;
+  if (D < -EPS) {
+    steps.push({ ur: 'Discriminant معلوم کریں۔', en: 'Find the discriminant.', math: 'D = ' + S + '² - 4(1)(' + P + ') = ' + fmt(D) });
+    steps.push({ ur: 'D صفر سے کم ہے، اس لیے کوئی حقیقی جڑیں نہیں — ایسے کوئی حقیقی اعداد موجود نہیں۔', en: 'D is less than 0, so there are no real roots — no such real numbers exist.', math: 'D = ' + fmt(D) + ' < 0' });
+    return okResult('word', 'لفظی مسئلہ', 'x + y = S, xy = P', steps,
+      'ایسے کوئی حقیقی اعداد موجود نہیں', null,
+      'ایسے کوئی حقیقی اعداد موجود نہیں۔', true, 'No such real numbers exist');
+  }
+  const sqrtD = Math.sqrt(D);
+  const r1 = (S + sqrtD) / 2;
+  const r2 = (S - sqrtD) / 2;
+  const rootDisplay = (isIntVal(D) && isIntVal(sqrtD)) ? fmt(sqrtD) : '√' + fmt(D);
+  steps.push({ ur: 'اب یہ دو درجی مساوات ہے — Quadratic Formula سے حل کریں۔', en: 'Now this is a quadratic equation — solve it with the Quadratic Formula.', math: 'x = (-b ± √(b² - 4ac)) / 2a' });
+  steps.push({ ur: 'قیمتیں رکھیں: a = 1، b = ' + fmt(-S) + '، c = ' + P + '۔', en: 'Put in the values: a = 1, b = ' + fmt(-S) + ', c = ' + P + '.', math: 'x = (' + S + ' ± √' + fmt(D) + ') / 2' });
+  steps.push({ ur: 'پہلا جواب:', en: 'First answer:', math: 'x = (' + S + ' + ' + rootDisplay + ') / 2 = ' + fmtRootWord(r1) });
+  steps.push({ ur: 'دوسرا جواب:', en: 'Second answer:', math: 'x = (' + S + ' - ' + rootDisplay + ') / 2 = ' + fmtRootWord(r2) });
+  steps.push({ ur: 'ہر x کے لیے y معلوم کریں — دونوں صورتیں وہی دو اعداد دیتی ہیں۔', en: 'Find y for each x — both cases give the same two numbers.', math: 'y = ' + S + ' - ' + fmtRootWord(r1) + ' = ' + fmtRootWord(r2) + ' and y = ' + S + ' - ' + fmtRootWord(r2) + ' = ' + fmtRootWord(r1) });
+  steps.push({ ur: 'دونوں شرطیں رکھ کر تصدیق کریں۔', en: 'Check both conditions.', math: 'Check: ' + fmtRootWord(r1) + ' + ' + fmtRootWord(r2) + ' = ' + S + ' ✓, ' + fmtRootWord(r1) + ' × ' + fmtRootWord(r2) + ' = ' + P + ' ✓' });
+  const ans = wordTwoNumbersAnswer(r1, r2);
+  return okResult('word', 'لفظی مسئلہ', 'x + y = S, xy = P', steps, ans.ur, null,
+    ans.ur + '۔', Math.abs(r1 + r2 - S) < 1e-6 && Math.abs(r1 * r2 - P) < 1e-6, ans.en);
+}
+
+function wordOneMore(S, N) {
+  const x = (S - N) / 2;
+  const y = x + N;
+  const ans = wordTwoNumbersAnswer(y, x);
+  const steps = [
+    { ur: 'فرض کریں چھوٹا عدد x ہے، تو بڑا عدد x + ' + N + ' ہوگا۔', en: 'Let the smaller number be x, so the larger number is x + ' + N + '.', math: 'Let the smaller number be x, the larger be x + ' + N },
+    { ur: 'دونوں کا مجموعہ ' + S + ' ہے۔', en: 'Their sum is ' + S + '.', math: 'x + (x + ' + N + ') = ' + S },
+    { ur: 'سادہ کریں۔', en: 'Simplify.', math: '2x + ' + N + ' = ' + S },
+    { ur: 'x کی قیمت معلوم کریں۔', en: 'Find the value of x.', math: '2x = ' + (S - N) + ', x = ' + fmtRootWord(x) },
+    { ur: 'بڑا عدد معلوم کریں۔', en: 'Find the larger number.', math: 'Larger number = ' + fmtRootWord(x) + ' + ' + N + ' = ' + fmtRootWord(y) },
+    { ur: 'تصدیق کریں۔', en: 'Check.', math: 'Check: ' + fmtRootWord(x) + ' + ' + fmtRootWord(y) + ' = ' + S + ' ✓' },
+  ];
+  return okResult('word', 'لفظی مسئلہ', 'x + (x + N) = S', steps, ans.ur, null,
+    ans.ur + '۔', Math.abs(x + y - S) < 1e-6, ans.en);
+}
+
+function wordConsecutive(k, step, S, typeWord) {
+  const offset = step * k * (k - 1) / 2;
+  const x = (S - offset) / k;
+  if (!isIntVal(x)) return failResult('ان اعداد کا مجموعہ اس طرح نہیں بنتا۔');
+  if (typeWord === 'odd' && Math.abs(Math.round(x) % 2) !== 1) return failResult('ان اعداد کا مجموعہ اس طرح نہیں بنتا۔');
+  if (typeWord === 'even' && Math.abs(Math.round(x) % 2) !== 0) return failResult('ان اعداد کا مجموعہ اس طرح نہیں بنتا۔');
+  const nums = [];
+  for (let i = 0; i < k; i++) nums.push(Math.round(x) + i * step);
+  const listStr = nums.join(', ');
+  const sumStr = nums.map((n, i) => (i === 0 ? 'x' : '(x + ' + (i * step) + ')')).join(' + ');
+  const typeUr = typeWord === 'odd' ? 'طاق' : typeWord === 'even' ? 'جفت' : '';
+  const steps = [
+    { ur: 'فرض کریں پہلا عدد x ہے — پھر ' + (typeUr ? typeUr + ' ' : '') + 'متواتر اعداد ' + nums.map((n, i) => (i === 0 ? 'x' : 'x + ' + (i * step))).join('، ') + ' ہوں گے۔', en: 'Let the first number be x — then the consecutive numbers are ' + nums.map((n, i) => (i === 0 ? 'x' : 'x + ' + (i * step))).join(', ') + '.', math: 'Numbers: ' + nums.map((n, i) => (i === 0 ? 'x' : 'x + ' + (i * step))).join(', ') },
+    { ur: 'ان کا مجموعہ ' + S + ' ہے۔', en: 'Their sum is ' + S + '.', math: sumStr + ' = ' + S },
+    { ur: 'سادہ کریں۔', en: 'Simplify.', math: k + 'x + ' + offset + ' = ' + S },
+    { ur: 'x کی قیمت معلوم کریں۔', en: 'Find the value of x.', math: k + 'x = ' + (S - offset) + ', x = ' + fmt(x) },
+    { ur: 'تمام اعداد لکھیں۔', en: 'Write all the numbers.', math: 'Numbers: ' + listStr },
+    { ur: 'تصدیق کریں۔', en: 'Check.', math: 'Check: ' + listStr.split(', ').join(' + ') + ' = ' + S + ' ✓' },
+  ];
+  const numsUr = nums.slice(0, -1).join('، ') + ' اور ' + nums[nums.length - 1];
+  const numsEn = nums.slice(0, -1).join(', ') + ' and ' + nums[nums.length - 1];
+  const lastUr = k === 2 ? 'دونوں اعداد ' : k === 3 ? 'تینوں اعداد ' : 'اعداد ';
+  const answerUr = lastUr + numsUr + ' ہیں';
+  const answerEn = k === 2 ? 'The two numbers are ' + numsEn : k === 3 ? 'The three numbers are ' + numsEn : 'The numbers are ' + numsEn;
+  return okResult('word', 'لفظی مسئلہ', 'Consecutive numbers', steps, answerUr, null,
+    answerUr + '۔', true, answerEn);
+}
+
+function wordAgeSimple(A, B, k, S, relation) {
+  // A بڑا ہے، B چھوٹا ہے؛ relation: 'times' (A = k×B) یا 'older' (A = B + k)
+  let xB; let xA;
+  if (relation === 'times') { xB = S / (k + 1); xA = k * xB; }
+  else { xB = (S - k) / 2; xA = (S + k) / 2; }
+  if (!isIntVal(xB) || !isIntVal(xA) || xB <= 0 || xA <= 0) {
+    return failResult('ان عمروں کا کوئی صحیح حل نہیں ملتا۔');
+  }
+  xB = Math.round(xB);
+  xA = Math.round(xA);
+  const aUr = personUrOblique(A);
+  const bUr = personUrOblique(B);
+  const aEn = personEn(A);
+  const bEn = personEn(B);
+  const steps = relation === 'times' ? [
+    { ur: 'فرض کریں ' + bUr + ' کی عمر x سال ہے، تو ' + aUr + ' کی عمر ' + k + 'x سال ہوگی۔', en: 'Let the age of ' + bEn + ' be x years, so the age of ' + aEn + ' is ' + k + 'x years.', math: 'Age of ' + bEn + ' = x, age of ' + aEn + ' = ' + k + 'x' },
+    { ur: 'دونوں کی عمروں کا مجموعہ ' + S + ' سال ہے۔', en: 'The sum of their ages is ' + S + ' years.', math: k + 'x + x = ' + S },
+    { ur: 'سادہ کریں اور x معلوم کریں۔', en: 'Simplify and find x.', math: (k + 1) + 'x = ' + S + ', x = ' + xB },
+    { ur: aUr + ' کی عمر معلوم کریں۔', en: 'Find the age of ' + aEn + '.', math: 'Age of ' + aEn + ' = ' + k + ' × ' + xB + ' = ' + xA },
+    { ur: 'تصدیق کریں۔', en: 'Check.', math: 'Check: ' + xA + ' + ' + xB + ' = ' + S + ' ✓' },
+  ] : [
+    { ur: 'فرض کریں ' + bUr + ' کی عمر x سال ہے، تو ' + aUr + ' کی عمر x + ' + k + ' سال ہوگی۔', en: 'Let the age of ' + bEn + ' be x years, so the age of ' + aEn + ' is x + ' + k + ' years.', math: 'Age of ' + bEn + ' = x, age of ' + aEn + ' = x + ' + k },
+    { ur: 'دونوں کی عمروں کا مجموعہ ' + S + ' سال ہے۔', en: 'The sum of their ages is ' + S + ' years.', math: 'x + (x + ' + k + ') = ' + S },
+    { ur: 'سادہ کریں اور x معلوم کریں۔', en: 'Simplify and find x.', math: '2x + ' + k + ' = ' + S + ', x = ' + xB },
+    { ur: aUr + ' کی عمر معلوم کریں۔', en: 'Find the age of ' + aEn + '.', math: 'Age of ' + aEn + ' = ' + xB + ' + ' + k + ' = ' + xA },
+    { ur: 'تصدیق کریں۔', en: 'Check.', math: 'Check: ' + xA + ' + ' + xB + ' = ' + S + ' ✓' },
+  ];
+  const answerUr = aUr + ' کی عمر ' + xA + ' سال اور ' + bUr + ' کی عمر ' + xB + ' سال ہے';
+  const answerEn = ageSubjectEn(A) + ' is ' + xA + ' years old and ' + ageSubjectEnMid(B) + ' is ' + xB + ' years old';
+  return okResult('word', 'لفظی مسئلہ', 'Sum of ages', steps, answerUr, null,
+    answerUr + '۔', true, answerEn);
+}
+
+function wordAgeShift(A, B, k, S, N, shift, askedLabel, askedN) {
+  // shift: -N (N سال پہلے) یا +N (N سال بعد)۔ x = B کی موجودہ عمر۔
+  const x = (S + shift * (1 - k)) / (k + 1);
+  if (!isIntVal(x) || x <= 0) return failResult('ان عمروں کا کوئی صحیح حل نہیں ملتا۔');
+  const xB = Math.round(x);
+  const xA = S - xB;
+  const bAgo = xB + shift;
+  const aAgo = xA + shift;
+  if (bAgo < 0 || aAgo < 0) return failResult('ان عمروں کا کوئی صحیح حل نہیں ملتا۔');
+  const aUr = personUrOblique(A);
+  const bUr = personUrOblique(B);
+  const aEn = personEn(A);
+  const bEn = personEn(B);
+  const whenUr = shift < 0 ? N + ' سال پہلے' : N + ' سال بعد';
+  const whenEn = shift < 0 ? N + ' years ago' : 'in ' + N + ' years';
+  const steps = [
+    { ur: 'فرض کریں ' + bUr + ' کی موجودہ عمر x سال ہے۔', en: 'Let the present age of ' + bEn + ' be x years.', math: 'Present age of ' + bEn + ' = x years' },
+    { ur: 'دونوں کی عمروں کا مجموعہ ' + S + ' ہے، اس لیے ' + aUr + ' کی موجودہ عمر ' + S + ' − x سال ہے۔', en: 'The sum of their ages is ' + S + ', so the present age of ' + aEn + ' is ' + S + ' - x years.', math: 'Present age of ' + aEn + ' = ' + S + ' - x years' },
+    { ur: whenUr + ' ' + bUr + ' کی عمر x ' + (shift < 0 ? '- ' : '+ ') + N + ' سال ہوگی۔', en: whenEn + ', the age of ' + bEn + ' will be x ' + (shift < 0 ? '- ' : '+ ') + N + ' years.', math: 'Age of ' + bEn + ' ' + whenEn + ' = x ' + (shift < 0 ? '- ' : '+ ') + N },
+    { ur: whenUr + ' ' + aUr + ' کی عمر بھی اتنی ہی ' + (shift < 0 ? 'کم' : 'زیادہ') + ' ہوگی۔', en: whenEn + ', the age of ' + aEn + ' changes by the same amount.', math: 'Age of ' + aEn + ' ' + whenEn + ' = ' + (S + shift) + ' - x' },
+    { ur: 'اس وقت ' + aUr + ' کی عمر ' + bUr + ' کی عمر سے ' + k + ' گنا تھی — مساوات بنائیں۔', en: 'At that time the age of ' + aEn + ' was ' + k + ' times the age of ' + bEn + ' — write the equation.', math: (S + shift) + ' - x = ' + k + '(x ' + (shift < 0 ? '- ' : '+ ') + N + ')' },
+    { ur: 'قوس کھولیں۔', en: 'Expand the brackets.', math: (S + shift) + ' - x = ' + k + 'x ' + (shift < 0 ? '- ' : '+ ') + (k * N) },
+    { ur: 'x والی رقمیں ایک طرف اور اعداد دوسری طرف کریں۔', en: 'Bring the x terms to one side and the numbers to the other.', math: (S + shift + k * N) + ' = ' + (k + 1) + 'x' },
+    { ur: 'x کی قیمت معلوم کریں — یہ ' + bUr + ' کی موجودہ عمر ہے۔', en: 'Find the value of x — this is the present age of ' + bEn + '.', math: 'x = ' + (S + shift + k * N) + ' / ' + (k + 1) + ' = ' + xB },
+  ];
+  let answerUr; let answerEn;
+  if (askedLabel && askedN !== null && personUr(askedLabel) && (askedLabel === B || askedLabel === A)) {
+    const askedAge = askedLabel === B ? bAgo : aAgo;
+    const askedUr = personUrOblique(askedLabel);
+    const askedEn = personEn(askedLabel);
+    steps.push({ ur: 'پوچھی گئی عمر معلوم کریں: ' + whenUr + ' ' + askedUr + ' کی عمر۔', en: 'Find the age that was asked: the age of ' + askedEn + ' ' + whenEn + '.', math: 'Age of ' + askedEn + ' ' + whenEn + ' = ' + (askedLabel === B ? xB : xA) + ' ' + (shift < 0 ? '- ' : '+ ') + N + ' = ' + askedAge + ' years' });
+    steps.push({ ur: 'تصدیق کریں۔', en: 'Check.', math: 'Check: ' + aAgo + ' = ' + k + ' × ' + bAgo + ' ✓' });
+    answerUr = whenUr + ' ' + askedUr + ' کی عمر ' + askedAge + ' سال تھی';
+    answerEn = ageSubjectEn(askedLabel) + ' was ' + askedAge + ' years old ' + whenEn;
+  } else {
+    steps.push({ ur: 'تصدیق کریں۔', en: 'Check.', math: 'Check: ' + aAgo + ' = ' + k + ' × ' + bAgo + ' ✓' });
+    answerUr = aUr + ' کی عمر ' + xA + ' سال اور ' + bUr + ' کی عمر ' + xB + ' سال ہے';
+    answerEn = ageSubjectEn(A) + ' is ' + xA + ' years old and ' + ageSubjectEnMid(B) + ' is ' + xB + ' years old';
+  }
+  return okResult('word', 'لفظی مسئلہ', 'Ages ' + whenEn, steps, answerUr, null,
+    answerUr + '۔', true, answerEn);
+}
+
+function wordTwiceFirst(c1, N, c2, M) {
+  const D = c1 * c2 - 1;
+  if (Math.abs(D) < EPS) return failResult('دو اعداد کے لیے یہ نظام کوئی واحد حل نہیں دیتا۔');
+  const y = (c1 * M - N) / D;
+  const x = (N - y) / c1;
+  const steps = [
+    { ur: 'فرض کریں پہلا عدد x اور دوسرا عدد y ہے۔', en: 'Let the first number be x and the second number be y.', math: 'Let the first number be x and the second be y' },
+    { ur: 'پہلی شرط سے مساوات بنائیں۔', en: 'Write the equation from the first condition.', math: linEqStr(c1, 1, N) },
+    { ur: 'دوسری شرط سے مساوات بنائیں۔', en: 'Write the equation from the second condition.', math: linEqStr(1, c2, M) },
+    { ur: 'دوسری مساوات کو ' + c1 + ' سے ضرب دیں تاکہ x کے ضریب برابر ہو جائیں۔', en: 'Multiply the second equation by ' + c1 + ' so the coefficients of x become equal.', math: linEqStr(c1, c1 * c2, c1 * M) },
+    { ur: 'دوسری مساوات سے پہلی مساوات تفریق کریں — x ختم ہو جائے گا۔', en: 'Subtract the first equation from the second — x cancels out.', math: (c1 * c2 - 1) + 'y = ' + (c1 * M - N) },
+    { ur: 'y کی قیمت معلوم کریں۔', en: 'Find the value of y.', math: 'y = ' + (c1 * M - N) + ' / ' + (c1 * c2 - 1) + ' = ' + fmtRootWord(y) },
+    { ur: 'y کی قیمت پہلی مساوات میں رکھ کر x معلوم کریں۔', en: 'Put the value of y in the first equation to find x.', math: c1 + 'x = ' + N + ' - ' + fmtRootWord(y) + ' = ' + fmtRootWord(N - y) + ', x = ' + fmtRootWord(x) },
+    { ur: 'دونوں شرطیں رکھ کر تصدیق کریں۔', en: 'Check both conditions.', math: 'Check: ' + c1 + '(' + fmtRootWord(x) + ') + ' + fmtRootWord(y) + ' = ' + N + ' ✓, ' + fmtRootWord(x) + ' + ' + c2 + '(' + fmtRootWord(y) + ') = ' + M + ' ✓' },
+  ];
+  const answerUr = 'پہلا عدد ' + fmtRootWord(x) + ' اور دوسرا عدد ' + fmtRootWord(y) + ' ہے';
+  const answerEn = 'The first number is ' + fmtRootWord(x) + ' and the second number is ' + fmtRootWord(y);
+  return okResult('word', 'لفظی مسئلہ', 'System of two equations', steps, answerUr, null,
+    answerUr + '۔', Math.abs(c1 * x + y - N) < 1e-6 && Math.abs(x + c2 * y - M) < 1e-6, answerEn);
+}
+
+function tryWordProblem(s) {
+  const t = wordsToDigits(s);
+  let m;
+  // دو اعداد: مجموعہ + حاصل ضرب / فرق
+  m = t.match(/(?:two|\d+)\s+numbers? whose sum is\s*(\d+)\s*and\s*(?:their\s*)?(product|difference) is\s*(\d+)/)
+    || t.match(/sum of (?:two|\d+)?\s*numbers? is\s*(\d+)\s*and\s*(?:their\s+)?(product|difference) is\s*(\d+)/)
+    || t.match(/sum is\s*(\d+)\s*and\s*(?:the\s+)?(product|difference) is\s*(\d+)/);
+  if (m) {
+    const S = Number(m[1]);
+    const kind = m[2];
+    const V = Number(m[3]);
+    if (kind === 'difference') return wordSumDifference(S, V);
+    return wordSumProduct(S, V, null);
+  }
+  // A.M. + حاصل ضرب
+  m = t.match(/a\.?m\.? of (?:two|\d+)?\s*numbers? is\s*(\d+)\s*and\s*(?:their\s+)?product is\s*(\d+)/);
+  if (m) return wordSumProduct(2 * Number(m[1]), Number(m[2]), Number(m[1]));
+  // ایک عدد دوسرے سے N بڑا
+  m = t.match(/sum of (?:two|\d+)?\s*numbers? is\s*(\d+)/);
+  const moreM = t.match(/(\d+)\s+(more|greater) than the other/);
+  if (m && moreM) return wordOneMore(Number(m[1]), Number(moreM[1]));
+  // متواتر اعداد
+  m = t.match(/(\d+)\s+consecutive\s+(odd\s+|even\s+)?(integers?|numbers?)[^.]*?is\s*(\d+)/);
+  if (m) {
+    const k = Number(m[1]);
+    const typeWord = m[2] ? m[2].trim() : '';
+    const S = Number(m[4]);
+    if (k >= 2 && k <= 5) return wordConsecutive(k, typeWord === 'odd' || typeWord === 'even' ? 2 : 1, S, typeWord);
+  }
+  // عمریں — مجموعہ
+  const sumM = t.match(/sum of (?:the\s+)?ages? of [^.]*?is\s*(\d+)/)
+    || t.match(/sum of their ages? is\s*(\d+)/);
+  if (sumM) {
+    const S = Number(sumM[1]);
+    // پوچھی گئی عمر
+    let askedLabel = null;
+    let askedN = null;
+    const askedM = t.match(/what was (?:the\s+|his\s+|her\s+)?([a-z]+)(?:'s)?\s+age\s+(\d+)\s+years?\s+ago/)
+      || t.match(/how old was (?:the\s+|his\s+|her\s+)?([a-z]+)\s+(\d+)\s+years?\s+ago/);
+    if (askedM) { askedLabel = askedM[1]; askedN = Number(askedM[2]); }
+    // N سال پہلے k گنا
+    m = t.match(/(\d+)\s+years?\s+ago,?\s+(?:the\s+|his\s+|her\s+)?([a-z]+)(?:'s)?\s+age\s+was\s+(twice|thrice|(\d+)\s+times?)\s+(?:as old as|the age of)\s+(?:the\s+|his\s+|her\s+)?([a-z]+)/)
+      || t.match(/(\d+)\s+years?\s+ago,?\s+(?:the\s+|his\s+|her\s+)?([a-z]+)\s+was\s+(twice|thrice|(\d+)\s+times?)\s+as\s+old\s+as\s+(?:the\s+|his\s+|her\s+)?([a-z]+)/);
+    if (m) {
+      const N = Number(m[1]);
+      const A = m[2];
+      const k = timesValue(m[3].startsWith('twice') || m[3].startsWith('thrice') ? m[3] : (m[4] || m[3]));
+      const B = m[5];
+      if (k !== null) return wordAgeShift(A, B, k, S, N, -N, askedLabel, askedN);
+    }
+    // N سال بعد k گنا
+    m = t.match(/in\s+(\d+)\s+years?,?\s+(?:the\s+|his\s+|her\s+)?([a-z]+)\s+will be\s+(twice|thrice|(\d+)\s+times?)\s+as\s+old\s+as\s+(?:the\s+|his\s+|her\s+)?([a-z]+)/);
+    if (m) {
+      const N = Number(m[1]);
+      const A = m[2];
+      const k = timesValue(m[3].startsWith('twice') || m[3].startsWith('thrice') ? m[3] : (m[4] || m[3]));
+      const B = m[5];
+      if (k !== null) return wordAgeShift(A, B, k, S, N, N, askedLabel, askedN);
+    }
+    // سادہ k گنا
+    m = t.match(/([a-z]+)\s+is\s+(twice|thrice|(\d+)\s+times?)\s+as\s+old\s+as\s+(?:the\s+|his\s+|her\s+)?([a-z]+)/);
+    if (m) {
+      const A = m[1];
+      const k = timesValue(m[2].startsWith('twice') || m[2].startsWith('thrice') ? m[2] : (m[3] || m[2]));
+      const B = m[4];
+      if (k !== null) return wordAgeSimple(A, B, k, S, 'times');
+    }
+    // N سال بڑا
+    m = t.match(/([a-z]+)\s+is\s+(\d+)\s+years?\s+older\s+than\s+(?:the\s+|his\s+|her\s+)?([a-z]+)/);
+    if (m) return wordAgeSimple(m[1], m[3], Number(m[2]), S, 'older');
+  }
+  // "پہلے کو دوسرے میں جمع کریں" والا نظام
+  m = t.match(/(once|twice|thrice|(\d+)\s+times?)\s+the first\s+(added to|plus)\s+the second\s+(makes|is|equals|gives)\s*(\d+)\s+and\s+(once|twice|thrice|(\d+)\s+times?)\s+the second\s+(added to|plus)\s+the first\s+(makes|is|equals|gives)\s*(\d+)/);
+  if (m) {
+    const c1 = timesValue(m[1].startsWith('once') ? '1' : m[1]);
+    const N = Number(m[5]);
+    const c2 = timesValue(m[6].startsWith('once') ? '1' : m[6]);
+    const M = Number(m[10]);
+    if (c1 !== null && c2 !== null) return wordTwiceFirst(c1, N, c2, M);
+  }
+  return null;
+}
+
+/* ------------------------------ کثیر حصوں والا سوال ------------------------------ */
+/* "(i) ... (ii) ..." — ہر حصہ الگ الگ حل کریں جو حل ہو سکے۔ */
+function solveSingle(text) {
+  const s = normalizeInput(text).toLowerCase();
+  if (!s) return null;
+  const attempts = [
+    tryProbability, tryStatistics, tryTrig, tryLog, trySurd, tryMatrix,
+    tryWordProblem, trySequence, tryCoordinate, tryFraction, tryExponent,
+    tryEquation, tryArithmetic,
+  ];
+  for (const fn of attempts) {
+    let res = null;
+    try { res = fn(s); } catch (err) { res = null; }
+    if (res) return res;
+  }
+  return null;
+}
+
+function tryMultipart(s) {
+  const marks = [];
+  const re = /\(\s*(i|ii|iii|iv|v|vi|vii|viii|ix|x)\s*\)/g;
+  let m;
+  while ((m = re.exec(s)) !== null) marks.push({ label: m[1], start: m.index, end: m.index + m[0].length });
+  if (marks.length < 2) return null;
+  const parts = marks.map((p, i) => ({
+    label: p.label,
+    text: s.slice(p.end, i + 1 < marks.length ? marks[i + 1].start : s.length).trim(),
+  }));
+  const results = [];
+  let anySolved = false;
+  for (const part of parts) {
+    if (!part.text || /^-?[\d.]+$/.test(part.text)) {
+      results.push({ label: part.label, res: null });
+      continue;
+    }
+    const res = solveSingle(part.text);
+    if (res && res.ok) anySolved = true;
+    results.push({ label: part.label, res });
+  }
+  if (!anySolved) return null;
+  const steps = [];
+  const answers = [];
+  let allVerified = true;
+  for (const { label, res } of results) {
+    steps.push({ ur: 'حصہ (' + label + '):', en: 'Part (' + label + '):', math: '' });
+    if (res && res.ok) {
+      for (const st of res.steps) steps.push(st);
+      answers.push('(' + label + ') ' + res.answer);
+      if (!res.verified) allVerified = false;
+    } else {
+      steps.push({ ur: 'یہ حصہ ابھی حل نہیں ہوتا۔', en: 'This part cannot be solved yet.', math: '' });
+      allVerified = false;
+    }
+  }
+  return okResult('multipart', 'کثیر حصوں والا سوال', '', steps,
+    answers.join('; '), null, answers.join('۔ '), allVerified);
 }
 
 /* ------------------------------ سلسلے: AP اور GP ------------------------------ */
@@ -1504,7 +2363,10 @@ function trySequence(s) {
     const terms = [];
     for (let i = 0; i < n; i++) { const t = a + i * d; terms.push(t); direct += t; }
     const steps = [
+      { ur: 'پہلی رقم a = ' + fmt(a) + '، مشترکہ فرق d = ' + fmt(d) + ' اور رقموں کی تعداد n = ' + n + ' ہے۔', en: 'The first term is a = ' + fmt(a) + ', the common difference is d = ' + fmt(d) + ', and the number of terms is n = ' + n + '.', math: 'a = ' + fmt(a) + ', d = ' + fmt(d) + ', n = ' + n },
+      { ur: 'n ویں رقم کا فارمولا یاد کریں۔', en: 'Recall the formula for the nth term.', math: 'aₙ = a + (n-1)d' },
       { ur: 'n ویں رقم کا فارمولا: aₙ = a + (n-1)d', en: 'Formula for the nth term: aₙ = a + (n-1)d', math: 'a_' + n + ' = ' + fmt(a) + ' + (' + n + '-1)(' + fmt(d) + ') = ' + fmt(an) },
+      { ur: 'n رقموں کے مجموعے کا فارمولا یاد کریں۔', en: 'Recall the formula for the sum of n terms.', math: 'Sₙ = n/2 × [2a + (n-1)d]' },
       { ur: 'n رقموں کے مجموعے کا فارمولا: Sₙ = n/2 × [2a + (n-1)d]', en: 'Formula for the sum of n terms: Sₙ = n/2 × [2a + (n-1)d]', math: 'S_' + n + ' = ' + n + '/2 × [2(' + fmt(a) + ') + (' + n + '-1)(' + fmt(d) + ')] = ' + fmt(sn) },
     ];
     const shown = terms.length <= 12 ? terms.map(fmt).join(' + ') : terms.slice(0, 6).map(fmt).join(' + ') + ' + … + ' + terms.slice(-2).map(fmt).join(' + ');
@@ -1532,7 +2394,10 @@ function trySequence(s) {
   const terms = [];
   for (let i = 0; i < n; i++) { const t = a * Math.pow(r, i); terms.push(t); direct += t; }
   const steps = [
+    { ur: 'پہلی رقم a = ' + fmt(a) + '، مشترکہ تناسب r = ' + fmt(r) + ' اور رقموں کی تعداد n = ' + n + ' ہے۔', en: 'The first term is a = ' + fmt(a) + ', the common ratio is r = ' + fmt(r) + ', and the number of terms is n = ' + n + '.', math: 'a = ' + fmt(a) + ', r = ' + fmt(r) + ', n = ' + n },
+    { ur: 'n ویں رقم کا فارمولا یاد کریں۔', en: 'Recall the formula for the nth term.', math: 'aₙ = a·r^(n-1)' },
     { ur: 'n ویں رقم کا فارمولا: aₙ = a·r^(n-1)', en: 'Formula for the nth term: aₙ = a·r^(n-1)', math: 'a_' + n + ' = ' + fmt(a) + ' × ' + fmt(r) + '^' + (n - 1) + ' = ' + fmt(an) },
+    { ur: 'n رقموں کے مجموعے کا فارمولا یاد کریں۔', en: 'Recall the formula for the sum of n terms.', math: sumFormula },
     { ur: 'n رقموں کے مجموعے کا فارمولا: ' + sumFormula, en: 'Formula for the sum of n terms: ' + sumFormula, math: 'S_' + n + ' = ' + fmt(sn) },
   ];
   const shown = terms.length <= 12 ? terms.map(fmt).join(' + ') : terms.slice(0, 6).map(fmt).join(' + ') + ' + … + ' + terms.slice(-2).map(fmt).join(' + ');
@@ -1602,6 +2467,7 @@ function tryTrig(s) {
     if (r.undefined) {
       return okResult('trigonometry', 'مثلثیاتی قدر', fn + ' θ = sin θ / cos θ',
         [
+          { ur: fn + ' ' + deg + '° کی قیمت معلوم کرنی ہے — پہلے tan کو sin اور cos کی صورت میں لکھیں گے۔', en: 'Find ' + fn + ' ' + deg + '° — first write tan in terms of sin and cos.', math: fn + ' ' + deg + '° = sin ' + deg + '° / cos ' + deg + '°' },
           { ur: 'پہلے tan کو sin اور cos کی صورت میں لکھیں۔', en: 'First write tan in terms of sin and cos.', math: fn + ' ' + deg + '° = 1 / 0' },
           { ur: 'صفر سے تقسیم ممکن نہیں، اس لیے یہ قدر متعین نہیں۔', en: 'Division by zero is not possible, so this value is undefined.', math: fn + ' ' + deg + '° = undefined' },
         ],
@@ -1611,9 +2477,11 @@ function tryTrig(s) {
     const exact = trigValueToString(r.value);
     const dec = trigDecimal(r.value);
     const steps = [
+      { ur: 'یہ معیاری زاویہ ' + deg + '° ہے — ' + fn + ' کی درست قدر جدول سے یاد کریں۔', en: 'This is the standard angle ' + deg + '° — recall the exact value of ' + fn + ' from the table.', math: fn + ' ' + deg + '°' },
       { ur: 'معیاری زاویے کی درست قدر یاد کریں۔', en: 'Recall the exact value of the standard angle.', math: fn + ' ' + deg + '° = ' + exact },
     ];
     if (exact !== fmt(dec)) steps.push({ ur: 'اعشاریہ قیمت بھی لکھ سکتے ہیں۔', en: 'You can also write the decimal value.', math: fn + ' ' + deg + '° = ' + exact + ' ≈ ' + fmt(dec) });
+    else steps.push({ ur: 'اعشاریہ قیمت سے تصدیق کریں۔', en: 'Check with the decimal value.', math: 'Check: ' + fn + ' ' + deg + '° = ' + exact + ' = ' + fmt(dec) + ' ✓' });
     return okResult('trigonometry', 'مثلثیاتی قدر', 'Exact values of standard angles',
       steps, exact, 'تصدیق: یہ معیاری زاویے کی معلوم درست قدر ہے۔',
       fn + ' ' + deg + ' ڈگری کی قیمت ' + exact + ' ہے۔', true);
@@ -1649,6 +2517,7 @@ function tryTrig(s) {
   }
   const dec = trigDecimal(v1) + sign * trigDecimal(v2);
   const steps = [
+    { ur: 'دونوں زاویے معیاری ہیں — پہلے ہر ایک کی درست قدر الگ الگ لکھیں۔', en: 'Both angles are standard — first write each exact value separately.', math: fn1 + ' ' + deg1 + '° ' + op + ' ' + fn2 + ' ' + deg2 + '°' },
     { ur: 'پہلے زاویے کی درست قدر لکھیں۔', en: 'Write the exact value of the first angle.', math: fn1 + ' ' + deg1 + '° = ' + trigValueToString(v1) },
     { ur: 'دوسرے زاویے کی درست قدر لکھیں۔', en: 'Write the exact value of the second angle.', math: fn2 + ' ' + deg2 + '° = ' + trigValueToString(v2) },
     { ur: 'ایک جیسے جزر والی قیمتوں کو جمع کریں۔', en: 'Add the values with the same surd.', math: exactStep },
@@ -1678,10 +2547,12 @@ function tryCoordinate(s) {
     const sD = simplifySqrt(Math.round(d2));
     const exact = sD && d2 === Math.round(d2) ? surdString(sD.coef, sD.rad) : fmt(Math.sqrt(d2));
     const steps = [
+      { ur: 'دو نقطے دیے گئے ہیں: (' + fmt(x1) + '، ' + fmt(y1) + ') اور (' + fmt(x2) + '، ' + fmt(y2) + ')۔', en: 'Two points are given: (' + fmt(x1) + ', ' + fmt(y1) + ') and (' + fmt(x2) + ', ' + fmt(y2) + ').', math: 'P₁ = (' + fmt(x1) + ', ' + fmt(y1) + '), P₂ = (' + fmt(x2) + ', ' + fmt(y2) + ')' },
       { ur: 'فاصلے کا فارمولا: d = √[(x₂-x₁)² + (y₂-y₁)²]', en: 'Distance formula: d = √[(x₂-x₁)² + (y₂-y₁)²]', math: 'd = √[(' + fmt(x2) + ' - ' + fmt(x1) + ')² + (' + fmt(y2) + ' - ' + fmt(y1) + ')²]' },
       { ur: 'قیمتیں رکھیں۔', en: 'Put in the values.', math: 'd = √(' + fmt(dx) + '² + ' + fmt(dy) + '²) = √' + fmt(d2) + ' = ' + exact },
     ];
     if (exact !== fmt(Math.sqrt(d2))) steps.push({ ur: 'اعشاریہ قیمت لکھیں۔', en: 'Write the decimal value.', math: 'd ≈ ' + fmt(Math.sqrt(d2)) });
+    steps.push({ ur: 'تصدیق کریں: فاصلے کا مربع دونوں فرقوں کے مربعوں کے مجموعے کے برابر ہونا چاہیے۔', en: 'Check: the square of the distance should equal the sum of the squares of the differences.', math: 'Check: (' + exact + ')² = ' + fmt(d2) + ' ✓' });
     return okResult('coordinate', 'دو نقطوں کے درمیان فاصلہ', 'd = √[(x₂-x₁)² + (y₂-y₁)²]', steps,
       'd = ' + exact, 'تصدیق: (' + exact + ')² = ' + fmt(d2) + ' = ' + fmt(dx) + '² + ' + fmt(dy) + '² ✓',
       'دونوں نقطوں کے درمیان فاصلہ ' + exact + ' ہے۔', true);
@@ -1693,8 +2564,10 @@ function tryCoordinate(s) {
     const fmx = Frac.fromDecimalString(String(mx));
     const fmy = Frac.fromDecimalString(String(my));
     const steps = [
+      { ur: 'دو نقطے دیے گئے ہیں: (' + fmt(x1) + '، ' + fmt(y1) + ') اور (' + fmt(x2) + '، ' + fmt(y2) + ')۔', en: 'Two points are given: (' + fmt(x1) + ', ' + fmt(y1) + ') and (' + fmt(x2) + ', ' + fmt(y2) + ').', math: 'P₁ = (' + fmt(x1) + ', ' + fmt(y1) + '), P₂ = (' + fmt(x2) + ', ' + fmt(y2) + ')' },
       { ur: 'وسطی نقطے کا فارمولا: ((x₁+x₂)/2 ، (y₁+y₂)/2)', en: 'Midpoint formula: ((x₁+x₂)/2, (y₁+y₂)/2)', math: 'M = ((' + fmt(x1) + ' + ' + fmt(x2) + ')/2, (' + fmt(y1) + ' + ' + fmt(y2) + ')/2)' },
       { ur: 'قیمتیں رکھیں۔', en: 'Put in the values.', math: 'M = (' + fmx.toString() + ', ' + fmy.toString() + ')' },
+      { ur: 'تصدیق کریں: وسطی نقطہ دونوں نقطوں سے برابر فاصلے پر ہوتا ہے — x اور y دونوں کے اوسط سے جانچیں۔', en: 'Check: the midpoint is equidistant from both points — verify with the average of x and of y.', math: 'Check: (' + fmt(x1) + ' + ' + fmt(x2) + ')/2 = ' + fmx.toString() + ', (' + fmt(y1) + ' + ' + fmt(y2) + ')/2 = ' + fmy.toString() + ' ✓' },
     ];
     return okResult('coordinate', 'وسطی نقطہ (Midpoint)', 'M = ((x₁+x₂)/2, (y₁+y₂)/2)', steps,
       '(' + fmx.toString() + ', ' + fmy.toString() + ')',
@@ -1705,13 +2578,20 @@ function tryCoordinate(s) {
   if (isSlope) {
     if (Math.abs(dx) < EPS) {
       return okResult('coordinate', 'ڈھلوان (Slope)', 'm = (y₂-y₁)/(x₂-x₁)',
-        [{ ur: 'x₂ - x₁ = 0 ہے، یعنی خط عمودی ہے۔', en: 'x₂ - x₁ = 0, so the line is vertical.', math: 'm = ' + fmt(dy) + ' / 0' }],
+        [
+          { ur: 'دو نقطے دیے گئے ہیں — پہلے x کا فرق معلوم کریں۔', en: 'Two points are given — first find the difference in x.', math: 'Δx = ' + fmt(x2) + ' - ' + fmt(x1) + ' = 0' },
+          { ur: 'x₂ - x₁ = 0 ہے، یعنی خط عمودی ہے۔', en: 'x₂ - x₁ = 0, so the line is vertical.', math: 'm = ' + fmt(dy) + ' / 0' },
+          { ur: 'تصدیق کریں: دونوں نقطوں کا x برابر ہے، اس لیے خط عمودی ہے۔', en: 'Check: both points have the same x, so the line is vertical.', math: 'Check: x₁ = x₂ = ' + fmt(x1) + ' ✓' },
+        ],
         'غیر متعین (عمودی خط)', 'عمودی خط کی ڈھلوان متعین نہیں ہوتی۔',
         'اس خط کی ڈھلوان غیر متعین ہے کیونکہ خط عمودی ہے۔', true);
     }
     const mFrac = new Frac(BigInt(Math.round(dy * 1e6)), BigInt(Math.round(dx * 1e6)));
     const steps = [
+      { ur: 'دو نقطے دیے گئے ہیں — پہلے x اور y کے فرق معلوم کریں۔', en: 'Two points are given — first find the differences in x and y.', math: 'Δx = ' + fmt(x2) + ' - ' + fmt(x1) + ' = ' + fmt(dx) + ', Δy = ' + fmt(y2) + ' - ' + fmt(y1) + ' = ' + fmt(dy) },
+      { ur: 'ڈھلوان کا فارمولا یاد کریں۔', en: 'Recall the slope formula.', math: 'm = (y₂-y₁)/(x₂-x₁)' },
       { ur: 'ڈھلوان کا فارمولا: m = (y₂-y₁)/(x₂-x₁)', en: 'Slope formula: m = (y₂-y₁)/(x₂-x₁)', math: 'm = (' + fmt(y2) + ' - ' + fmt(y1) + ') / (' + fmt(x2) + ' - ' + fmt(x1) + ') = ' + fmt(dy) + ' / ' + fmt(dx) + ' = ' + mFrac.toString() },
+      { ur: 'تصدیق کریں۔', en: 'Check.', math: 'Check: ' + fmt(dy) + ' ÷ ' + fmt(dx) + ' = ' + mFrac.toString() + ' ✓' },
     ];
     return okResult('coordinate', 'ڈھلوان (Slope)', 'm = (y₂-y₁)/(x₂-x₁)', steps,
       'm = ' + mFrac.toString(), 'تصدیق: ' + fmt(dy) + ' ÷ ' + fmt(dx) + ' = ' + mFrac.toString() + ' ✓',
@@ -1721,7 +2601,11 @@ function tryCoordinate(s) {
   // خط کی مساوات
   if (Math.abs(dx) < EPS) {
     return okResult('coordinate', 'خط کی مساوات', 'x = a (vertical line)',
-      [{ ur: 'دونوں نقطوں کا x ایک جیسا ہے، اس لیے خط عمودی ہے۔', en: 'Both points have the same x, so the line is vertical.', math: 'x = ' + fmt(x1) }],
+      [
+        { ur: 'دو نقطے دیے گئے ہیں: (' + fmt(x1) + '، ' + fmt(y1) + ') اور (' + fmt(x2) + '، ' + fmt(y2) + ')۔', en: 'Two points are given: (' + fmt(x1) + ', ' + fmt(y1) + ') and (' + fmt(x2) + ', ' + fmt(y2) + ').', math: 'P₁ = (' + fmt(x1) + ', ' + fmt(y1) + '), P₂ = (' + fmt(x2) + ', ' + fmt(y2) + ')' },
+        { ur: 'دونوں نقطوں کا x ایک جیسا ہے، اس لیے خط عمودی ہے۔', en: 'Both points have the same x, so the line is vertical.', math: 'x = ' + fmt(x1) },
+        { ur: 'تصدیق کریں: دونوں نقطے x = ' + fmt(x1) + ' پر ہیں۔', en: 'Check: both points lie on x = ' + fmt(x1) + '.', math: 'Check: (' + fmt(x1) + ', ' + fmt(y1) + ') and (' + fmt(x2) + ', ' + fmt(y2) + ') both lie on x = ' + fmt(x1) + ' ✓' },
+      ],
       'x = ' + fmt(x1), 'تصدیق: دونوں نقطے x = ' + fmt(x1) + ' پر ہیں۔ ✓',
       'خط کی مساوات x برابر ' + fmt(x1) + ' ہے۔', true);
   }
@@ -1732,6 +2616,7 @@ function tryCoordinate(s) {
   const eqStr = 'y = ' + (mFrac.isInteger() && Number(mFrac.n) === 1 ? '' : mStr) + 'x' +
     (cFrac.n === 0n ? '' : (cFrac.n < 0n ? ' - ' + cFrac.neg().toString() : ' + ' + cStr));
   const steps = [
+    { ur: 'دو نقطے دیے گئے ہیں: (' + fmt(x1) + '، ' + fmt(y1) + ') اور (' + fmt(x2) + '، ' + fmt(y2) + ')۔', en: 'Two points are given: (' + fmt(x1) + ', ' + fmt(y1) + ') and (' + fmt(x2) + ', ' + fmt(y2) + ').', math: 'P₁ = (' + fmt(x1) + ', ' + fmt(y1) + '), P₂ = (' + fmt(x2) + ', ' + fmt(y2) + ')' },
     { ur: 'پہلے ڈھلوان معلوم کریں: m = (y₂-y₁)/(x₂-x₁)', en: 'First find the slope: m = (y₂-y₁)/(x₂-x₁)', math: 'm = ' + fmt(dy) + ' / ' + fmt(dx) + ' = ' + mStr },
     { ur: 'پھر y = mx + c میں ایک نقطہ رکھ کر c معلوم کریں۔', en: 'Then put one point in y = mx + c to find c.', math: fmt(y1) + ' = (' + mStr + ')(' + fmt(x1) + ') + c  ⟹  c = ' + cStr },
     { ur: 'خط کی مساوات لکھیں۔', en: 'Write the equation of the line.', math: eqStr },
@@ -1766,9 +2651,11 @@ function tryStatistics(s) {
     const meanFrac = new Frac(BigInt(Math.round(sum * 1e6)), BigInt(list.length * 1e6));
     const mean = sum / list.length;
     const steps = [
+      { ur: 'اعداد کی فہرست لکھیں اور گنیں کہ کتنے اعداد ہیں۔', en: 'Write the list of numbers and count how many there are.', math: 'Numbers: ' + list.map(fmt).join(', ') + ' (count = ' + list.length + ')' },
       { ur: 'اوسط کا فارمولا: اوسط = تمام مشاہدات کا مجموعہ ÷ مشاہدات کی تعداد', en: 'Mean formula: Mean = sum of all observations ÷ number of observations', math: 'Mean = ' + fmt(sum) + ' / ' + list.length },
       { ur: 'مجموعہ معلوم کریں۔', en: 'Find the sum.', math: 'Sum = ' + list.map(fmt).join(' + ') + ' = ' + fmt(sum) },
       { ur: 'تقسیم کریں۔', en: 'Divide.', math: 'Mean = ' + fmt(sum) + ' / ' + list.length + ' = ' + meanFrac.toString() + (meanFrac.isInteger() ? '' : ' ≈ ' + fmt(mean)) },
+      { ur: 'تصدیق کریں: اوسط کو تعداد سے ضرب دینے پر مجموعہ واپس ملنا چاہیے۔', en: 'Check: multiplying the mean by the count should give back the sum.', math: 'Check: ' + fmt(mean) + ' × ' + list.length + ' = ' + fmt(mean * list.length) + ' ≈ ' + fmt(sum) + ' ✓' },
     ];
     return okResult('statistics', 'اوسط (Mean)', 'Mean = sum / count', steps,
       'Mean = ' + meanFrac.toString() + (meanFrac.isInteger() ? '' : ' ≈ ' + fmt(mean)),
@@ -1789,8 +2676,10 @@ function tryStatistics(s) {
       medianStr = mf.toString() + (mf.isInteger() ? '' : ' = ' + fmt(median));
     }
     const steps = [
+      { ur: 'اعداد کی فہرست لکھیں اور گنیں کہ کتنے اعداد ہیں۔', en: 'Write the list of numbers and count how many there are.', math: 'Numbers: ' + list.map(fmt).join(', ') + ' (count = ' + n + ')' },
       { ur: 'اعداد کو ترتیب سے لکھیں۔', en: 'Write the numbers in order.', math: 'Sorted: ' + sorted.map(fmt).join(', ') },
       { ur: n % 2 === 1 ? 'تعداد طاق ہے، اس لیے درمیانی عدد وسطانیہ ہے۔' : 'تعداد جفت ہے، اس لیے درمیان والے دو اعداد کی اوسط وسطانیہ ہے۔', en: n % 2 === 1 ? 'The count is odd, so the middle number is the median.' : 'The count is even, so the average of the two middle numbers is the median.', math: n % 2 === 1 ? 'Median = ' + medianStr : 'Median = (' + fmt(sorted[n / 2 - 1]) + ' + ' + fmt(sorted[n / 2]) + ') / 2 = ' + medianStr },
+      { ur: 'تصدیق کریں: ترتیب شدہ فہرست میں وسطانیہ درمیان میں ہے۔', en: 'Check: in the sorted list the median is in the middle.', math: 'Check: ' + sorted.map(fmt).join(', ') + ' — median = ' + medianStr + ' ✓' },
     ];
     return okResult('statistics', 'وسطانیہ (Median)', 'Middle value', steps,
       'Median = ' + medianStr, 'تصدیق: ترتیب شدہ فہرست میں ' + medianStr + ' درمیان میں ہے۔',
@@ -1803,6 +2692,7 @@ function tryStatistics(s) {
   let maxF = 0;
   for (const f of freq.values()) maxF = Math.max(maxF, f);
   const steps = [
+    { ur: 'اعداد کی فہرست لکھیں اور گنیں کہ کتنے اعداد ہیں۔', en: 'Write the list of numbers and count how many there are.', math: 'Numbers: ' + list.map(fmt).join(', ') + ' (count = ' + list.length + ')' },
     { ur: 'ہر عدد کتنی بار آیا ہے، گنیں۔', en: 'Count how many times each number occurs.', math: [...freq.entries()].map(([v, f]) => fmt(v) + ': ' + f + ' times').join(', ') },
   ];
   if (maxF === 1) {
@@ -1813,6 +2703,7 @@ function tryStatistics(s) {
   }
   const modes = [...freq.entries()].filter(([, f]) => f === maxF).map(([v]) => v);
   steps.push({ ur: 'سب سے زیادہ بار آنے والی قدر کثیر الوقوع قدر ہے۔', en: 'The value that occurs most often is the mode.', math: 'Mode = ' + modes.map(fmt).join(', ') + ' (' + maxF + ' times)' });
+  steps.push({ ur: 'تصدیق کریں: موڈ سب سے زیادہ بار آیا ہے۔', en: 'Check: the mode occurs most often.', math: 'Check: ' + modes.map(fmt).join(', ') + ' occurs ' + maxF + ' times ✓' });
   return okResult('statistics', 'کثیر الوقوع قدر (Mode)', 'Most frequent value', steps,
     'Mode = ' + modes.map(fmt).join(', '),
     'تصدیق: ' + modes.map(fmt).join(' ، ') + ' ہر ایک ' + maxF + ' بار آیا ہے، جو سب سے زیادہ ہے۔ ✓',
@@ -1856,9 +2747,12 @@ function tryProbability(s) {
   const mk = (fav, total, what) => {
     const f = new Frac(BigInt(fav), BigInt(total));
     const steps = [
+      { ur: 'احتمال کا فارمولا یاد کریں: P = موافق نتائج / کل نتائج۔', en: 'Recall the probability formula: P = favourable outcomes / total outcomes.', math: 'P = favourable outcomes / total outcomes' },
       { ur: 'کل ممکنہ نتائج گنیں۔', en: 'Count the total possible outcomes.', math: 'Total outcomes = ' + total },
       { ur: 'موافق نتائج گنیں (' + what + ')۔', en: 'Count the favourable outcomes (' + enWhat(what) + ').', math: 'Favourable outcomes = ' + fav },
       { ur: 'احتمال کا فارمولا: P = موافق نتائج / کل نتائج', en: 'Probability formula: P = favourable outcomes / total outcomes', math: 'P = ' + fav + ' / ' + total + ' = ' + f.toString() },
+      { ur: 'احتمال کو فیصد میں بھی لکھ سکتے ہیں۔', en: 'You can also write the probability as a percentage.', math: 'P = ' + f.toString() + ' = ' + fmt(f.value() * 100) + '%' },
+      { ur: 'تصدیق کریں: موافق نتائج کل نتائج سے کم ہیں اور کسر سادہ شکل میں ہے۔', en: 'Check: the favourable outcomes are fewer than the total outcomes and the fraction is in simplest form.', math: 'Check: ' + fav + ' < ' + total + ', P = ' + f.toString() + ' ✓' },
     ];
     const answer = 'P = ' + f.toString() + ' = ' + fmt(f.value()) + ' = ' + fmt(f.value() * 100) + '%';
     return okResult('probability', 'احتمال (Probability)', 'P = favourable outcomes / total outcomes', steps,
@@ -1925,6 +2819,7 @@ function tryProbability(s) {
 const SUPPORTED = [
   { type: 'linear', example: '2x + 5 = 13', description_ur: 'ایک متغیر کی لکیری مساوات، کسری عددی سر سمیت' , description_en: 'Linear equation in one variable, including fractional coefficients' },
   { type: 'quadratic', example: 'x^2 - 5x + 6 = 0', description_ur: 'دو درجی مساوات — تجزی یا Quadratic Formula، Discriminant کی جانچ' , description_en: 'Quadratic equation — factorisation or the Quadratic Formula, with discriminant check' },
+  { type: 'cubic', example: 'x^3 - 6x^2 + 11x - 6 = 0', description_ur: 'تکعبی مساوات — ناطق جڑ سے تجزی، پھر باقی دو درجی مساوات' , description_en: 'Cubic equation — factorisation by a rational root, then the remaining quadratic' },
   { type: 'arithmetic', example: '(12 + 8) * 3 - 4 / 2', description_ur: 'حسابی عبارت: جمع، تفریق، ضرب، تقسیم، قوسین اور قوت (محفوظ تجزیہ کار)' , description_en: 'Arithmetic expression: addition, subtraction, multiplication, division, brackets and powers (safe parser)' },
   { type: 'fraction', example: '1/2 + 1/3', description_ur: 'دو کسروں کی جمع، تفریق، ضرب، تقسیم اور سادہ شکل' , description_en: 'Addition, subtraction, multiplication and division of two fractions, in simplest form' },
   { type: 'exponent', example: '2^3 * 2^4', description_ur: 'قوت کے قوانین: ضرب، تقسیم، منفی اور صفر قوت' , description_en: 'Laws of exponents: multiplication, division, negative and zero powers' },
@@ -1936,6 +2831,8 @@ const SUPPORTED = [
   { type: 'coordinate', example: 'distance (1, 2) (4, 6)', description_ur: 'دو نقطوں کا فاصلہ، وسطی نقطہ، ڈھلوان اور خط کی مساوات' , description_en: 'Distance between two points, midpoint, slope and equation of a line' },
   { type: 'statistics', example: 'mean 4, 8, 15, 16, 23, 42', description_ur: 'اعداد کی فہرست کی اوسط، وسطانیہ اور کثیر الوقوع قدر' , description_en: 'Mean, median and mode of a list of numbers' },
   { type: 'probability', example: 'P(even number on a die)', description_ur: 'سکہ، پانسہ اور تاش کے سادہ احتمال' , description_en: 'Simple probability with a coin, a die and playing cards' },
+  { type: 'word', example: 'Find two numbers whose sum is 15 and product is 56', description_ur: 'لفظی مسائل: دو اعداد، متواتر اعداد، عمریں' , description_en: 'Word problems: two numbers, consecutive numbers, ages' },
+  { type: 'multipart', example: '(i) 2x + 5 = 13 (ii) x^2 - 5x + 6 = 0', description_ur: 'کثیر حصوں والا سوال — ہر حصہ الگ الگ حل ہوتا ہے' , description_en: 'Multi-part question — each part is solved on its own' },
 ];
 
 function listSupported() {
@@ -1949,6 +2846,22 @@ function solveQuestion(text) {
   const s = normalizeInput(text).toLowerCase();
   if (!s) return failResult('براہ کرم اپنا سوال لکھیں۔');
 
+  // بغیر "= 0" کے لکھی گئی مساوات — مثلاً "x^2-5x+6" یا "x^3-6x^2+11x-6" —
+  // کو مساوات سمجھیں۔ (ایپ بھی "= 0" لگا کر دوبارہ کوشش کرتی ہے، لیکن
+  // حل کنندہ خود یہ کر لے تو ہر قسم — تکعبی سمیت — پہلی ہی کوشش میں
+  // حل ہو جاتی ہے۔)
+  if (!s.includes('=') && /[x]/.test(s)) {
+    let ast = null;
+    try { ast = parseExpression(s); } catch (err) { ast = null; }
+    if (ast) {
+      const vs = astVars(ast);
+      if (vs.size === 1 && vs.has('x')) {
+        const deg = polyDegree(ast, 'x');
+        if (deg >= 1 && deg <= 3) return solveQuestion(s + ' = 0');
+      }
+    }
+  }
+
   const attempts = [
     tryProbability,
     tryStatistics,
@@ -1956,6 +2869,8 @@ function solveQuestion(text) {
     tryLog,
     trySurd,
     tryMatrix,
+    tryWordProblem,
+    tryMultipart,
     trySequence,
     tryCoordinate,
     tryFraction,
@@ -1973,7 +2888,7 @@ function solveQuestion(text) {
     if (res) return res;
   }
   return failResult(
-    'معذرت! یہ سوال ابھی سپورٹ نہیں ہوتا۔ براہ کرم نیچے دی گئی مثالوں جیسی شکل میں سوال لکھیں۔'
+    'معذرت! یہ سوال ابھی حل نہیں ہو سکا۔ سوال دوبارہ لکھیں، تصویر والا آپشن استعمال کریں، یا باب سے سوال چنیں — یا نیچے دی گئی مثالوں جیسی شکل میں سوال لکھیں۔'
   );
 }
 
