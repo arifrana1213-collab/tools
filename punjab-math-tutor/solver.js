@@ -678,43 +678,59 @@ function fracFromNumber(x) {
   return null;
 }
 
-/* دو درجی مساوات — صاف استاد جیسا فارمیٹ (Phase 4.1):
-   ایک قدم میں ایک عمل: معیاری شکل سے a، b، c کی شناخت → Quadratic
-   Formula لکھیں → قیمتیں رکھیں → مرحلہ وار سادہ کریں → پہلا جواب →
-   دوسرا جواب → تصدیق۔ کوئی مختصر جوابی کلید (Disc. / S / P) نہیں،
-   ریاضی (math) میں کوئی اردو نہیں۔ جواب ہمیشہ "x = 3, x = 2" کی شکل میں۔ */
+/* دو درجی مساوات — مالک کے منظور شدہ ChatGPT انداز کے مطابق (Phase 4.2):
+   ہم جانتے ہیں کہ: ax² + bx + c = 0 → موازنہ کرنے سے a، b، c →
+   Quadratic Formula → اب قیمتیں رکھیں → جزر کے اندر سادہ کریں →
+   مزید سادہ کریں → دو جوابات (پہلا +، دوسرا −) → تصدیق۔
+   ایک قدم میں ایک عمل؛ کوئی مختصر جوابی کلید (Disc. / S / P) نہیں؛
+   ریاضی (math) میں کوئی اردو نہیں۔ جواب ہمیشہ "x = 3, x = 2" کی شکل میں۔
+   مرحلہ 7 ("دو جوابات حاصل ہوں گے:") متن والا مرحلہ ہے — اس کا math
+   جان بوجھ کر خالی ('') ہے؛ ٹیسٹ رنر متن والے مرحلے کے لیے خالی math
+   قبول کرتا ہے (ur/en کا ہونا لازمی ہے)۔ */
 function solveQuadraticFromCoeffs(a, b, c, original) {
   const steps = [];
-  // Step 1: compare with the standard form, identify a, b, c.
+  // Step 1: the standard form we know.
   steps.push({
-    ur: 'مساوات کا معیاری شکل ax² + bx + c = 0 سے موازنہ کریں اور a، b اور c کی شناخت کریں۔',
-    en: 'Compare the equation with the standard form ax² + bx + c = 0 and identify a, b and c.',
+    ur: 'ہم جانتے ہیں کہ:',
+    en: 'We know that:',
+    math: 'ax² + bx + c = 0',
+  });
+  // Step 2: compare with the standard form, identify a, b, c.
+  steps.push({
+    ur: 'موازنہ کرنے سے:',
+    en: 'By comparison:',
     math: polyString(a, b, c) + ' = 0, so a = ' + fmt(a) + ', b = ' + fmt(b) + ', c = ' + fmt(c),
   });
-  // Step 2: write the Quadratic Formula.
+  // Step 3: write the Quadratic Formula.
   steps.push({
-    ur: 'Quadratic Formula لکھیں۔',
-    en: 'Write the Quadratic Formula.',
+    ur: 'Quadratic Formula:',
+    en: 'Quadratic Formula:',
     math: 'x = (-b ± √(b² - 4ac)) / 2a',
   });
-  // Step 3: substitute the values.
+  // Step 4: substitute the values.
   const b2 = b * b;
   const fourAC = 4 * a * c;
   const discExpr = fourAC >= 0
     ? fmt(b2) + ' - ' + fmt(fourAC)
     : fmt(b2) + ' + ' + fmt(-fourAC);
   steps.push({
-    ur: 'a، b اور c کی قیمتیں فارمولے میں رکھیں۔',
-    en: 'Substitute the values of a, b and c into the formula.',
+    ur: 'اب قیمتیں رکھیں:',
+    en: 'Now put in the values:',
     math: 'x = (-(' + fmt(b) + ') ± √((' + fmt(b) + ')² - 4(' + fmt(a) + ')(' + fmt(c) + '))) / 2(' + fmt(a) + ')',
   });
   const D = b2 - fourAC;
-  // Step 4: simplify inside the square root. No real roots when D < 0.
+  // Step 5: simplify inside the square root.
+  steps.push({
+    ur: 'جزر کے اندر کی قیمت سادہ کریں۔',
+    en: 'Simplify inside the square root.',
+    math: 'x = (' + fmt(-b) + ' ± √(' + discExpr + ')) / ' + fmt(2 * a),
+  });
+  // D < 0: no real roots. Step 6 shows √D (negative), then the no-roots step.
   if (D < -EPS) {
     steps.push({
-      ur: 'جزر کے اندر کی قیمت سادہ کریں۔',
-      en: 'Simplify inside the square root.',
-      math: 'x = (' + fmt(-b) + ' ± √(' + discExpr + ')) / ' + fmt(2 * a) + ' = (' + fmt(-b) + ' ± √' + fmt(D) + ') / ' + fmt(2 * a),
+      ur: 'قیمت کو مزید سادہ کریں۔',
+      en: 'Simplify further.',
+      math: 'x = (' + fmt(-b) + ' ± √' + fmt(D) + ') / ' + fmt(2 * a),
     });
     steps.push({
       ur: 'D صفر سے کم ہے، اس لیے حقیقی جڑیں موجود نہیں۔',
@@ -745,10 +761,11 @@ function solveQuadraticFromCoeffs(a, b, c, original) {
       ? surdString(sD.coef, sD.rad)
       : '√' + fmt(disc);
   }
+  // Step 6: simplify further — replace √D with its value.
   steps.push({
-    ur: 'جزر کے اندر کی قیمت سادہ کریں۔',
-    en: 'Simplify step by step.',
-    math: 'x = (' + fmt(-b) + ' ± √(' + discExpr + ')) / ' + fmt(2 * a) + ' = (' + fmt(-b) + ' ± ' + rootDisplay + ') / ' + fmt(2 * a),
+    ur: 'قیمت کو مزید سادہ کریں۔',
+    en: 'Simplify further.',
+    math: 'x = (' + fmt(-b) + ' ± ' + rootDisplay + ') / ' + fmt(2 * a),
   });
 
   if (Math.abs(disc) < EPS) {
@@ -771,22 +788,38 @@ function solveQuadraticFromCoeffs(a, b, c, original) {
     );
   }
 
-  // Two answers, one per step: first the + sign, then the − sign.
+  // Step 7: announce that two answers follow.
+  steps.push({
+    ur: 'دو جوابات حاصل ہوں گے:',
+    en: 'Two answers will be obtained:',
+    math: '',
+  });
+  // Steps 8–9: two answers, one per step — first the + sign, then the − sign.
+  // The num/den intermediate (e.g. 6/2) is shown only when both the
+  // numerator (-b ± √D) and the denominator (2a) are plain integers.
   const f1 = fracFromNumber(r1);
   const f2 = fracFromNumber(r2);
   const r1s = f1 ? f1.toString() : fmt(r1);
   const r2s = f2 ? f2.toString() : fmt(r2);
   const exactRoots = isIntVal(disc) && isIntVal(sqrtD);
   const approx = exactRoots ? ' = 0' : ' ≈ 0';
+  const den = 2 * a;
+  const answerMath = (sign, rootDisplayStr, num, rs) => {
+    const base = 'x = (' + fmt(-b) + ' ' + sign + ' ' + rootDisplayStr + ') / ' + fmt(den);
+    if (isIntVal(num) && isIntVal(den)) {
+      return base + ' = ' + fmt(num) + '/' + fmt(den) + ' = ' + rs;
+    }
+    return base + ' = ' + rs;
+  };
   steps.push({
-    ur: 'پہلا جواب: جمع (+) کی علامت لیں۔',
-    en: 'First answer: take the + sign.',
-    math: 'x = (' + fmt(-b) + ' + ' + rootDisplay + ') / ' + fmt(2 * a) + ' = ' + r1s,
+    ur: 'پہلا جواب:',
+    en: 'First answer:',
+    math: answerMath('+', rootDisplay, -b + sqrtD, r1s),
   });
   steps.push({
-    ur: 'دوسرا جواب: تفریق (−) کی علامت لیں۔',
-    en: 'Second answer: take the − sign.',
-    math: 'x = (' + fmt(-b) + ' - ' + rootDisplay + ') / ' + fmt(2 * a) + ' = ' + r2s,
+    ur: 'دوسرا جواب:',
+    en: 'Second answer:',
+    math: answerMath('-', rootDisplay, -b - sqrtD, r2s),
   });
   const check = (r) => Math.abs(a * r * r + b * r + c) < 1e-6;
   const verification = 'تصدیق: x = ' + r1s + ' رکھنے پر ' + fmt(a * r1 * r1 + b * r1 + c) +
@@ -1130,7 +1163,7 @@ function trySurd(s) {
       });
     }
     steps.push({
-      ur: 'ایک جیسے جزر (like surds) کو جمع کریں — مختلف جزر آپس میں نہیں جڑتے۔', en: 'Add like surds — different surds cannot be combined.',
+      ur: 'ایک جیسے جزر کو جمع کریں — مختلف جزر آپس میں نہیں جڑتے۔', en: 'Add like surds — different surds cannot be combined.',
       math: [...groups.entries()].map(([rad, c]) => surdString(c, rad)).join(' + '),
     });
     const answer = [...groups.entries()]
@@ -1358,8 +1391,8 @@ function tryMatrix(s) {
       const y = Dy / D;
       steps.push({ ur: 'Dx معلوم کریں۔', en: 'Find Dx.', math: 'Dx = (' + fmt(d1) + ')(' + fmt(b2) + ') - (' + fmt(d2) + ')(' + fmt(b1) + ') = ' + fmt(Dx) });
       steps.push({ ur: 'Dy معلوم کریں۔', en: 'Find Dy.', math: 'Dy = (' + fmt(a1) + ')(' + fmt(d2) + ') - (' + fmt(a2) + ')(' + fmt(d1) + ') = ' + fmt(Dy) });
-      steps.push({ ur: 'x = Dx / D', en: 'x = Dx / D', math: 'x = ' + fmt(Dx) + ' / ' + fmt(D) + ' = ' + fmt(x) });
-      steps.push({ ur: 'y = Dy / D', en: 'y = Dy / D', math: 'y = ' + fmt(Dy) + ' / ' + fmt(D) + ' = ' + fmt(y) });
+      steps.push({ ur: 'x کی قیمت معلوم کریں۔', en: 'Find the value of x.', math: 'x = ' + fmt(Dx) + ' / ' + fmt(D) + ' = ' + fmt(x) });
+      steps.push({ ur: 'y کی قیمت معلوم کریں۔', en: 'Find the value of y.', math: 'y = ' + fmt(Dy) + ' / ' + fmt(D) + ' = ' + fmt(y) });
       const v1 = a1 * x + b1 * y;
       const v2 = a2 * x + b2 * y;
       const verification = 'تصدیق: پہلی مساوات میں ' + fmt(v1) + ' = ' + fmt(d1) + '، دوسری میں ' + fmt(v2) + ' = ' + fmt(d2) + '۔ ✓';
@@ -1569,7 +1602,7 @@ function tryTrig(s) {
     if (r.undefined) {
       return okResult('trigonometry', 'مثلثیاتی قدر', fn + ' θ = sin θ / cos θ',
         [
-          { ur: fn + ' ' + deg + '° = sin ' + deg + '° / cos ' + deg + '°', en: fn + ' ' + deg + '° = sin ' + deg + '° / cos ' + deg + '°', math: fn + ' ' + deg + '° = 1 / 0' },
+          { ur: 'پہلے tan کو sin اور cos کی صورت میں لکھیں۔', en: 'First write tan in terms of sin and cos.', math: fn + ' ' + deg + '° = 1 / 0' },
           { ur: 'صفر سے تقسیم ممکن نہیں، اس لیے یہ قدر متعین نہیں۔', en: 'Division by zero is not possible, so this value is undefined.', math: fn + ' ' + deg + '° = undefined' },
         ],
         'غیر متعین', 'cos ' + deg + '° = 0 ہے، اس لیے ' + fn + ' ' + deg + '° متعین نہیں۔',
@@ -1619,7 +1652,7 @@ function tryTrig(s) {
     { ur: 'پہلے زاویے کی درست قدر لکھیں۔', en: 'Write the exact value of the first angle.', math: fn1 + ' ' + deg1 + '° = ' + trigValueToString(v1) },
     { ur: 'دوسرے زاویے کی درست قدر لکھیں۔', en: 'Write the exact value of the second angle.', math: fn2 + ' ' + deg2 + '° = ' + trigValueToString(v2) },
     { ur: 'ایک جیسے جزر والی قیمتوں کو جمع کریں۔', en: 'Add the values with the same surd.', math: exactStep },
-    { ur: 'اعشاریہ قیمت۔', en: 'Decimal value.', math: '≈ ' + fmt(dec) },
+    { ur: 'اعشاریہ قیمت لکھیں۔', en: 'Write the decimal value.', math: '≈ ' + fmt(dec) },
   ];
   return okResult('trigonometry', 'مثلثیاتی قدر', 'Exact values of standard angles', steps,
     answer, 'تصدیق: اعشاریہ حساب سے ' + fmt(trigDecimal(v1)) + ' ' + op + ' ' + fmt(trigDecimal(v2)) + ' = ' + fmt(dec) + ' ✓',
@@ -1648,7 +1681,7 @@ function tryCoordinate(s) {
       { ur: 'فاصلے کا فارمولا: d = √[(x₂-x₁)² + (y₂-y₁)²]', en: 'Distance formula: d = √[(x₂-x₁)² + (y₂-y₁)²]', math: 'd = √[(' + fmt(x2) + ' - ' + fmt(x1) + ')² + (' + fmt(y2) + ' - ' + fmt(y1) + ')²]' },
       { ur: 'قیمتیں رکھیں۔', en: 'Put in the values.', math: 'd = √(' + fmt(dx) + '² + ' + fmt(dy) + '²) = √' + fmt(d2) + ' = ' + exact },
     ];
-    if (exact !== fmt(Math.sqrt(d2))) steps.push({ ur: 'اعشاریہ قیمت۔', en: 'Decimal value.', math: 'd ≈ ' + fmt(Math.sqrt(d2)) });
+    if (exact !== fmt(Math.sqrt(d2))) steps.push({ ur: 'اعشاریہ قیمت لکھیں۔', en: 'Write the decimal value.', math: 'd ≈ ' + fmt(Math.sqrt(d2)) });
     return okResult('coordinate', 'دو نقطوں کے درمیان فاصلہ', 'd = √[(x₂-x₁)² + (y₂-y₁)²]', steps,
       'd = ' + exact, 'تصدیق: (' + exact + ')² = ' + fmt(d2) + ' = ' + fmt(dx) + '² + ' + fmt(dy) + '² ✓',
       'دونوں نقطوں کے درمیان فاصلہ ' + exact + ' ہے۔', true);
@@ -1779,7 +1812,7 @@ function tryStatistics(s) {
       'اس فہرست کا کوئی موڈ نہیں۔', true);
   }
   const modes = [...freq.entries()].filter(([, f]) => f === maxF).map(([v]) => v);
-  steps.push({ ur: 'سب سے زیادہ بار آنے والی قدر mode ہے۔', en: 'The value that occurs most often is the mode.', math: 'Mode = ' + modes.map(fmt).join(', ') + ' (' + maxF + ' times)' });
+  steps.push({ ur: 'سب سے زیادہ بار آنے والی قدر کثیر الوقوع قدر ہے۔', en: 'The value that occurs most often is the mode.', math: 'Mode = ' + modes.map(fmt).join(', ') + ' (' + maxF + ' times)' });
   return okResult('statistics', 'کثیر الوقوع قدر (Mode)', 'Most frequent value', steps,
     'Mode = ' + modes.map(fmt).join(', '),
     'تصدیق: ' + modes.map(fmt).join(' ، ') + ' ہر ایک ' + maxF + ' بار آیا ہے، جو سب سے زیادہ ہے۔ ✓',
