@@ -235,19 +235,59 @@ function setupPhotoUpload(ids) {
   });
 }
 
-/* ---------------- ASK ENGINE: bank match first, then symbolic solver ---------------- */
+/* ---------------- ASK ENGINE: exact/reference bank match, then symbolic solver, then bank fallback ---------------- */
+/* Order matters (Phase 4.1). A bare solvable equation must NEVER be
+   answered with a long bank question that merely mentions it — e.g.
+   "x^2-5x+6=0" used to return the 10-part MCQ 10-2-rev2-q1, whose
+   part (vii) only lists that equation as one option. So:
+     1. Bank wins only for an EXACT match or an explicit exercise
+        reference ("Exercise 2.2 Q3").
+     2. The symbolic solver runs next, including worded forms
+        ("Find the roots of x^2-5x+6=0") and bare expressions
+        ("x^2-5x+6" means "... = 0").
+     3. Only when the solver cannot handle the input does the bank
+        get a second chance (substring / token match) — that is how
+        genuine textbook questions typed in full still find their
+        entry. The matcher's own length guard (matcher.js) is the
+        second line of defence here.
+   No eval/Function anywhere; the variants below only re-shape the
+   text before the safe parser in solver.js sees it. */
+function stripAskPrefix(q) {
+  return q.replace(/^(?:find the roots? of|find the solutions? of|what are the (?:roots?|solutions?) of|solve for x|find x|solve|find|evaluate|simplify|factorise|factorize|factor|work out|calculate)\s*:?\s*/i, '');
+}
+function trySymbolic(q) {
+  let res = solveQuestion(q);
+  if (res.ok) return res;
+  // Worded form: "Find the roots of x^2-5x+6=0" -> "x^2-5x+6=0".
+  const stripped = stripAskPrefix(q);
+  if (stripped && stripped !== q) {
+    res = solveQuestion(stripped);
+    if (res.ok) return res;
+  }
+  // Bare expression: "x^2-5x+6" -> "x^2-5x+6 = 0".
+  const base = stripped || q;
+  if (base && !base.includes('=') && /[x]/.test(base)) {
+    res = solveQuestion(base + ' = 0');
+    if (res.ok && (res.type === 'linear' || res.type === 'quadratic')) return res;
+  }
+  return solveQuestion(q);
+}
 function runAsk(text, box) {
   const q = (text || '').trim();
   if (!box) return;
   if (!q) { box.innerHTML = '<div class="notice">Please write your question first.</div>'; return; }
   const m = matchQuestion(q, SOLVED);
-  if (m.question) {
+  if (m.question && (m.method === 'exact' || m.method === 'reference')) {
     renderBankResult(m.question, m, box);
     return;
   }
-  const res = solveQuestion(q);
+  const res = trySymbolic(q);
   if (res.ok) {
     renderSymbolicResult(res, box);
+    return;
+  }
+  if (m.question) {
+    renderBankResult(m.question, m, box);
     return;
   }
   renderNoMatch(res, box);

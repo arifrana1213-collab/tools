@@ -20,6 +20,16 @@
        5. none      — nothing matched; the caller must say so plainly and
                      fall back to the symbolic solver, never invent a match.
 
+   LENGTH GUARD (Phase 4.1): steps 3 and 4 never fire when the bank
+   question is much longer than the input — a short bare equation such
+   as "x^2-5x+6=0" must never match a 10-part MCQ whose part (vii)
+   merely lists that equation as one option. A substring match needs
+   the input to be at least 40% of the bank question's length; a token
+   match needs the shared tokens to be at least 10% of the bank
+   question's content tokens as well as 60% recall over the input.
+   Exact and reference matches are exempt: a question typed in full
+   and an exercise reference always win, however long the bank text is.
+
    The bank is an array of question objects with at least
    { question_text, exercise, question_no }. Files that do not exist yet
    are simply absent from the array — matching never breaks on a missing
@@ -115,12 +125,19 @@ function matchQuestion(text, bank) {
   if (ref) return ref;
 
   // 3. substring (whole question inside a bank question, or vice versa)
+  // Length guard: a short input must not match a much longer bank
+  // question (e.g. a bare equation inside a 10-part MCQ). The guard
+  // only applies when the bank question contains the input; when the
+  // input contains the bank question the input is the longer side.
   if (nq.length >= 10) {
     let best = null;
     for (const q of list) {
       if (!q || !q.question_text) continue;
       const nqt = normalizeQuestion(q.question_text);
-      if (nqt.includes(nq) || nq.includes(nqt)) {
+      if (nqt.includes(nq)) {
+        if (nq.length < 0.4 * nqt.length) continue;
+        if (!best || nqt.length < best.len) best = { q, len: nqt.length };
+      } else if (nq.includes(nqt)) {
         if (!best || nqt.length < best.len) best = { q, len: nqt.length };
       }
     }
@@ -128,6 +145,9 @@ function matchQuestion(text, bank) {
   }
 
   // 4. token-overlap scoring (recall over the student's content tokens)
+  // Length guard: the shared tokens must also cover a real share of
+  // the bank question's content tokens, or a two-word phrase could
+  // "match" a whole MCQ that merely mentions those words once.
   const qt = contentTokens(nq);
   if (qt.size === 0) return none;
   let best = null;
@@ -139,6 +159,7 @@ function matchQuestion(text, bank) {
     if (ov.n < 2 || ov.content < 1) continue;
     const score = ov.n / qt.size;
     if (score < 0.6) continue;
+    if (ov.n / bt.size < 0.1) continue;
     // tie-break: prefer the more specific (shorter) bank question
     if (!best || score > best.score ||
         (score === best.score && bt.size < best.bankTokens)) {
