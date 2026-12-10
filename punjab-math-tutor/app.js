@@ -1,4 +1,4 @@
-/* Punjab Math Tutor AI — simple static app (Phase 4 rebuild)
+/* AI Math Master — simple static app (Phase 4 rebuild)
    English UI. Solution EXPLANATIONS default to Urdu, with an EN / اردو
    toggle on every solution view; only that one choice is saved
    (localStorage key 'pmt_expl_lang'). No saved progress, no practice,
