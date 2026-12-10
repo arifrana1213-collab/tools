@@ -1,5 +1,7 @@
 /* Punjab Math Tutor AI — simple static app (Phase 4 rebuild)
-   English only. No language toggle, no saved progress, no practice,
+   English UI. Solution EXPLANATIONS default to Urdu, with an EN / اردو
+   toggle on every solution view; only that one choice is saved
+   (localStorage key 'pmt_expl_lang'). No saved progress, no practice,
    no formulas library, no AI tab, no teacher mode.
    Home: ask box + photo (OCR) + class cards. Then classes, units and
    questions. Solving uses the deterministic engine in ./solver.js and
@@ -10,6 +12,62 @@ import { matchQuestion } from './matcher.js';
 
 const $ = function (id) { return document.getElementById(id); };
 const view = $('view');
+
+/* ---------------- explanation language (Phase 4.2) ---------------- */
+/* The UI stays English. Only the solution EXPLANATIONS (step text,
+   final-answer wording, spoken narration) follow this choice, which
+   defaults to Urdu and is the ONLY thing persisted in localStorage. */
+let explLang = 'ur';
+try { const saved = localStorage.getItem('pmt_expl_lang'); if (saved === 'en' || saved === 'ur') explLang = saved; } catch (e) {}
+function setExplLang(lang) {
+  explLang = (lang === 'en') ? 'en' : 'ur';
+  try { localStorage.setItem('pmt_expl_lang', explLang); } catch (e) {}
+}
+/* Re-render function for the solution view currently on screen; the
+   toggle buttons call it after switching language. Set by runAsk
+   (ask-box results) and renderQuestion (question pages); cleared on
+   navigation. */
+let currentSolutionRerender = null;
+
+/* Step explanation text in the selected language, falling back to the
+   other language when one is missing. Maths is language-neutral and
+   never goes through this. */
+function stepText(s) {
+  if (!s) return '';
+  return explLang === 'ur' ? (s.ur || s.en || '') : (s.en || s.ur || '');
+}
+function stepLabel(i) {
+  return explLang === 'ur' ? 'مرحلہ ' + (i + 1) + ':' : 'Step ' + (i + 1) + ':';
+}
+/* Final-answer wording in the selected language. Bank entries carry
+   final_answer_ur / final_answer_en / final_answer; the symbolic
+   solver carries answer (Urdu wording) / answer_en. */
+function bankAnswerText(q) {
+  return explLang === 'ur'
+    ? (q.final_answer_ur || q.final_answer_en || q.final_answer || '')
+    : (q.final_answer_en || q.final_answer || '');
+}
+function symbolicAnswerText(res) {
+  return explLang === 'ur' ? (res.answer || res.answer_en || '') : (res.answer_en || res.answer || '');
+}
+/* Wire the EN / اردو toggle inside a solution view. The buttons are
+   re-created on every render in the real DOM, but the harness stub
+   reuses elements by id, so wiring is guarded by a flag and the click
+   handler always calls the CURRENT re-render function. */
+function wireExplToggle() {
+  [['explToggleEn', 'en'], ['explToggleUr', 'ur']].forEach(function (pair) {
+    const btn = $(pair[0]);
+    if (!btn || btn._explToggleWired) return;
+    btn._explToggleWired = true;
+    btn.addEventListener('click', function () {
+      setExplLang(pair[1]);
+      if (currentSolutionRerender) currentSolutionRerender();
+    });
+  });
+  const enBtn = $('explToggleEn'), urBtn = $('explToggleUr');
+  if (enBtn && enBtn.classList) enBtn.classList.toggle('active', explLang === 'en');
+  if (urBtn && urBtn.classList) urBtn.classList.toggle('active', explLang === 'ur');
+}
 
 /* ---------------- helpers ---------------- */
 function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -51,18 +109,21 @@ function alpBadgeHTML(q) {
    words. The explanation is built only from the existing English step
    text (2-5 sentences); no new mathematical content is ever invented.
    A step with no `math` field is still shown as a full step line, so
-   no working is ever hidden behind prose. */
+   no working is ever hidden behind prose. The toggle above the steps
+   switches the explanation language; the maths and the "Simple
+   explanation" heading stay as they are. */
 function solutionData(steps) {
   return (steps || []).map(function (s) {
-    return { text: s.en || '', math: s.math || '' };
+    return { text: stepText(s), math: s.math || '' };
   });
 }
 function explanationSentences(steps) {
   const out = [];
   (steps || []).forEach(function (s) {
-    const txt = (s.en || '').trim();
+    const txt = stepText(s).trim();
     if (!txt) return;
-    txt.split(/(?<=[.!])\s+/).forEach(function (sent) {
+    // Urdu sentences end with ۔ or ؟ as well as . and !
+    txt.split(/(?<=[.!؟۔])\s+/).forEach(function (sent) {
       sent = sent.trim();
       if (sent && !out.some(function (o) { return o === sent; })) out.push(sent);
     });
@@ -74,12 +135,15 @@ function solutionBlockHTML(steps, answerText, opts) {
   const items = solutionData(steps);
   const expl = explanationSentences(steps);
   const stepsHtml = items.map(function (it, i) {
-    return '<li class="solstep"><span class="solnum">Step ' + (i + 1) + ':</span><div class="solbody">' +
+    return '<li class="solstep"><span class="solnum">' + esc(stepLabel(i)) + '</span><div class="solbody">' +
       (it.math ? '<div class="solmath ltr">' + esc(it.math) + '</div>' : '') +
       (it.text ? '<div class="soltext' + (it.math ? '' : ' solmain') + '">' + esc(it.text) + '</div>' : '') +
       '</div></li>';
   }).join('');
   return '<div class="solution-block">' +
+    '<div class="row expl-toggle" style="margin-bottom:8px"><span class="small">Explanation language:</span> ' +
+    '<button class="secondary" id="explToggleEn" type="button">EN</button> ' +
+    '<button class="secondary" id="explToggleUr" type="button">اردو</button></div>' +
     '<h3 class="solution-h">Solution</h3>' +
     '<ol class="solsteps">' + stepsHtml + '</ol>' +
     '<div class="solanswer"><b>Final answer:</b><div class="ltr" style="margin-top:4px">' + esc(answerText || '') + '</div></div>' +
@@ -89,30 +153,39 @@ function solutionBlockHTML(steps, answerText, opts) {
 }
 
 /* ---------------- VOICE — one path, one utterance ---------------- */
-/* The full solution is spoken as ONE SpeechSynthesisUtterance in
-   en-US: steps in order, then the final answer, then the simple
-   explanation. Maths symbols are read out as words. While speaking,
-   the Listen button becomes "Stop" and cancels the speech. */
-const SPEAK_MAP = [
+/* The full solution is spoken as ONE SpeechSynthesisUtterance in the
+   SELECTED explanation language (ur-PK / en-US): steps in order, then
+   the final answer, then the simple explanation. Maths symbols are
+   read out as words in that language. While speaking, the Listen
+   button becomes "Stop" and cancels the speech. */
+const SPEAK_MAP_EN = [
   ['\u2260', ' is not equal to '], ['\u221a', ' square root of '],
   ['\u00b2', ' squared'], ['\u00b3', ' cubed'], ['\u03c0', ' pi '],
   ['\u00d7', ' times '], ['\u00f7', ' divided by '], ['\u00b1', ' plus or minus '],
   ['\u2264', ' less than or equal to '], ['\u2265', ' greater than or equal to '],
   ['\u03b8', ' theta '], ['\u221e', ' infinity ']
 ];
-function cleanForSpeech(s) {
+const SPEAK_MAP_UR = [
+  ['\u2260', ' برابر نہیں '], ['\u221a', ' جزر '],
+  ['\u00b2', ' مربع '], ['\u00b3', ' مکعب '], ['\u03c0', ' پائی '],
+  ['\u00d7', ' ضرب '], ['\u00f7', ' تقسیم '], ['\u00b1', ' جمع یا تفریق '],
+  ['\u2264', ' چھوٹا یا برابر '], ['\u2265', ' بڑا یا برابر '],
+  ['\u03b8', ' تھیٹا '], ['\u221e', ' لامحدود ']
+];
+function cleanForSpeech(s, lang) {
   let out = String(s || '');
-  SPEAK_MAP.forEach(function (pair) { out = out.split(pair[0]).join(pair[1]); });
+  (lang === 'ur' ? SPEAK_MAP_UR : SPEAK_MAP_EN).forEach(function (pair) { out = out.split(pair[0]).join(pair[1]); });
   return out.replace(/\s+/g, ' ').trim();
 }
-function buildNarration(steps, answerEn, explanation) {
+function buildNarration(steps, answerText, explanation) {
+  const lang = explLang;
   const parts = [];
   (steps || []).forEach(function (s, i) {
-    const body = cleanForSpeech(s.en || '') || cleanForSpeech(s.math || '');
-    if (body) parts.push('Step ' + (i + 1) + ': ' + body);
+    const body = cleanForSpeech(stepText(s), lang) || cleanForSpeech(s.math || '', lang);
+    if (body) parts.push(stepLabel(i) + ' ' + body);
   });
-  parts.push('Final answer: ' + cleanForSpeech(answerEn || ''));
-  if (explanation && explanation.length) parts.push('Simple explanation: ' + explanation.map(function (e) { return cleanForSpeech(e); }).join(' '));
+  parts.push((lang === 'ur' ? 'حتمی جواب: ' : 'Final answer: ') + cleanForSpeech(answerText || '', lang));
+  if (explanation && explanation.length) parts.push((lang === 'ur' ? 'سادہ وضاحت: ' : 'Simple explanation: ') + explanation.map(function (e) { return cleanForSpeech(e, lang); }).join(' '));
   return parts.join(' ');
 }
 let speaking = false;
@@ -120,11 +193,11 @@ let currentListenBtn = null;
 function ttsAvailable() {
   return (typeof speechSynthesis !== 'undefined') && speechSynthesis && (typeof SpeechSynthesisUtterance !== 'undefined');
 }
-function speakSolution(steps, answerEn, explanation) {
+function speakSolution(steps, answerText, explanation) {
   if (!ttsAvailable()) return false;
   speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(buildNarration(steps, answerEn, explanation));
-  u.lang = 'en-US';
+  const u = new SpeechSynthesisUtterance(buildNarration(steps, answerText, explanation));
+  u.lang = explLang === 'ur' ? 'ur-PK' : 'en-US';
   u.rate = 1;
   u.onend = function () { speaking = false; if (currentListenBtn) currentListenBtn.textContent = 'Listen to the full solution'; };
   u.onerror = function () { speaking = false; if (currentListenBtn) currentListenBtn.textContent = 'Listen to the full solution'; };
@@ -133,10 +206,18 @@ function speakSolution(steps, answerEn, explanation) {
   return true;
 }
 /* getData returns { steps, answer, explanation } for the solution the
-   button belongs to. */
+   button belongs to. The provider is kept in a module map and the
+   click handler is wired once per button id: the buttons are
+   re-created on every render in the real DOM, but the harness stub
+   reuses elements by id, so re-wiring would stack duplicate handlers
+   and the oldest (stale-language) closure would answer first. */
+const listenProviders = {};
 function wireListen(btnId, getData) {
+  listenProviders[btnId] = getData;
   const btn = $(btnId);
   if (!btn) return;
+  if (btn._listenWired) return;
+  btn._listenWired = true;
   btn.addEventListener('click', function () {
     if (speaking) {
       if (typeof speechSynthesis !== 'undefined' && speechSynthesis) speechSynthesis.cancel();
@@ -144,7 +225,7 @@ function wireListen(btnId, getData) {
       btn.textContent = 'Listen to the full solution';
       return;
     }
-    const d = getData();
+    const d = listenProviders[btnId]();
     const ok = speakSolution(d.steps, d.answer, d.explanation);
     if (!ok) {
       const st = $(btnId + 'Status');
@@ -272,9 +353,13 @@ function trySymbolic(q) {
   }
   return solveQuestion(q);
 }
+let lastAskQuery = '', lastAskBox = null;
 function runAsk(text, box) {
   const q = (text || '').trim();
   if (!box) return;
+  lastAskQuery = q;
+  lastAskBox = box;
+  currentSolutionRerender = function () { runAsk(lastAskQuery, lastAskBox); };
   if (!q) { box.innerHTML = '<div class="notice">Please write your question first.</div>'; return; }
   const m = matchQuestion(q, SOLVED);
   if (m.question && (m.method === 'exact' || m.method === 'reference')) {
@@ -299,7 +384,7 @@ function matchMethodLabel(method) {
   return 'Closest match in the bank';
 }
 function renderBankResult(q, m, box) {
-  const ansText = q.final_answer_en || q.final_answer || '';
+  const ansText = bankAnswerText(q);
   const expl = explanationSentences(q.solution_steps);
   box.innerHTML = '<p><span class="tag full">Found in the textbook bank — ' + esc(matchMethodLabel(m.method)) + '</span> ' + alpBadgeHTML(q) + '</p>' +
     '<p>This is the textbook question that matched your question:</p>' +
@@ -308,14 +393,16 @@ function renderBankResult(q, m, box) {
     (q.verified ? '<p class="success">✓ This answer is verified against the book’s Answers section and by calculation.</p>' : '') +
     '<p><a href="#/question/' + q.id + '">Open full question</a></p>' +
     '<p class="small">Check that this is really your question — if it is a different question, try writing it more fully.</p>';
+  wireExplToggle();
   wireListen('askListen', function () { return { steps: q.solution_steps, answer: ansText, explanation: expl }; });
 }
 function renderSymbolicResult(res, box) {
-  const ansText = res.answer_en || res.answer || '';
+  const ansText = symbolicAnswerText(res);
   const expl = explanationSentences(res.steps);
   box.innerHTML = '<p><span class="tag full">' + esc(res.title_en || res.type || '') + '</span> ' + (res.formula ? '<span class="pill ltr">' + esc(res.formula) + '</span>' : '') + '</p>' +
     solutionBlockHTML(res.steps, ansText, { listenId: 'askListen' }) +
     (res.verification_en ? '<p class="success">Check: ' + esc(res.verification_en) + '</p>' : (res.verified ? '<p class="success">✓ Answer verified.</p>' : ''));
+  wireExplToggle();
   wireListen('askListen', function () { return { steps: res.steps, answer: ansText, explanation: expl }; });
 }
 function renderNoMatch(res, box) {
@@ -335,6 +422,7 @@ function route() {
   const L = $('loading');
   if (L) L.remove();
   window.scrollTo(0, 0);
+  currentSolutionRerender = null;
   if (r === 'home') renderHome();
   else if (r === 'classes') renderClasses();
   else if (r === 'class' && parts[1] && parts[2]) renderUnit(parts[1], Number(parts[2]));
@@ -445,7 +533,8 @@ function renderUnit(cls, unitNo) {
 function renderQuestion(id) {
   const q = SOLVED.find(function (x) { return x.id === id; });
   if (!q) { view.innerHTML = '<section class="panel"><h2>Question not found</h2><p class="muted">This question is not in the verified solved questions. <a href="#/classes">Browse classes</a>.</p></section>'; return; }
-  const ansText = q.final_answer_en || q.final_answer || '';
+  currentSolutionRerender = function () { renderQuestion(id); };
+  const ansText = bankAnswerText(q);
   const expl = explanationSentences(q.solution_steps);
   view.innerHTML = dataBanner() + `
   <section class="panel"><p class="breadcrumb"><a href="#/home">← Back to Home</a> · <a href="#/class/${q.class}/${q.unit_no}">← Back to ${esc(className(q.class))}, Unit ${q.unit_no} — ${esc(q.unit_name)}</a></p>
@@ -460,6 +549,7 @@ function renderQuestion(id) {
   </div>
   <p class="muted" style="margin-top:10px">Next question in this exercise: ${nextQuestionLink(q)}</p>
   </section>`;
+  wireExplToggle();
   wireListen('speakQ', function () { return { steps: q.solution_steps, answer: ansText, explanation: expl }; });
 }
 function nextQuestionLink(q) {
