@@ -1,4 +1,4 @@
-const CACHE = 'punjab-math-tutor-v5';
+const CACHE = 'punjab-math-tutor-v6';
 const CORE = [
   './', './index.html', './styles.css', './app.js', './solver.js', './matcher.js',
   './manifest.webmanifest',
